@@ -2,7 +2,8 @@
 
 See https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/signing-commits
 
-Following worked on my Mac:
+
+Potentially quicker version (of above) that worked on my Mac:
 
 ```
 git config --global commit.gpgsign true
