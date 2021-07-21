@@ -1,4 +1,4 @@
-# Setting up GPG key for signing commits
+## Setting up GPG key for signing commits
 
 See https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/signing-commits
 
