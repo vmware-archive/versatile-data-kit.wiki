@@ -23,5 +23,5 @@ ssb 4096R/42B317FD4BA89E7A 2016-03-10
 
 Get the key id (e.g 3AA5C34371567BD2) : 
 ```
-git config --global user.signingkey 3AA5C34371567BD2
+git config user.signingkey 3AA5C34371567BD2
 ```
