@@ -1,6 +1,7 @@
 ## Setting up GPG key for signing commits
 
 See https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/signing-commits
+and https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/telling-git-about-your-signing-key
 
 
 Potentially quicker version (of above) that worked on my Mac:
