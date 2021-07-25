@@ -4,7 +4,8 @@ See https://docs.github.com/en/github/authenticating-to-github/managing-commit-s
 and https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/telling-git-about-your-signing-key
 
 
-Potentially quicker version (of above) that worked on my Mac:
+Potentially quicker version (of above) that worked on my Mac 
+(it did not cache my gpg key password, so maybe it doesn't work - follow above instructions)
 
 ```
 git config --global commit.gpgsign true
