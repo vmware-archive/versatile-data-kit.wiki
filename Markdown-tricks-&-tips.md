@@ -15,8 +15,8 @@
 
 ## :cool:  Emojis: :cool:
 
-:arrow_right: https://gist.github.com/rxaviers/7360908 
-:arrow_right: https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
+- :arrow_right: https://gist.github.com/rxaviers/7360908 
+- :arrow_right: https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
  
 
 ## Links 
