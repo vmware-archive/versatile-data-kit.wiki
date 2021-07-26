@@ -116,7 +116,7 @@ HELLO WORLD
 </details>
 
 ###Deploy a Data Job
-You can find information on how to deploy a Data Job to run on managed runtime environment (in Kubernetes) and other useful information in the [[Versatile Data Kit User Guide|user_guide]]
+You can find information on how to deploy a Data Job to run on managed runtime environment (in Kubernetes) and other useful information in the [[Versatile Data Kit User Guide|User Guide]]
 
 ### More examples 
 
