@@ -1,7 +1,7 @@
 [**HOME**](Home)
 
 User Documentation
-- [Introduction](introduction.md)
+- [[Introduction]]
 - [Getting Started](getting_started.md)
 - [Examples](examples.md)
 - [User Guide](user_guide.md)
