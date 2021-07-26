@@ -8,4 +8,4 @@ User Documentation
 
 
 Developer Guide
-- [Contributing guide](../CONTRIBUTING.md)
+- [Contributing guide](https://github.com/vmware/versatile-data-kit/blob/main/CONTRIBUTING.md)
