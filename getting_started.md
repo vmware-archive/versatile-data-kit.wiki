@@ -1,0 +1,123 @@
+
+VDK helps you with developing, testing and debugging [Data Jobs](dictionary.md#data-job) on your laptop.
+
+
+## Install VDK
+
+```bash
+pip install quickstart-vdk
+```
+See [installation page](install.md#install-sdk) for more details
+
+## Develop your first Data Job
+In this section we will run a simple [Data Job](dictionary.md#data-job) with [VDK](dictionary.md#vdk) and then we will see the results of that run.
+
+### Create Data Job files
+
+> _Data Job directory can contain any files, however there are some files that are treated in a specific way:_
+> 
+> * **SQL files (.sql)** - called SQL steps - are directly executed as queries against default database.
+> * **Python files (.py)** - called Python steps - are python scripts that define run function that takes as argument the job_input object .
+> * **config.ini** is needed in order to schedule a job .
+> * **requirements.txt** is needed when your Python steps use external python libraries.
+
+Below is the hello-world data job file structure:
+
+```
+hello-world/
+├── 10_hello_world.py
+```
+
+Name of the data job is defined by the name of the directory. In this case we've named the data job: hello-world
+
+10_hello_world.py is a python step that will print "HELLO WORLD" to the console.
+
+### Data Job Source 
+
+> _Why is the name of this Python step prefixed with 10?_
+> 
+> VDK supports having many Python and/or SQL steps in a single Data Job. Steps are executed in ascending alphabetical order based on file names.<br>
+> Prefixing file names with numbers, makes it easy having meaningful names while maintaining steps execution order.
+
+Create file 10_hello_world.py with following content: 
+```python
+def run(job_input):
+    print("\n", "HELLO WORLD", "\n")
+```
+
+Function named `run` is required in order for a python script to be recognized as a Data Job Python step.
+
+VDK provides to every python step an object - job_input - that has methods for:
+
+- executing queries to Database
+- ingesting data into Data Lake
+- processing Data Lake data into a dimensional model Data Warehouse.
+- **See [job_input](TODO) documentation**
+
+### Run Data Job Locally
+
+1. Make sure you have created the Data Job directory and that it contains the Python step from above. 
+   
+2. Run the Data Job from a Terminal.
+
+```bash
+vdk run <path to Data Job directory>
+```
+
+3. Upon successful execution of a Data Job, you will see these logs in the console:
+
+
+
+<details>
+<summary><i>Hello World Job logs</i></summary>
+<pre>
+Data Jobs Development Kit (VDK)
+Version: 0.0.10
+Build details: RELEASE_VERSION=0.0.10, BUILD_DATE=Fri Jul 16 16:18:31 UTC 2021, BUILD_MACHINE_INFO=Darwin aivanov-a01.vmware.com 19.6.0 Darwin Kernel Version 19.6.0: Mon Apr 12 20:57:45 PDT 2021; root:xnu-6153.141.28.1~1/RELEASE_X86_64 x86_64, GITLAB_CI_JOB_ID=, GIT_COMMIT_SHA=2a09fe5ec47474ff59e8f6b575758756d90a2cb9, GIT_BRANCH=person/aivanov/current
+
+Installed plugins:
+vdk-control-service-properties (from package vdk-plugin-control-cli, version 0.1.2)
+vdk-plugin-control-cli (from package vdk-plugin-control-cli, version 0.1.2)
+vdk-trino (from package vdk-trino, version 0.1.3)
+--------------------------------------------------------------------------------
+Run job with directory versatile-data-kit/examples/hello/hello-world
+
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [DEBUG] taurus.vdk.builtin_plugins.con        log_config.py:152  initialize_job  [OpId:1627220217-19b6bb-5b0632]- Initialized logging for log type LOCAL.
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [INFO ] taurus.vdk.properties_plugin   properties_plugin.py:99   initialize_job  [OpId:1627220217-19b6bb-5b0632]- Properties API is configured without authentication
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [WARNI] taurus.vdk.properties_plugin   properties_plugin.py:108  initialize_job  [OpId:1627220217-19b6bb-5b0632]- Plugin control service properties is installed but required configuration (PROPERTIES_API_URL) is not passed.Control Service based properties will not be setup.
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [DEBUG] taurus.vdk.builtin_plugins.run          data_job.py:66   run_step        [OpId:1627220217-19b6bb-5b0632]- Processing step 10_hello_world.py ...
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] taurus.vdk.builtin_plugins.run   file_based_step.py:80   run_python_step [OpId:1627220217-19b6bb-5b0632]- Entering 10_hello_world.py#run(...) ...
+
+HELLO WORLD
+
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] taurus.vdk.builtin_plugins.run   file_based_step.py:86   run_python_step [OpId:1627220217-19b6bb-5b0632]- Exiting  10_hello_world.py#run(...) SUCCESS
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [DEBUG] taurus.vdk.builtin_plugins.run          data_job.py:68   run_step        [OpId:1627220217-19b6bb-5b0632]- Processing step 10_hello_world.py completed successfully
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:65   run_job         [OpId:1627220217-19b6bb-5b0632]- Data Job execution summary: {
+"data_job_name": "hello-world",
+"execution_id": "1627220217-19b6bb",
+"start_time": "2021-07-25T13:36:57.306486",
+"end_time": "2021-07-25T13:36:57.308373",
+"status": "success",
+"steps_list": [
+{
+"name": "10_hello_world.py",
+"type": "python",
+"start_time": "2021-07-25T13:36:57.306514",
+"end_time": "2021-07-25T13:36:57.308346",
+"status": "success",
+"details": null,
+"exception": null
+}
+],
+"exception": null
+}
+
+</pre>
+</details>
+
+###Deploy a Data Job
+You can find information on how to deploy a Data Job to run on managed runtime environment (in Kubernetes) and other useful information in the [Versatile Data Kit User Guide](user_guide.md).
+
+### More examples 
+
+Other examples you can see at [Examples](examples.md)
