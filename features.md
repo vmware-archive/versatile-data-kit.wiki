@@ -2,7 +2,7 @@
 Versatile Data Kit provides the following features to enable building data pipelines:
 
 
-### [Data Jobs](dictionary.md#Data Job) development Kit (VDK)
+### [[Data Jobs|dictionary#Data Job]] development Kit (VDK)
 
 It enables engineers to develop, test and run Data Jobs on a local machine.
 It comes with common functionality for data ingestion and processing like:
