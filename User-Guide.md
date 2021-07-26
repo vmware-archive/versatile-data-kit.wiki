@@ -11,7 +11,11 @@ Versatile Data Kit feature allows you to implement automated pull ingestion and 
 
 These can be achieved by running parameterized SQL queries and Python scripts in an automated manner on top of Kubernetes infrastructure in the form of Data Ingestion and Data Processing Jobs.
 
+This user guide is primarily focused on Data Developers of Data Jobs.
+For Operators operating Control Service see [[Operator Guide]]
 
+# Installation
+See [[Installation]]
 
 # Data Job Types
 There are can be different types of Data Jobs depending on what they do:
