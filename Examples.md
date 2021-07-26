@@ -1,7 +1,7 @@
 
 Examples use cases solved with 
 
-- [Hello World Data Job](getting_started.md)
+- [[Hello World Data Job|getting started]]
 - Ingesting a CSV file into Data Lake (not ready - todo)
 - Ingest data from REST API into Data Lake (not ready - todo)
 - Ingesting data from DB into Data Lake (not ready - todo)
@@ -11,4 +11,4 @@ Examples use cases solved with
 - Integration with Airflow (not ready - todo)
 - End to end example of IaaS Cloud Service Provider consumption analytics (not ready - todo)
   
-- [Debug Data Job in IDE](example-using-debugger.md)
+- [[Debug Data Job in IDE|example-using-debugger]]
