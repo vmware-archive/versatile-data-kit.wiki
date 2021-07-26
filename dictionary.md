@@ -22,6 +22,7 @@ Deployment takes both the build/code and the deployment specific properties, bui
 ### Data Job Attempt
 
 Single run of data job. Data Job run is usually referred to when a data job is executed locally.
+A job may have multiple attempts (or runs) in a Job Execution.
 See [Data Job Execution](#data-job-execution).
 
 ### Data Job Execution  
