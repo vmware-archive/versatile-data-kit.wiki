@@ -16,22 +16,22 @@ It's also important to enable cross-functional data teams to work on common data
 
 # Getting Started
 
-See [Getting Started](getting_started.md) if you are impatient to get started quickly.
+See [[Getting Started]] if you are impatient to get started quickly.
 
-Afterwards jump into more complex [examples](examples.md)
+Afterwards jump into more complex [[examples]]
 
 # Features
 
-See [Versatile Data Kit features](features.md) for a list of features.
+See [[Versatile Data Kit features|features]] for a list of features.
  
 # User Guide 
 
-[User Guide](user_guide.md) is the most detailed documentation. If you have a question and the answer is not there, tell us, and update it.
+[[User Guide]] is the most detailed documentation. If you have a question and the answer is not there, tell us, and update it.
 
 # Dictionary 
 
-[Terms Dictionary](dictionary.md) contains definitions of all terms used in the documentation.
+[[Terms Dictionary|dictionary]] contains definitions of all terms used in the documentation.
 
 # Roadmap
 
-See [Roadmap](roadmap.md) for our high level plans.
+See [Roadmap](roadmap) for our high level plans.
