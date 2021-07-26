@@ -1,6 +1,6 @@
 # Introduction to Versatile Data Kit 
 
-Versatile Data Kit automates many of the manual steps required in ingesting or transforming a data.
+Versatile Data Kit is a data engineering framework that enables Data Engineers to develop, troubleshoot, deploy, run, and manage data processing workloads (called "Data Job").
 
 # What is the problem?
 
