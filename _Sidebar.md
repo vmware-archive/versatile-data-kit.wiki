@@ -2,9 +2,9 @@
 
 User Documentation
 - [[Introduction]]
-- [Getting Started](getting_started.md)
-- [Examples](examples.md)
-- [User Guide](user_guide.md)
+- [[Getting Started]]
+- [[Examples]]
+- [[User Guide]]
 
 
 Developer Guide
