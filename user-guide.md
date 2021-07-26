@@ -1,19 +1,32 @@
 > :warning: IN PROGRESS
 
+# Overview 
+
+Versatile Data Kit feature allows you to implement automated pull ingestion and batch data processing. Typical use cases are:
+
+- ingest data from another system, database, or API;
+- clean and transform ingested data into a schema convenient for reporting (such as a data warehouse model);
+- refresh or aggregate data on a scheduled basis;
+- reuse/expose a simplified / use-case-specific / cleaned-up schema to third parties.
+
+These can be achieved by running parameterized SQL queries and Python scripts in an automated manner on top of Kubernetes infrastructure in the form of Data Ingestion and Data Processing Jobs.
+
+
+
 # Data Job Types
-There are can be differnt types of Data Jobs depending on what they do:
+There are can be different types of Data Jobs depending on what they do:
 
 - Ingestion jobs - jobs that add data to  Data Lake 
 - Processing jobs - jobs that process data from Data Lake and populate a Warehouse (DW)
-- Publishing jobs - job that update the end report or publish data for user facing apps consumption
+- Publishing jobs - jobs that update the end report or publish data for user-facing app consumption
 
 
 
-You can read more about the differences in data between those at [Business Intelligence journey](bi_journey.md)
+You can read more about the differences in data between those at [[Business Intelligence journey|bi journey]]
 
 A typical Ingestion job:
 - Reads from some API or database
-- Does NOT do any transformations on the data (besides conversion to a format that is supported by Super Collider). 
+- Does NOT do any transformations on the data (besides formating the payload to be accepted by target (e.g json serialization)). 
 - Pushes the data to some Ingestion target
 
 A typical Processing job:
@@ -21,11 +34,11 @@ A typical Processing job:
 - Creates a materialized view
 - Data comes from "Data Lake" 
 - Data goes to Data Warehouse
-- Data in Data Warehouse is in star schema
+- Data in Data Warehouse is in a star schema
 - Schema is populated using standard fact/dimension loading strategies (relevant ones are implemented in the platform, so it is 1-liner in terms of Data Job code)
 
 A typical Publishing Job 
-- Pull data into memory and create (tableau) extract or publishes SQL query/view to reporting system
+- Pull data into memory and create (tableau) extract or publishes SQL query/view to a reporting system
 - Data comes from Warehouse
 - Caches data into caching service so that it can be used by User facing UI (for example)
 
@@ -55,7 +68,7 @@ Common uses of SQL steps are:
 - aggregating data from other tables to a new one 
 - creating a table or a view that is needed for the python steps
 
-Queries in .sql files can be parametrised. A valid query parameter looks like → {parameter}. Parameters will be automatically replaced if there is a corresponding value existing in the [Data Job properties](dictionary.md#data-job-properties) or (if used) [Data Job Arguments](dictionary.md#data-job-arguments).
+Queries in .sql files can be parametrised. A valid query parameter looks like → {parameter}. Parameters will be automatically replaced if there is a corresponding value existing in the [[Data Job properties|dictionary#data-job-properties]] or (if used) [[Data Job Arguments|dictionary#data-job-arguments]].
 
 # Python steps (.py)
 This is the structure of a python step:
@@ -79,10 +92,10 @@ Example: send any JSON-able Python object for ingestion
 ```python
 job_input.send_object_for_ingestion( {'some number': 4098, 'some text': "hi!"}, "name_of_table_that_receives_the_data" ) # Every Python object is a dictionary, so we are showing an example with a dictionary here.
 ```
-For real-life production examples you can check [examples](examples.md), e.g. example-ingest-from-api.
+For real-life production examples you can check [[examples]], e.g. example-ingest-from-api.
 
 # Data Job Properties
-Data jobs support properties stored in the Super Collider infrastructure. Job properties serve to:
+Data jobs support properties stored in Control Service API by default (plugins can extend this). Job properties serve to:
 
 - store credentials securely
 - store data job state
@@ -162,7 +175,7 @@ Flag to enable or disable the email notifications sent to the recipients listed 
 _(If enabled by Control Service operators)<br>_
 Flag to enable or disable email notifications per data job execution and execution delays. The default value is True.
 
-See Dictionary for difference between [Job Attempt](dictionary.md#data-job-attempt) and execution[Job Execution](dictionary.md#data-job-execution)
+See Dictionary for difference between [[Job Attempt|dictionary#data-job-attempt]] and [[Job Execution|dictionary#data-job-execution]]
 
 ###### notification_delay_period_minutes 
 _(If enabled by Control Service operators)<br>_
@@ -170,7 +183,7 @@ _(If enabled by Control Service operators)<br>_
 Specifies the time interval (in minutes) that job execution is allowed to be delayed from its scheduled time before a notification email is sent. These emails are sent to the addresses configured in the notified_on_job_failure_platform_error property. The default value is 240 (i.e. 4 hours).
 
 # Python dependencies (requirements.txt)
-This file is needed when we have a Data Job that uses external python libraries. It is only applicable to data job runs over the Super Collider infrastructure. The effect is the same as executing 'pip install -r requirements.txt'.
+This file is needed when we have a Data Job that uses external python libraries. It is only applicable to data job runs over the Cloud (kubernetes) infrastructure. The effect is the same as executing 'pip install -r requirements.txt'.
 For local runs of the job, you will need to install the requirements manually in your execution virtualenv.
 
 requirements.txt file follows a specific format that is described here: https://pip.pypa.io/en/stable/reference/pip_install/#example-requirements-file.
@@ -180,17 +193,17 @@ Do not override VDK version, all jobs are automatically running the same (maybe 
 
 # Configuration 
 
-In order to see how to conifgure data job run (locally) e.g how to set credentials, ingestion endpoints, etc.
+In order to see how to configure data job run (locally) e.g how to set credentials, ingestion endpoints, etc.
 
 ```python
 vdk config-help
 ```
 
 # Data Job Execution
-See [Getting Started](getting_started.md) on how to run a data job.
+See [[Getting Started]] on how to run a data job.
 
 When scheduled in Control Service Cloud, jobs run in a container.
-They have couple of Gigabytes local storage which is available only during the execution of the job. Then the container is deleted.
+They have a couple of Gigabytes of local storage which is available only during the execution of the job. Then the container is deleted.
 
 Those resources can be configured per job during deployment.
 
