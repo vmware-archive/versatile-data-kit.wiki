@@ -9,10 +9,10 @@ It comes with common functionality for data ingestion and processing like:
 
 **CLI for running and developing data jobs**
 
-CLI can be used to run data job locally or can be attached to [debugger](debugger.md) to debug jobs.
+CLI can be used to run data job locally or can be attached to [[debugger]] to debug jobs.
 Users can use plugins to mock almost any part of the data job enabling easier debugging.
 
-See more in [hello world example](getting_started.md)
+See more in [[hello world example|Getting Started]]
 
 **Sending data for ingestion from different sources to different destinations**
 
@@ -35,7 +35,7 @@ It's meant to make it easy to customize CLI for any organization use-case.
 It's meant to also make it easy to integrate with any open source tool - like _DBT_ for SQL only transformations, 
 or _dagster_ for functional dataflow or _great_expectations_ for data quality checks.
 
-See more in [Plugin documentation](plugins.md)
+See more in [[Plugin documentation|plugins]]
 
 **Keeping state, configuration and secrets**
 
