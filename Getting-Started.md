@@ -7,7 +7,7 @@ VDK helps you with developing, testing and debugging [[Data Jobs|dictionary#data
 ```bash
 pip install quickstart-vdk
 ```
-See [[installation page|install#install-sdk]] for more details
+See [[installation page|installation#install-sdk]] for more details
 
 ## Develop your first Data Job
 In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK|dictionary#vdk]] and then we will see the results of that run.
