@@ -1,5 +1,5 @@
 
-VDK helps you with developing, testing and debugging [Data Jobs](dictionary.md#data-job) on your laptop.
+VDK helps you with developing, testing and debugging [[Data Jobs|dictionary#data-job]] on your laptop.
 
 
 ## Install VDK
@@ -7,18 +7,18 @@ VDK helps you with developing, testing and debugging [Data Jobs](dictionary.md#d
 ```bash
 pip install quickstart-vdk
 ```
-See [installation page](install.md#install-sdk) for more details
+See [[installation page|install#install-sdk]] for more details
 
 ## Develop your first Data Job
-In this section we will run a simple [Data Job](dictionary.md#data-job) with [VDK](dictionary.md#vdk) and then we will see the results of that run.
+In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK|dictionary#vdk]] and then we will see the results of that run.
 
 ### Create Data Job files
 
-> _Data Job directory can contain any files, however there are some files that are treated in a specific way:_
+> _Data Job directory can contain any files, however, there are some files that are treated in a specific way:_
 > 
 > * **SQL files (.sql)** - called SQL steps - are directly executed as queries against default database.
-> * **Python files (.py)** - called Python steps - are python scripts that define run function that takes as argument the job_input object .
-> * **config.ini** is needed in order to schedule a job .
+> * **Python files (.py)** - called Python steps - are python scripts that define a run function that takes as an argument the job_input object.
+> * **config.ini** is needed in order to schedule a job.
 > * **requirements.txt** is needed when your Python steps use external python libraries.
 
 Below is the hello-world data job file structure:
@@ -28,7 +28,7 @@ hello-world/
 ├── 10_hello_world.py
 ```
 
-Name of the data job is defined by the name of the directory. In this case we've named the data job: hello-world
+The name of the data job is defined by the name of the directory. In this case, we've named the data job: hello-world
 
 10_hello_world.py is a python step that will print "HELLO WORLD" to the console.
 
@@ -37,7 +37,7 @@ Name of the data job is defined by the name of the directory. In this case we've
 > _Why is the name of this Python step prefixed with 10?_
 > 
 > VDK supports having many Python and/or SQL steps in a single Data Job. Steps are executed in ascending alphabetical order based on file names.<br>
-> Prefixing file names with numbers, makes it easy having meaningful names while maintaining steps execution order.
+> Prefixing file names with numbers, makes it easy to have meaningful names while maintaining steps execution order.
 
 Create file 10_hello_world.py with following content: 
 ```python
@@ -45,7 +45,7 @@ def run(job_input):
     print("\n", "HELLO WORLD", "\n")
 ```
 
-Function named `run` is required in order for a python script to be recognized as a Data Job Python step.
+A function named `run` is required in order for a python script to be recognized as a Data Job Python step.
 
 VDK provides to every python step an object - job_input - that has methods for:
 
@@ -116,8 +116,8 @@ HELLO WORLD
 </details>
 
 ###Deploy a Data Job
-You can find information on how to deploy a Data Job to run on managed runtime environment (in Kubernetes) and other useful information in the [Versatile Data Kit User Guide](user_guide.md).
+You can find information on how to deploy a Data Job to run on managed runtime environment (in Kubernetes) and other useful information in the [[Versatile Data Kit User Guide|user_guide]]
 
 ### More examples 
 
-Other examples you can see at [Examples](examples.md)
+Other examples you can see at [[Examples]]
