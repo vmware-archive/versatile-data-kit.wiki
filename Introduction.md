@@ -28,7 +28,7 @@ See [[Versatile Data Kit features|features]] for a list of features.
  
 # User Guide 
 
-[[User Guide]] is the most detailed documentation. If you have a question and the answer is not there, tell us, and update it.
+[[User Guide]] is the most detailed documentation. If you have a question and the answer is not there, tell us (open an issue), and we will update it.
 
 # Dictionary 
 
