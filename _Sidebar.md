@@ -4,6 +4,7 @@ User Documentation
 - [[Introduction]]
 - [[Getting Started]]
 - [[Examples]]
+- [[Installation]]
 - [[User Guide]]
 
 
