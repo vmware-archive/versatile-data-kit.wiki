@@ -41,7 +41,7 @@ They are usually used when Execution is triggered manually by user or when user 
 ### VDK 
 VDK is Versatile Data Kit SDK. 
 It provides common functionality for data ingestion and processing and 
-CLI for managing lifecycle of a data job (see [Control Service](#Control Service))
+CLI for managing lifecycle of a data job (see [Control Service](#Control-Service))
  
 ### Control Service
 
