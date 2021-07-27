@@ -28,7 +28,11 @@ See [[Versatile Data Kit features|features]] for a list of features.
  
 # User Guide 
 
-[[User Guide]] is the most detailed documentation. If you have a question and the answer is not there, tell us (open an issue), and we will update it.
+[[User Guide]] is the most detailed documentation aimed at Data Engineers and Scientists wanting to use VDK.  If you have a question and the answer is not there, tell us (open an issue), and we will update it.
+
+# Operators Guide 
+
+[[Operators Guide]] is aimed atVersatile Data Kit operators that want to deploy Versatile Data Kit Control Service in a production setup.  
 
 # Dictionary 
 
