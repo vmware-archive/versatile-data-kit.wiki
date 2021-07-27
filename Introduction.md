@@ -32,7 +32,7 @@ See [[Versatile Data Kit features|features]] for a list of features.
 
 # Operators Guide 
 
-[[Operators Guide]] is aimed atVersatile Data Kit operators that want to deploy Versatile Data Kit Control Service in a production setup.  
+[[Operators Guide]] is aimed at Versatile Data Kit operators that want to deploy Versatile Data Kit Control Service in a production setup.  
 
 # Dictionary 
 
