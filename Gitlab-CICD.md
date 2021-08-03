@@ -19,7 +19,8 @@ CICD deploys (automatically) on each change the latest version of Control Servic
 
 # Variables 
 
-The following variables are used by the CICD
+The following variables are used by the CICD. 
+Those are injected as environment variables in Gitlab CI. Actual values can be seen in CICD -> Variables of the Gitlab project.
 
 Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)
 
@@ -36,7 +37,7 @@ Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste
 
 ## CICD Demo installation variables 
 
-| Name | Description | Value |
+| Name | Description |(most likely)  Value |
 |---|---|---|
 | KUBECONFIG | contains kubeconfig to the kubernetes (in AWS EKS) used to deploy CICD gitlab runners  and cicd demo deployment of Versatile Data Kit |  |
 | AWS_DEFAULT_REGION | Default region where AWS EKS (kubernetes) | us-west-1 |
