@@ -1,5 +1,13 @@
 :warning: In progress 
 
+<sub>(toc generated using https://ecotrust-canada.github.io/markdown-toc)</sub>
+
+- [CICD/Demo Installation of Versatile Data Kit](#cicd-demo-installation-of-versatile-data-kit)
+- [Variables](#variables)
+  * [Build and release related variables](#build-and-release-related-variables)
+  * [CICD Demo installation variables](#cicd-demo-installation-variables)
+
+
 CI is based on Gitlab CI. 
 
 The project CICD can be seen at https://gitlab.com/vmware-analytics/versatile-data-kit/-/pipelines 
