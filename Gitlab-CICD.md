@@ -5,11 +5,28 @@ CI is based on Gitlab CI.
 The project CICD can be seen at https://gitlab.com/vmware-analytics/versatile-data-kit/-/pipelines 
 Request access to VMware Analytics Group to get access to the CICD 
 
+# CICD/Demo Installation of Versatile Data Kit 
+
+CICD deploys (automatically) on each change the latest version of Control Service and quickstart-vdk. This is used either for demo purposes or by automated release acceptance tests. 
+
 # Variables 
 
 The following variables are used by the CICD
 
 Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)
+
+## Build and release related variables
+
+| Name | Description | (most likely) value |
+|---|---|---|
+| PIP_EXTRA_INDEX_URL | extra index used to download from pypi | https://pypi.org/simple |
+| PIP_REPO_UPLOAD_URL | PyPI URL where python packages are released/uploaded  | https://upload.pypi.org/legacy/ |
+| PIP_REPO_UPLOAD_USER_NAME | Upload PyPI URL user |  |
+| PIP_REPO_UPLOAD_USER_PASSWORD | Upload PyPI URL password |  |
+|  |  |  |
+|  |  |  |
+
+## CICD Demo installation variables 
 
 | Name | Description | Value |
 |---|---|---|
@@ -24,7 +41,3 @@ Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste
 | CICD_GIT_USER | User used to authenticate against CICD git |  |
 | CICD_GIT_PASSWORD | User password used to authenticate against cicd git |  |
 | VDK_API_TOKEN | OAuth2 (CSP) API token used to authenticate against Control Service API |  |
-
-# CICD/Demo Installation of Versatile Data Kit 
-
-CICD deploys (automatically) on each change the latest version of Control Service and quickstart-vdk. This is used either for demo purposes or by automated release acceptance tests. 
