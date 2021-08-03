@@ -36,6 +36,7 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 |  |  |  |
 
 ## CICD Demo installation variables 
+<sub>Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)</sub>
 
 | Name | Description |(most likely)  Value |
 |---|---|---|
