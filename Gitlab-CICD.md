@@ -9,7 +9,7 @@ Request access to VMware Analytics Group to get access to the CICD
 
 The following variables are used by the CICD
 
-Edited using https://www.tablesgenerator.com/markdown_tables#
+Edited using https://www.tablesgenerator.com/markdown_tables# (used File -> Paste table data ...)
 
 |                  Name                 |                                                              Description                                                              |                    Value                    |
 |:-------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------:|
