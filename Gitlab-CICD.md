@@ -22,9 +22,9 @@ CICD deploys (automatically) on each change the latest version of Control Servic
 The following variables are used by the CICD. 
 Those are injected as environment variables in Gitlab CI. Actual values can be seen in CICD -> Variables of the Gitlab project.
 
-Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)
 
 ## Build and release related variables
+<sub>Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)</sub>
 
 | Name | Description | (most likely) value |
 |---|---|---|
