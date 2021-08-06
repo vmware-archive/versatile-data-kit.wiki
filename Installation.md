@@ -29,7 +29,7 @@ See [plugins page](plugins.md) for more info.
 
 ### Licenses
 
-To generate licenses report for dependencies, [build vdk-core](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/CONTRIBUTING.md#local-build) & [build vdk-control-cli](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-control-cli/CONTRIBUTING.md#build), then run:
+To generate licenses report for dependencies, [build vdk-core](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/CONTRIBUTING.md#local-build) and [build vdk-control-cli](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-control-cli/CONTRIBUTING.md#build), then run:
 ```
 pip-licenses --format=html > dependency_license.html
 ```
