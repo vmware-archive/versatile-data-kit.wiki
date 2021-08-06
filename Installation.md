@@ -27,6 +27,14 @@ pip install vdk-plugin-name
 ```
 See [plugins page](plugins.md) for more info.
 
+### Licenses
+
+To generate licenses report for dependencies, [build vdk-core](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/CONTRIBUTING.md#local-build) & [build vdk-control-cli](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-control-cli/CONTRIBUTING.md#build), then run:
+```
+pip-licenses
+```
+Generate HTML report, e.g. ```pip-licenses --format=html > dependency_license.html```
+
 # Install control service server
 
 Versatile Data Kit includes Control Service server enabling deploying, managing and monitoring data jobs.
@@ -53,4 +61,14 @@ vdk --help
 # for example create a new job:
 vdk create -u <URI-YOU-GOT-FROM-helm-install-OUTPUT>
 ```
+
+### Licenses
+
+To generate licenses report for dependencies:
+```
+./gradlew :base:generateLicenseReport
+./gradlew :pipelines_control_service:generateLicenseReport
+./model/gradlew generateLicenseReport
+```
+Find reports per module in ```build/reports/dependency-license```
 
