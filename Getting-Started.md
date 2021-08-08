@@ -76,7 +76,6 @@ vdk run <path to Data Job directory>
 Data Jobs Development Kit (VDK)
 Version: 0.0.10
 Build details: RELEASE_VERSION=0.0.10, BUILD_DATE=Fri Jul 16 16:18:31 UTC 2021, BUILD_MACHINE_INFO=Darwin aivanov-a01.vmware.com 19.6.0 Darwin Kernel Version 19.6.0: Mon Apr 12 20:57:45 PDT 2021; root:xnu-6153.141.28.1~1/RELEASE_X86_64 x86_64, GITLAB_CI_JOB_ID=, GIT_COMMIT_SHA=2a09fe5ec47474ff59e8f6b575758756d90a2cb9, GIT_BRANCH=person/aivanov/current
-
 Installed plugins:
 vdk-control-service-properties (from package vdk-plugin-control-cli, version 0.1.2)
 vdk-plugin-control-cli (from package vdk-plugin-control-cli, version 0.1.2)
@@ -117,7 +116,7 @@ HELLO WORLD
 </pre>
 </details>
 
-###Deploy a Data Job
+### Deploy a Data Job
 You can find information on how to deploy a Data Job to run on managed runtime environment (in Kubernetes) and other useful information in the [[Versatile Data Kit User Guide|User Guide]]
 
 ### More examples 
