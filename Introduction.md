@@ -4,17 +4,18 @@ Versatile Data Kit is a data engineering framework that enables Data Engineers t
 # What Problem Does Versatile Data Kit Solve?
 
 In short, we try to make data engineers, data analysts, and data scientist life easier and more efficient.
- 
-Different organizations rely on complex solutions to address their data management needs. 
-Such solutions are frequently done by assembling multiple open source components into an end-to-end solution and investing significant time and effort to integrate those components and add the additional capabilities to make those solutions meet the needs of the enterprise. 
 
-Areas that normally take most custom development are multi-tenancy, SSO, access management & governance.
+The more data you have, the more you can automate business value, however, more data means more cost. To achieve a positive return of investment on data you need a data system whose value grows faster than its cost. 
 
-A common challenge is the traceability of code changes and data modifications as data passes through multiple and disparate system components and troubleshooting data quality issues. 
+Versatile Data Kit aims to optimize the work of data engineers at every step of the engineering cycle. 
 
-Another challenge is the ability to be agile and quickly respond to business change. 
-To achieve this, it becomes important to automate the complete data workflow.
-It's also important to enable cross-functional data teams to work on common data problems. A key to this is to provide a common self-service data management tool that can be integrated with company practices and regulations in an easy way and without lock-in.
+During development, versatile data kit automates and simplifies a lot of complex transformation and data integration tasks by removing boilerplate and engineers can focus only on data modeling logic like the ability to create declarative transformations using only a SQL, implementing common data patterns like Kimbal or Slowly changing dimensions type of transformations. 
+
+During deployment, Versatile Data Kit takes care of building packaging and scheduling the data applications. 
+
+During operations, Versatile Data Kit takes care of monitoring, tracking data lineage, and code lineage - thus enabling engineers to quickly pinpoint issues, revert to the latest stable version, etc. 
+
+Drill down in [[Problems]]
 
 # Getting Started
 
