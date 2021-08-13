@@ -9,7 +9,6 @@
 - [Data Job Properties](#data-job-properties)
 - [Data Job Configuration (config.ini)](#data-job-configuration--configini-)
 - [Python dependencies (requirements.txt)](#python-dependencies--requirementstxt-)
-- [Configuration](#configuration)
 - [Data Job Execution](#data-job-execution)
 - [Resiliency](#resiliency)
 - [Data Jobs Development Workflow](#data-jobs-development-workflow)
@@ -136,10 +135,19 @@ or using CLI
 vdk properties --help
 ```
 
-# Data Job Configuration (config.ini)
+# Data Job Configuration
+
+In order to see how to configure data job run (locally) e.g how to set credentials, ingestion endpoints, etc.
+
+```python
+vdk config-help
+```
+
+## config.ini
+
 Here, the data job owner team, execution schedule and notifications are setup. 
 The file follows the python ConfigParser format.
-(TODO: config.ini is being deprecated)
+(TODO: config.ini is considered to be deprecated)
 
 This is an example config file:
 
@@ -210,14 +218,6 @@ requirements.txt file follows a specific format that is described here: https://
 
 We recommend to explicitly specify the versions of the dependencies and to use fixed versions. This makes the data job builds much more stable and reproducible.
 Do not override VDK version, all jobs are automatically running the same (maybe latest) version of VDK thus ensure better quality and reproducibility.
-
-# Configuration 
-
-In order to see how to configure data job run (locally) e.g how to set credentials, ingestion endpoints, etc.
-
-```python
-vdk config-help
-```
 
 # Data Job Execution
 See [[Getting Started]] on how to run a data job.
