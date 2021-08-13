@@ -13,7 +13,11 @@ During development, versatile data kit automates and simplifies a lot of complex
 
 During deployment, Versatile Data Kit takes care of building packaging and scheduling the data applications. 
 
-During operations, Versatile Data Kit takes care of monitoring, tracking data lineage, and code lineage - thus enabling engineers to quickly pinpoint issues, revert to the latest stable version, etc. 
+During operations, Versatile Data Kit takes care of monitoring, tracking data lineage, and code lineage - thus enabling engineers to quickly pinpoint issues (trace code and data changes, monitor data quality), revert to the latest stable version, etc. 
+
+We live in a diverse ecosystem and organizations assemble multiple open source components and internal toolings into an end-to-end solution.
+And often multi-tenancy, SSO, access management & governance are necessary for organizations. 
+Versatile Data Kit is extremely extensible enabling users to easily adopt new technologies and apply internal toolings and practices. 
 
 Drill down in [[Problems]]
 
