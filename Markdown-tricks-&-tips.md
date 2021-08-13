@@ -1,4 +1,10 @@
+- [Add PlantUML diagrams](#add-plantuml-diagrams)
+- [Mermaid diagrams](#mermaid-diagrams)
+- [:cool:  Emojis: :cool:](#-cool---emojis---cool-)
+- [Add table of content](#add-table-of-content)
+- [Links](#links)
 
+(Generated using http://ecotrust-canada.github.io/markdown-toc)
 
 ## Add PlantUML diagrams
 
