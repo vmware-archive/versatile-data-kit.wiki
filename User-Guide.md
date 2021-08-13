@@ -1,5 +1,32 @@
 > :warning: IN PROGRESS
 
+- [Overview](#overview)
+- [Installation](#installation)
+- [Data Job Types](#data-job-types)
+- [Data Job Structure](#data-job-structure)
+  * [Data Job steps](#data-job-steps)
+    + [SQL Steps](#sql-steps)
+- [Python steps (.py)](#python-steps--py-)
+- [Ingesting data](#ingesting-data)
+- [Data Job Properties](#data-job-properties)
+- [Data Job Configuration (config.ini)](#data-job-configuration--configini-)
+      - [team](#team)
+      - [schedule_cron](#schedule-cron)
+          + [notified_on_job_failure_user_error](#notified-on-job-failure-user-error)
+          + [notified_on_job_failure_platform_error](#notified-on-job-failure-platform-error)
+          + [notified_on_job_success](#notified-on-job-success)
+          + [notified_on_job_deploy](#notified-on-job-deploy)
+          + [enable_attempt_notifications](#enable-attempt-notifications)
+          + [enable_execution_notifications](#enable-execution-notifications)
+          + [notification_delay_period_minutes](#notification-delay-period-minutes)
+- [Python dependencies (requirements.txt)](#python-dependencies--requirementstxt-)
+- [Configuration](#configuration)
+- [Data Job Execution](#data-job-execution)
+- [Resiliency](#resiliency)
+- [Data Jobs Development Workflow](#data-jobs-development-workflow)
+
+<!-- Table of contents generated with markdown-toc: http://ecotrust-canada.github.io/markdown-toc -->
+
 # Overview 
 
 Versatile Data Kit feature allows you to implement automated pull ingestion and batch data processing. Typical use cases are:
