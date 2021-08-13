@@ -7,7 +7,7 @@
 - [Python steps (.py)](#python-steps--py-)
 - [Ingesting data](#ingesting-data)
 - [Data Job Properties](#data-job-properties)
-- [Data Job Configuration (config.ini)](#data-job-configuration--configini-)
+- [Data Job Configuration](#data-job-configuration)
 - [Python dependencies (requirements.txt)](#python-dependencies--requirementstxt-)
 - [Data Job Execution](#data-job-execution)
 - [Resiliency](#resiliency)
