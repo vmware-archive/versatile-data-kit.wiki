@@ -5,11 +5,11 @@ Versatile Data Kit is a data engineering framework that enables Data Engineers t
 
 In short, we try to make data engineers, data analysts, and data scientist life easier and more efficient.
 
-The more data you have, the more you can automate business value, however, more data means more cost. To achieve a positive return of investment on data you need a data system whose value grows faster than its cost. 
+The more data we have, the more we can automate business value, however, more data means more cost. To achieve a positive return of investment on data we need a data system whose value grows faster than its cost. 
 
 Versatile Data Kit aims to optimize the work of data engineers at every step of the engineering cycle. 
 
-During development, versatile data kit automates and simplifies a lot of complex transformation and data integration tasks by removing boilerplate and engineers can focus only on data modeling logic like the ability to create declarative transformations using only a SQL, implementing common data patterns like Kimbal or Slowly changing dimensions type of transformations. 
+During development, versatile data kit automates and simplifies a lot of complex transformation and data integration tasks by removing boilerplate and engineers can focus only on data modeling logic like the ability to ingest data seamlessly, create declarative transformations using only a SQL, implementing common data patterns like Kimbal or Slowly changing dimensions type of transformations. 
 
 During deployment, Versatile Data Kit takes care of building packaging and scheduling the data applications. 
 
