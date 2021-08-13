@@ -32,7 +32,7 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 | PIP_REPO_UPLOAD_URL | PyPI URL where python packages are released/uploaded  | https://upload.pypi.org/legacy/ |
 | PIP_REPO_UPLOAD_USER_NAME | Upload PyPI URL user |  |
 | PIP_REPO_UPLOAD_USER_PASSWORD | Upload PyPI URL password |  |
-| VDK_DOCKER_REGISTRY_URI | The main container registry of Versatile Data Kit where build artifacts are uploaded. It's public and everyone can pull  | versatiledatakit |
+| VDK_DOCKER_REGISTRY_URI | The main container registry of Versatile Data Kit where build artifacts are uploaded. It's public and everyone can pull  | registry.hub.docker.com/versatiledatakit |
 | VDK_DOCKER_REGISTRY_USERNAME | User used to authenticate against VDK container registry in order to publish. |  |
 | VDK_DOCKER_REGISTRY_PASSWORD | Password of user used to authenticate against VDK container registry in order to publish. |  |
 
