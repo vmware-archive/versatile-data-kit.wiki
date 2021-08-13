@@ -4,8 +4,6 @@
 - [Installation](#installation)
 - [Data Job Types](#data-job-types)
 - [Data Job Structure](#data-job-structure)
-  * [Data Job steps](#data-job-steps)
-    + [SQL Steps](#sql-steps)
 - [Python steps (.py)](#python-steps--py-)
 - [Ingesting data](#ingesting-data)
 - [Data Job Properties](#data-job-properties)
