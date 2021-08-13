@@ -18,6 +18,9 @@
 - :arrow_right: https://gist.github.com/rxaviers/7360908 
 - :arrow_right: https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
  
+## Add table of content 
+
+We can generate TOC using:  http://ecotrust-canada.github.io/markdown-toc
 
 ## Links 
 * https://github.blog/2020-04-09-github-protips-tips-tricks-hacks-and-secrets-from-lee-reilly/
