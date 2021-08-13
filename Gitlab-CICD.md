@@ -52,6 +52,6 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 | CICD_GIT_USER | User used to authenticate against CICD git |  |
 | CICD_GIT_PASSWORD | User password used to authenticate against cicd git |  |
 | VDK_API_TOKEN | OAuth2 (CSP) API token used to authenticate against Control Service API |  |
-| VDK_CONTROL_SERVICE_REST_API_URL | Control Service API URI deployed in demo/cicd environment | http://a5424653167db4d01b3acf66ec2ac8d9-481011980.us-west-1.elb.amazonaws.com:8092 |
-| VDK_TRINO_HOST | Trino database hostname deployed in our demo/cicd env | a0746cce7faba42abaf75ca475020eea-1793043115.us-west-1.elb.amazonaws.com  |
+| VDK_CONTROL_SERVICE_REST_API_URL | Control Service API URI deployed in demo/cicd environment | http://a010b26b2031444dba0746b7095c65dc-1803809837.us-west-1.elb.amazonaws.com:8092  |
+| VDK_TRINO_HOST | Trino database hostname deployed in our demo/cicd env ; use kubectl port-forward service/test-trino 8080:8080 to access locally | test-trino |
 | VDK_TRINO_PORT | Trino database port on which is deployed in our demo/cicd env | 8080 |
