@@ -1,9 +1,12 @@
+The page contains some recommendation to follow when preparing a new change (PR) 
+
+
 ### Self-evaluate Change/Feature Proposal
 
 Before suggesting a change/feature to an open source project, think if this change only serves your needs, or it is broader, that is good for the project itself because it serves multiple users. If it is a very specific change limited in its usefulness, can it be generalised to meet the needs of more users? If yes, propose the more broadly useful feature.
 Reach out to us and the community - through slack, mail to discuss your idea. We are happy to help.
 
-### Submit Design
+### Submit Design (if needed)
 
 For more complex features/changes, submitting your design is valuable, if possible,  before you even write a single line of code. This may involve choice of data structures, configuration parameters, other support services, scalability considerations and its interface. It is vastly more efficient and easier to discuss a design and  address concerns at this stage than change an implementation. If you are aware of possible alternative solutions to the problem, describe why you think your solution approach is the best.
 That said, in some cases one may actually need to do some prototyping  to even suggest a viable design, one that meets requirements. We can discuss together what is appropriate for this case.
