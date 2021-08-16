@@ -45,11 +45,11 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 | AWS_DEFAULT_REGION | Default region where AWS EKS (kubernetes) | us-west-1 |
 | AWS_ACCESS_KEY_ID | Used to authenticate against AWS to get access to kubernetes |  |
 | AWS_SECRET_ACCESS_KEY | Used to authenticate against AWS to get access to kubernetes |  |
-| CICD_CONTAINER_REGISTRY_URI | Container registry used to house cicd/demo data job images | ghcr.io/tozka |
-| CICD_CONTAINER_REGISTRY_USER_NAME | User used to authenticate against cicd container registry | tozka |
+| CICD_CONTAINER_REGISTRY_URI | Container registry used to house cicd/demo data job images | ghcr.io/versatile-data-kit-dev/dp |
+| CICD_CONTAINER_REGISTRY_USER_NAME | User used to authenticate against cicd container registry | versatile-data-kit-dev |
 | CICD_CONTAINER_REGISTRY_USER_PASSWORD | User password used to authenticate against cicd container registry |  |
-| CICD_GIT_URI | CICD Git uri used to house cicd/demo data jobs sources | https://github.com/tozka/cicd-data-jobs.git |
-| CICD_GIT_USER | User used to authenticate against CICD git |  |
+| CICD_GIT_URI | CICD Git uri used to house cicd/demo data jobs sources | github.com/versatile-data-kit-dev/cicd-data-jobs.git |
+| CICD_GIT_USER | User used to authenticate against CICD git | versatile-data-kit-dev |
 | CICD_GIT_PASSWORD | User password used to authenticate against cicd git |  |
 | VDK_API_TOKEN | OAuth2 (CSP) API token used to authenticate against Control Service API |  |
 | VDK_CONTROL_SERVICE_REST_API_URL | Control Service API URI deployed in demo/cicd environment | http://a010b26b2031444dba0746b7095c65dc-1803809837.us-west-1.elb.amazonaws.com:8092  |
