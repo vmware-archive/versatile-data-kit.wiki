@@ -8,3 +8,4 @@ Other useful materials:
 - [Markdown tricks & tips](https://github.com/vmware/versatile-data-kit/wiki/Markdown-tricks-&-tips)
 - [[Dev How tos]]
 - [[CICD|Gitlab CICD]]
+- [[How to prepare a new PR]]
