@@ -38,7 +38,7 @@ It's recommended to start with changes in user-facing interfaces necessary - mak
 
 Commit messages are invaluable in understanding the project and down the road are invaluable in troubleshooting problems. Your message should contain the what and why of the change. While the reviewer will evaluate if you have achieved what you say you seek to achieve,   providing  the Why eliminates guessing on the part of the reviewer on why the patch even exists. Further  in the commit message should include test results  and itemise any and all tests that were not performed. The latter often stems from a  lack of some special purpose hardware or inability to access some cloud instance.
 
-The template for all commit messages is described in [git-commit-template.txt](./support/git-commit-template.txt)
+The template for all commit messages is described in [git-commit-template.txt](https://github.com/vmware/versatile-data-kit/blob/main/support/git-commit-template.txt)
 
 ### Address Reviews Thoughtfully.
 
