@@ -17,6 +17,17 @@ Request access to get access to the CICD
 
 CICD deploys (automatically) on each change the latest version of Control Service and quickstart-vdk. This is used either for demo purposes or by automated release acceptance tests. 
 
+# How to connect to CICD Kubernetes 
+
+- Get KUBECONFIG from either LastPass (if you have access ask the team) or from Gitlab Variables. 
+- You need to also install [aws-iam-authenticator](https://docs.aws.amazon.com/eks/latest/userguide/install-aws-iam-authenticator.html)
+- And set following variables (see CICD Variabels below - their vlaues can be goton from Gitlab Variables or LastPass)
+```
+export KUBECONFIG=.. 
+export AWS_ACCESS_KEY_ID=..
+export AWS_SECRET_ACCESS_KEY=..
+```
+
 # Variables 
 
 The following variables are used by the CICD. 
