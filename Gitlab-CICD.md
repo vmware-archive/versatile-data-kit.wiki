@@ -1,8 +1,8 @@
 :warning: In progress 
 
 <sub>(toc generated using https://ecotrust-canada.github.io/markdown-toc)</sub>
-
 - [CICD/Demo Installation of Versatile Data Kit](#cicd-demo-installation-of-versatile-data-kit)
+- [How to connect to CICD Kubernetes](#how-to-connect-to-cicd-kubernetes)
 - [Variables](#variables)
   * [Build and release related variables](#build-and-release-related-variables)
   * [CICD Demo installation variables](#cicd-demo-installation-variables)
