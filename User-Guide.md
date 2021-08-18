@@ -12,6 +12,7 @@
 - [Data Job Execution](#data-job-execution)
 - [Resiliency](#resiliency)
 - [Data Jobs Development Workflow](#data-jobs-development-workflow)
+- [Data Jobs Development Lifecycle](#data-jobs-development-lifecycle)
 
 <!-- Table of contents generated with markdown-toc: http://ecotrust-canada.github.io/markdown-toc -->
 
@@ -241,3 +242,7 @@ Once deployed, (if operators of Control Service have enabled it) data jobs will 
 The deployment/un-deployment/modification of Data Jobs is done using VDK Command Line interface (which is user friendly wrapper against Control Service API).
 
 See `vdk --help` for full details and examples on how those commands work.
+
+# Data Jobs Development Lifecycle
+
+![](vdk-data-job-lifecycle-state-diagram.png)
