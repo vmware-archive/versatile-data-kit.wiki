@@ -21,7 +21,7 @@ CICD deploys (automatically) on each change the latest version of Control Servic
 
 - Get KUBECONFIG from either LastPass (if you have access ask the team) or from Gitlab Variables. 
 - You need to also install [aws-iam-authenticator](https://docs.aws.amazon.com/eks/latest/userguide/install-aws-iam-authenticator.html)
-- And set following variables (see CICD Variabels below - their vlaues can be goton from Gitlab Variables or LastPass)
+- And set the following variables (see CICD Variables below for definitions - their values can be taken from Gitlab Variables or LastPass)
 ```
 export KUBECONFIG=.. 
 export AWS_ACCESS_KEY_ID=..
