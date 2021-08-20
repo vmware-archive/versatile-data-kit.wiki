@@ -39,12 +39,6 @@ pip install vdk-plugin-name
 ```
 See [plugins page](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md) for more info.
 
-### Licenses
-
-To generate licenses report for dependencies, [build vdk-core](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/CONTRIBUTING.md#local-build) and [build vdk-control-cli](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-control-cli/CONTRIBUTING.md#build), then run:
-```
-pip-licenses --format=html > dependency_license.html
-```
 
 # Install control service server
 
@@ -74,12 +68,4 @@ vdk --help
 vdk create -u <URI-YOU-GOT-FROM-helm-install-OUTPUT>
 ```
 
-### Licenses
-
-To generate licenses report for dependencies, found per module in ```build/reports/dependency-license```:
-```
-./gradlew :base:generateLicenseReport
-./gradlew :pipelines_control_service:generateLicenseReport
-./model/gradlew generateLicenseReport
-```
 
