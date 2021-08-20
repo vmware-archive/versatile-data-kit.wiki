@@ -37,7 +37,7 @@ VDK comes with number plugins that can be installed to change or extend behaviou
 ```bash
 pip install vdk-plugin-name
 ```
-See [plugins page](plugins.md) for more info.
+See [plugins page](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md) for more info.
 
 ### Licenses
 
