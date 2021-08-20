@@ -52,8 +52,8 @@ It is installed using helm.
 ### Install Versatile Data Kit Control Service
 
 ```bash
-helm repo add bitnami https://charts.bitnami.com/bitnami
-helm install bitnami/pipelines-control-service
+helm repo add vdk-gitlab https://gitlab.com/api/v4/projects/28814611/packages/helm/stable
+helm install my-release vdk-gitlab/pipelines-control-service 
 ```
 Read more about the installation in the [Versatile Data Kit Control Service Chart Github repository](https://github.com/vmware/versatile-data-kit/tree/main/projects/control-service/projects/helm_charts/pipelines-control-service)
 
