@@ -9,3 +9,4 @@ Other useful materials:
 - [[Dev How tos]]
 - [[CICD|Gitlab CICD]]
 - [[How to prepare a new PR]]
+- [[Dependencies licensing]]
