@@ -5,7 +5,7 @@ Examples use cases solved with
 - Ingest data from REST API into Database (Data Lake) (not ready - todo)
 - Ingesting data from DB into Database (Data Lake) (not ready - todo)
 - Ingesting a CSV file into Database (Data Lake) (not ready - todo)
-- Processing Data Lake data using SQL and local database(not ready - todo)
+- [[Processing Data Lake data using SQL and local database]] (in progress)
 - Processing Data Lake data using VDK templates and Big Data database (Presto/Trino) (not ready - todo)
 - Incremental ingestion using Job Properties  (not ready - todo)
 - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)
