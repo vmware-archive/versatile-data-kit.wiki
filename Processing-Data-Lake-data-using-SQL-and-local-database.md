@@ -2,7 +2,7 @@
 
 In this example we will use the Versatile Data Kit to to develop a processing Data Job. This job will read data from a local SQLite database, process it and write the result to the same database.
 
-Before you continue, make sure you are familiar with the Getting Started section of the wiki.
+Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
 You can follow along and run this example Data Job on your machine to get first hand experience working with Data Jobs or you can use the code afforded as a template and extend it to make a Data Job that fits your use case more closely.
 
