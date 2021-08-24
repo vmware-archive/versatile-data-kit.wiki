@@ -53,11 +53,11 @@ This Python step consists of three queries:
  - The second query creates the table we will be inserting data into;
  - The third query inserts the specified columns from the `employees` table into the `employees_simplified` table.
 
-To run the Data Job, navigate to the parent directory of the Job, and run the following command from a terminal:
+To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
 vdk run sqlite-example-job/
 ```
-Upon successful completion of the Data Job, you should see a log similar to this:
+Upon successful completion of the Data Job, we should see a log similar to this:
 ```
 2021-08-23 16:52:26,971=1629726747[VDK] job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1629726746-b15eb2-5ce774]- Data Job execution summary: {
   "data_job_name": "job",
@@ -79,4 +79,22 @@ Upon successful completion of the Data Job, you should see a log similar to this
   "exception": null
 }
 ```
-After running the Data Job, you can open the SQLite database and you will find a new table called `employees_simplified` with the appropriate data inside.
+
+After running the Data Job, we can check whether the new table was populated correctly by using the `sqlite-query` command, afforded to us by the `vdk-sqlite` plugin, which we can use to execute queries against the configured SQLite database without having to set up a Data Job:
+```
+vdk sqlite-query -q 'SELECT * FROM employees_simplified'
+```
+
+And we should see the following output:
+```
+-  --------  --------  ------------------------
+1  Adams     Andrew    andrew@chinookcorp.com
+2  Edwards   Nancy     nancy@chinookcorp.com
+3  Peacock   Jane      jane@chinookcorp.com
+4  Park      Margaret  margaret@chinookcorp.com
+5  Johnson   Steve     steve@chinookcorp.com
+6  Mitchell  Michael   michael@chinookcorp.com
+7  King      Robert    robert@chinookcorp.com
+8  Callahan  Laura     laura@chinookcorp.com
+-  --------  --------  ------------------------
+```
