@@ -1,10 +1,10 @@
 ## Overview
 
-In this example we will use the Versatile Data Kit to to develop a processing Data Job. This job will read data from a local SQLite database, process it and write the result to the same database.
+In this example we will use the Versatile Data Kit to develop a processing Data Job. This job will read data from a local SQLite database, process it and write the result to the same database.
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
-You can follow along and run this example Data Job on your machine to get first hand experience working with Data Jobs or you can use the code afforded as a template and extend it to make a Data Job that fits your use case more closely.
+You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the code afforded as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## Database
 
@@ -49,9 +49,9 @@ def run(job_input):
 
 ```
 This Python step consists of three queries:
- - The first query deletes the new table if it exists. This query only serves to make the Data Job repeatable;
- - The second query creates the table we will be inserting data into;
- - The third query inserts the specified columns from the `employees` table into the `employees_simplified` table.
+- The first query deletes the new table if it exists. This query only serves to make the Data Job repeatable;
+- The second query creates the table we will be inserting data into;
+- The third query inserts the specified columns from the `employees` table into the `employees_simplified` table.
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
@@ -85,7 +85,7 @@ After running the Data Job, we can check whether the new table was populated cor
 vdk sqlite-query -q 'SELECT * FROM employees_simplified'
 ```
 
-And we should see the following output:
+We should see the following output:
 ```
 -  --------  --------  ------------------------
 1  Adams     Andrew    andrew@chinookcorp.com
