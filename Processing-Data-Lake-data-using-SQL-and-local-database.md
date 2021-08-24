@@ -26,7 +26,7 @@ pip install quickstart-vdk
 
 Your instance of Versatile Data Kit is pre-configured to connect to a SQLite database. We must, however, declare the path of the database we just downloaded as an environment variable.
 ```sh
-export DB_DEFAULT_TYPE=*insert path to the SQLite database file*
+export VDK_SQLITE_FILE=*insert path to the SQLite database file*
 ```
 
 ## Data Job
@@ -80,7 +80,7 @@ Upon successful completion of the Data Job, we should see a log similar to this:
 }
 ```
 
-After running the Data Job, we can check whether the new table was populated correctly by using the `sqlite-query` command, afforded to us by the `vdk-sqlite` plugin, which we can use to execute queries against the configured SQLite database without having to set up a Data Job:
+After running the Data Job, we can check whether the new table was populated correctly by using the `sqlite-query` command afforded to us by the `vdk-sqlite` plugin, which we can use to execute queries against the configured SQLite database without having to set up a Data Job:
 ```
 vdk sqlite-query -q 'SELECT * FROM employees_simplified'
 ```
