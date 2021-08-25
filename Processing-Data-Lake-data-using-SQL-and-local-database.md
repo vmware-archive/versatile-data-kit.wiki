@@ -33,44 +33,73 @@ export VDK_SQLITE_FILE=*insert path to the SQLite database file*
 
 The purpose of our Data Job `sqlite-example-job` is to extract some of the columns from the `employees` table in our database and insert them into a newly-created table called `employees_simplified`.
 
-Our data job consists of one Python step called `10_python_step.py`. The reason the step name is prefixed by 10 is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
-```python
-def run(job_input):
-    job_input.execute_query("DROP TABLE IF EXISTS employees_simplified")
-    job_input.execute_query(
-        "CREATE TABLE employees_simplified (EmployeeId, LastName, FirstName, Email);"
-    )
-    job_input.execute_query(
-        """
-        INSERT INTO employees_simplified
-        SELECT EmployeeId, LastName, FirstName, Email FROM employees;
-        """
-    )
+Our data job consists of three SQL steps. The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
 
-```
-This Python step consists of three queries:
-- The first query deletes the new table if it exists. This query only serves to make the Data Job repeatable;
-- The second query creates the table we will be inserting data into;
-- The third query inserts the specified columns from the `employees` table into the `employees_simplified` table.
+<details>
+<summary>10_delete_table.sql</summary>
+<pre>
+DROP TABLE IF EXISTS employees_simplified;
+</pre>
+</details>
+
+<details>
+<summary>20_create_table.sql</summary>
+<pre>
+CREATE TABLE employees_simplified (EmployeeId, LastName, FirstName, Email);
+</pre>
+</details>
+
+<details>
+<summary>30_do_processing.sql</summary>
+<pre>
+INSERT INTO employees_simplified
+SELECT EmployeeId, LastName, FirstName, Email FROM employees;
+</pre>
+</details>
+
+Each SQL step is a separate query:
+- The first step deletes the new table if it exists. This query only serves to make the Data Job repeatable;
+- The second step creates the table we will be inserting data into;
+- The third step inserts the specified columns from the `employees` table into the `employees_simplified` table.
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
 vdk run sqlite-example-job/
 ```
 Upon successful completion of the Data Job, we should see a log similar to this:
-```
-2021-08-23 16:52:26,971=1629726747[VDK] job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1629726746-b15eb2-5ce774]- Data Job execution summary: {
-  "data_job_name": "job",
-  "execution_id": "1629726746-b15eb2",
-  "start_time": "2021-08-23T13:52:26.961664",
-  "end_time": "2021-08-23T13:52:26.971332",
+<details>
+<summary>Result logs</summary>
+<pre>
+2021-08-25 13:33:24,587=1629887605[VDK] sqlite-example-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1629887604-dfa79f-075626]- Data Job execution summary: {
+  "data_job_name": "sqlite-example-job",
+  "execution_id": "1629887604-dfa79f",
+  "start_time": "2021-08-25T10:33:24.579276",
+  "end_time": "2021-08-25T10:33:24.587073",
   "status": "success",
   "steps_list": [
     {
-      "name": "10_python_step.py",
-      "type": "python",
-      "start_time": "2021-08-23T13:52:26.961688",
-      "end_time": "2021-08-23T13:52:26.971303",
+      "name": "10_drop_table.sql",
+      "type": "sql",
+      "start_time": "2021-08-25T10:33:24.579297",
+      "end_time": "2021-08-25T10:33:24.583591",
+      "status": "success",
+      "details": null,
+      "exception": null
+    },
+    {
+      "name": "20_create_table.sql",
+      "type": "sql",
+      "start_time": "2021-08-25T10:33:24.583630",
+      "end_time": "2021-08-25T10:33:24.585494",
+      "status": "success",
+      "details": null,
+      "exception": null
+    },
+    {
+      "name": "30_do_processing.sql",
+      "type": "sql",
+      "start_time": "2021-08-25T10:33:24.585527",
+      "end_time": "2021-08-25T10:33:24.587052",
       "status": "success",
       "details": null,
       "exception": null
@@ -78,7 +107,8 @@ Upon successful completion of the Data Job, we should see a log similar to this:
   ],
   "exception": null
 }
-```
+</pre>
+</details>
 
 After running the Data Job, we can check whether the new table was populated correctly by using the `sqlite-query` command afforded to us by the `vdk-sqlite` plugin, which we can use to execute queries against the configured SQLite database without having to set up a Data Job:
 ```
@@ -98,3 +128,7 @@ We should see the following output:
 8  Callahan  Laura     laura@chinookcorp.com
 -  --------  --------  ------------------------
 ```
+
+## What's next
+
+# TODO: Include a reference to the next example here once we've done the basic ones and decided on an ordering for them.
