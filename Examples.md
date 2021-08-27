@@ -3,7 +3,7 @@ Examples use cases solved with
 
 - [[Hello World Data Job|getting started]]
 - Ingest data from REST API into Database (Data Lake) (not ready - todo)
-- Ingesting data from DB into Database (Data Lake) (not ready - todo)
+- [[Ingesting data from DB into Database (Data Lake)]] (in progress)
 - Ingesting a CSV file into Database (Data Lake) (not ready - todo)
 - [[Processing Data Lake data using SQL and local database]] (in progress)
 - Processing Data Lake data using VDK templates and Big Data database (Presto/Trino) (not ready - todo)
