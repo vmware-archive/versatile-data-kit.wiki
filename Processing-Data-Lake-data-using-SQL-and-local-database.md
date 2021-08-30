@@ -52,7 +52,7 @@ Our data job consists of three SQL steps. The reason the step names are prefixed
 
 Click on each filename to expand the contents of the file.
 <details>
-<summary>10_delete_table.sql</summary>
+<summary>10_drop_table.sql</summary>
 <pre>
 DROP TABLE IF EXISTS customer_count_per_employee;
 </pre>
