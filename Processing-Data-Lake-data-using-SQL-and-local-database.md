@@ -4,18 +4,19 @@ In this example we will use the Versatile Data Kit to develop a processing Data 
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
-You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the code afforded as a template and extend it to make a Data Job that fits your use case more closely.
+You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the code, which is available [here](https://github.com/vmware/versatile-data-kit/examples/sqlite-example-job) as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## Database
 
-We will be using the chinook SQLite database. It is available from [here](https://www.sqlitetutorial.net/sqlite-sample-database/). You can also download it through a Unix-based terminal using the following commands, provided you have the `curl` and `unzip` tools installed:
+We will be using the chinook SQLite database. It is available from [here](https://www.sqlitetutorial.net/sqlite-sample-database/). Users of Unix-based operating systems can download it using the following commands, provided you have the `curl` and `unzip` tools installed:
 ```sh
 curl https://www.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip >> chinook.zip
 unzip chinook.zip
 rm -r chinook.zip
 ```
-
 You should now find a `chinook.db` file in the same directory that you downloaded the original zip file in.
+
+Alternatively, Windows users can download the zip file through the provided link, and extract it in a convenient location.
 
 ## Configuration
 
@@ -31,36 +32,50 @@ export VDK_SQLITE_FILE=*insert path to the SQLite database file*
 
 ## Data Job
 
-The purpose of our Data Job `sqlite-example-job` is to extract some of the columns from the `employees` table in our database and insert them into a newly-created table called `employees_simplified`.
+The structure of our Data Job is as follows:
+
+```
+sqlite-example-job/
+├── 10_drop_table.sql
+├── 20_create_table.sql
+├── 30_do_processing.sql
+```
+Note that the name of a data job is defined by the name of the directory in which its steps are contained.
+
+The purpose of our Data Job `sqlite-example-job` is to extract the EmployeeId and names of employees who work with customers, and the number of customers they work with, and insert them into a newly-created table called `customer_count_per_employee`.
 
 Our data job consists of three SQL steps. The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
 
 <details>
 <summary>10_delete_table.sql</summary>
 <pre>
-DROP TABLE IF EXISTS employees_simplified;
+DROP TABLE IF EXISTS customer_count_per_employee;
 </pre>
 </details>
 
 <details>
 <summary>20_create_table.sql</summary>
 <pre>
-CREATE TABLE employees_simplified (EmployeeId, LastName, FirstName, Email);
+CREATE TABLE customer_count_per_employee (EmployeeId, EmployeeFirstName, EmployeeLastName, CustomerCount);
 </pre>
 </details>
 
 <details>
 <summary>30_do_processing.sql</summary>
 <pre>
-INSERT INTO employees_simplified
-SELECT EmployeeId, LastName, FirstName, Email FROM employees;
+INSERT INTO customer_count_per_employee
+SELECT SupportRepId, employees.FirstName, employees.LastName, COUNT(CustomerId)
+FROM (customers INNER JOIN employees ON customers.SupportRepId = employees.EmployeeId)
+GROUP BY SupportRepId;
 </pre>
 </details>
 
 Each SQL step is a separate query:
 - The first step deletes the new table if it exists. This query only serves to make the Data Job repeatable;
 - The second step creates the table we will be inserting data into;
-- The third step inserts the specified columns from the `employees` table into the `employees_simplified` table.
+- The third step performs the described processing and inserts the new data into the `customer_count_per_employee` table.
+
+All three of these files must be located in the same `/sqlite-example-job/` directory.
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
@@ -70,18 +85,18 @@ Upon successful completion of the Data Job, we should see a log similar to this:
 <details>
 <summary>Result logs</summary>
 <pre>
-2021-08-25 13:33:24,587=1629887605[VDK] sqlite-example-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1629887604-dfa79f-075626]- Data Job execution summary: {
+2021-08-30 09:34:42,143=1630305282[VDK] sqlite-example-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630305281-1bffad-30ea28]- Data Job execution summary: {
   "data_job_name": "sqlite-example-job",
-  "execution_id": "1629887604-dfa79f",
-  "start_time": "2021-08-25T10:33:24.579276",
-  "end_time": "2021-08-25T10:33:24.587073",
+  "execution_id": "1630305281-1bffad",
+  "start_time": "2021-08-30T06:34:42.131133",
+  "end_time": "2021-08-30T06:34:42.142670",
   "status": "success",
   "steps_list": [
     {
       "name": "10_drop_table.sql",
       "type": "sql",
-      "start_time": "2021-08-25T10:33:24.579297",
-      "end_time": "2021-08-25T10:33:24.583591",
+      "start_time": "2021-08-30T06:34:42.131158",
+      "end_time": "2021-08-30T06:34:42.138567",
       "status": "success",
       "details": null,
       "exception": null
@@ -89,8 +104,8 @@ Upon successful completion of the Data Job, we should see a log similar to this:
     {
       "name": "20_create_table.sql",
       "type": "sql",
-      "start_time": "2021-08-25T10:33:24.583630",
-      "end_time": "2021-08-25T10:33:24.585494",
+      "start_time": "2021-08-30T06:34:42.138622",
+      "end_time": "2021-08-30T06:34:42.140758",
       "status": "success",
       "details": null,
       "exception": null
@@ -98,8 +113,8 @@ Upon successful completion of the Data Job, we should see a log similar to this:
     {
       "name": "30_do_processing.sql",
       "type": "sql",
-      "start_time": "2021-08-25T10:33:24.585527",
-      "end_time": "2021-08-25T10:33:24.587052",
+      "start_time": "2021-08-30T06:34:42.140801",
+      "end_time": "2021-08-30T06:34:42.142646",
       "status": "success",
       "details": null,
       "exception": null
@@ -112,23 +127,18 @@ Upon successful completion of the Data Job, we should see a log similar to this:
 
 After running the Data Job, we can check whether the new table was populated correctly by using the `sqlite-query` command afforded to us by the `vdk-sqlite` plugin, which we can use to execute queries against the configured SQLite database without having to set up a Data Job:
 ```
-vdk sqlite-query -q 'SELECT * FROM employees_simplified'
+vdk sqlite-query -q 'SELECT * FROM customer_count_per_employee'
 ```
 
 We should see the following output:
 ```
--  --------  --------  ------------------------
-1  Adams     Andrew    andrew@chinookcorp.com
-2  Edwards   Nancy     nancy@chinookcorp.com
-3  Peacock   Jane      jane@chinookcorp.com
-4  Park      Margaret  margaret@chinookcorp.com
-5  Johnson   Steve     steve@chinookcorp.com
-6  Mitchell  Michael   michael@chinookcorp.com
-7  King      Robert    robert@chinookcorp.com
-8  Callahan  Laura     laura@chinookcorp.com
--  --------  --------  ------------------------
+-  --------  -------  --
+3  Jane      Peacock  21
+4  Margaret  Park     20
+5  Steve     Johnson  18
+-  --------  -------  --
 ```
 
 ## What's next
 
-# TODO: Include a reference to the next example here once we've done the basic ones and decided on an ordering for them.
+You can find a list of all Versatile Data Kit examples [here](https://github.com/vmware/versatile-data-kit/wiki/Examples).
