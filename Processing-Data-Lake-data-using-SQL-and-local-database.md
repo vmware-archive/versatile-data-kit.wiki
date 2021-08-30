@@ -4,7 +4,11 @@ In this example we will use the Versatile Data Kit to develop a processing Data 
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
-You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the code, which is available [here](https://github.com/vmware/versatile-data-kit/examples/sqlite-example-job) as a template and extend it to make a Data Job that fits your use case more closely.
+## Code
+
+The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/examples/sqlite-example-job).
+
+You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## Database
 
