@@ -46,6 +46,7 @@ The purpose of our Data Job `sqlite-example-job` is to extract the EmployeeId an
 
 Our data job consists of three SQL steps. The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
 
+Click on each filename to expand the contents of the file.
 <details>
 <summary>10_delete_table.sql</summary>
 <pre>
