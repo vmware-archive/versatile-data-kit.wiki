@@ -7,21 +7,23 @@
 3. Add the following configuration
 ```
 {
-"name": "Python: VDK",
-"type": "python",
-"request": "launch",
-"program": "",
-"args": ["-m", "taurus.vdk.cli_entry", "run", "${workspaceFolder}"],
-"console": "externalTerminal"
-
+    "configurations": [
+        {
+            "name": "Python: VDK",
+            "type": "python",
+            "request": "launch",
+            "module": "taurus.vdk.cli_entry",
+            "args": [
+                "run",
+                "${workspaceFolder}"
+            ],
+        }
+    ]
 }
 ```
-4. Open workspace settings ($(pwd)/.vscode/settings.json)
-5. Add the following line:
-```
-"python.pythonPath": "/path_to_vdk_virtual_environment/.../bin/python"
-```
-6.Happy debugging :smile:
+4. [Select interpreter](https://code.visualstudio.com/docs/python/environments#_select-and-activate-an-environment) where vdk is installed : 
+
+![](https://code.visualstudio.com/assets/docs/python/environments/select-interpreters-command.png)
 
 ## IntelliJ
 
