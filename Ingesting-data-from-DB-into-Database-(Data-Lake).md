@@ -90,9 +90,10 @@ CREATE TABLE backup_employees (
 <pre>
 import sqlite3
 
-
 def run(job_input):
-    db_connection = sqlite3.connect("chinook.db") # if chinook.db file is not in your current directory, replace "chinook.db" with the path to your chinook.db file
+    db_connection = sqlite3.connect(
+        "chinook.db"
+    )  # if chinook.db file is not in your current directory, replace "chinook.db" with the path to your chinook.db file
     cursor = db_connection.cursor()
     cursor.execute("SELECT * FROM employees")
     job_input.send_tabular_data_for_ingestion(
