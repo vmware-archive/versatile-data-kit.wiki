@@ -25,7 +25,7 @@ Drill down in [[Problems]]
 
 See [[Getting Started]] if you are impatient to get started quickly.
 
-Afterwards jump into more complex [[examples]]
+Afterwards jump into more complex [[examples]].
 
 # Features
 
