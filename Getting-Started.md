@@ -1,7 +1,7 @@
 
 VDK helps you with developing, testing and debugging [[Data Jobs|dictionary#data-job]] on your laptop.
 
-The purpose of this page is to go over anatomy of a Data Job and walk you through simple Hello World example
+The purpose of this page is to go over the anatomy of a Data Job and walk you through a simple Hello World example.
 
 
 ## Install VDK
@@ -30,7 +30,7 @@ hello-world/
 ├── 10_hello_world.py
 ```
 
-The name of the data job is defined by the name of the directory. In this case, we've named the data job: hello-world
+The name of the data job is defined by the name of the directory. In this case, we have named the data job: hello-world
 
 10_hello_world.py is a python step that will print "HELLO WORLD" to the console.
 
