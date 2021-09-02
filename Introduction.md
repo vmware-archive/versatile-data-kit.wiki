@@ -3,13 +3,13 @@ Versatile Data Kit is a data engineering framework that enables Data Engineers t
 
 # What Problem Does Versatile Data Kit Solve?
 
-In short, we try to make data engineers, data analysts, and data scientist life easier and more efficient.
+In short, we try to make data engineers, data analysts, and data scientists life easier and more efficient.
 
 The more data we have, the more we can automate business value, however, more data means more cost. To achieve a positive return of investment on data we need a data system whose value grows faster than its cost. 
 
 Versatile Data Kit aims to optimize the work of data engineers at every step of the engineering cycle. 
 
-During development, versatile data kit automates and simplifies a lot of complex transformation and data integration tasks by removing boilerplate and engineers can focus only on data modeling logic like the ability to ingest data seamlessly, create declarative transformations using only a SQL, implementing common data patterns like Kimbal or Slowly changing dimensions type of transformations. 
+During development, Versatile Data Kit automates and simplifies a lot of complex transformation and data integration tasks by removing boilerplate and engineers can focus only on data modeling logic like the ability to ingest data seamlessly, create declarative transformations using only SQL, implementing common data patterns like Kimbal or Slowly Changing Dimension types of transformations. 
 
 During deployment, Versatile Data Kit takes care of building packaging and scheduling the data applications. 
 
@@ -33,7 +33,7 @@ See [[Versatile Data Kit features|features]] for a list of features.
  
 # User Guide 
 
-[[User Guide]] is the most detailed documentation aimed at Data Engineers and Scientists wanting to use VDK.  If you have a question and the answer is not there, tell us (open an issue), and we will update it.
+[[User Guide]] is the most detailed documentation aimed at Data Engineers and Scientists wanting to use VDK. If you have a question and the answer is not there, tell us (open an issue), and we will update it.
 
 # Operators Guide 
 
