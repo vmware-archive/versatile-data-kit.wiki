@@ -88,8 +88,7 @@ CREATE TABLE backup_employees (
 <details>
 <summary>30_ingest_to_table.py</summary>
 <pre>
-import sqlite3
-
+import sqlite3<br>
 def run(job_input):
     db_connection = sqlite3.connect(
         "chinook.db"
