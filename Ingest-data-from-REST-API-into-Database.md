@@ -4,7 +4,11 @@ In this example we will use the Versatile Data Kit to [ingest](https://github.co
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
-You can follow along and run this example [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary) on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the code, which is available [here](https://github.com/vmware/versatile-data-kit/examples/rest-ingestion-example) as a template and extend it to make a Data Job that fits your use case more closely.
+## Code
+
+The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/examples/rest-ingestion-example).
+
+You can follow along and run this example [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary) on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## Database
 
