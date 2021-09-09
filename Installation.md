@@ -27,6 +27,7 @@ See help to see what you can do:
 ```bash
 vdk --help
 ```
+Check out [[Getting Started]] to create your first data job.
 
 ### Optional features 
 
