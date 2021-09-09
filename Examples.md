@@ -2,7 +2,7 @@
 Examples use cases solved with 
 
 - [[Hello World Data Job|getting started]]
-- [[Ingest data from REST API into Database]]
+- [[Ingesting data from REST API into Database]]
 - [[Ingesting data from DB into Database (Data Lake)]]
 - [[Ingesting data from S3 into Database (Data Lake)]]
 - [[Processing Data Lake data using SQL and local database]]
