@@ -2,10 +2,10 @@
     + [Prerequisites](#prerequisites)
     + [Installation](#installation)
     + [Optional features](#optional-features)
-- [Install control service server](#install-control-service-server)
-    + [Prerequisites](#prerequisites-1)
-    + [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
-    + [Use](#use)
+- [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
+  * [Install locally](#install-locally)
+  * [Install in Production](#install-in-production)
+
 
 <!-- <a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a> -->
 
