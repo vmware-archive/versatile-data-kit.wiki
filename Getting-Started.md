@@ -118,21 +118,5 @@ HELLO WORLD
 
 ### What is next ? 
 
-#### Ingest data from external system 
-
-Let's see how to get data from external API to our database 
-
-#### Model and transform your data in queriable format 
-
-You can see an example of running SQL transformation jobs  here
-
-#### Publish report
-
-Let's publish Tableau report
-
-#### Deploy a Data Job
-You can find information on how to deploy a Data Job to run on managed runtime environment (in Kubernetes) and other useful information in the [[Versatile Data Kit User Guide|User Guide]]
-
-#### More examples 
 
 Other examples you can see at [[Examples]]
