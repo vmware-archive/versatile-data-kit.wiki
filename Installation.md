@@ -37,18 +37,36 @@ pip install vdk-plugin-name
 See [plugins page](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md) for more info.
 
 
-# Install control service server
+# Install Versatile Data Kit Control Service
 
 Versatile Data Kit includes Control Service server enabling deploying, managing and monitoring data jobs.
-It is installed using helm.
 
-### Prerequisites
+## Install locally  
+
+
+**Prerequisites**
 
 - Install [helm](https://helm.sh/docs/intro/install)
-- Install kubernetes distribution. If you're new to kubernetes, we recommend [minikube](https://minikube.sigs.k8s.io/docs/start)
 - Install [docker](https://docs.docker.com/get-docker)
+- Install [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation)
 
-### Install Versatile Data Kit Control Service
+Then run:
+
+```bash 
+   vdk server --install 
+```
+This will install Control Service on your local machine and configure local installation of vdk to use it. 
+
+## Install in Production
+
+In production, use the helm chart to install and configure it. 
+
+**Prerequisites**
+
+- Install [helm](https://helm.sh/docs/intro/install)
+- Kubernetes
+
+Then run
 
 ```bash
 helm repo add vdk-gitlab https://gitlab.com/api/v4/projects/28814611/packages/helm/stable
@@ -56,7 +74,7 @@ helm install my-release vdk-gitlab/pipelines-control-service
 ```
 Read more about the installation in the [Versatile Data Kit Control Service Chart Github repository](https://github.com/vmware/versatile-data-kit/tree/main/projects/control-service/projects/helm_charts/pipelines-control-service)
 
-### Use
+**Use**
 
 ```bash
 # see Help to see what you can do and start playing around
