@@ -6,7 +6,7 @@ Before you continue, make sure you are familiar with the [[Getting Started|getti
 
 ## Code
 
-The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/examples/rest-ingestion-example).
+The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/examples/ingest-from-rest-api-example).
 
 You can follow along and run this example [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary) on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
 
@@ -32,14 +32,14 @@ export VDK_INGEST_METHOD_DEFAULT=SQLITE
 The structure of our Data Job is as follows:
 
 ```
-rest-ingest-job/
+ingest-from-rest-api-example-job/
 ├── 10_delete_table.sql
 ├── 20_create_table.sql
 ├── 30_rest_ingest.py
 ```
 Note that the name of a data job is defined by the name of the directory its steps are contained in.
 
-The purpose of our Data Job `rest-ingest-job` is to make a GET request to a REST API, and then ingest the returned JSON
+The purpose of our Data Job `ingest-from-rest-api-example-job` is to make a GET request to a REST API, and then ingest the returned JSON
 to the target database.
 
 Our data job consists of two SQL steps and one Python step. Note that VDK allows us the mix Python and SQL steps in whatever order we would prefer.
@@ -81,14 +81,14 @@ def run(job_input):
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
-vdk run rest-ingest-job/
+vdk run ingest-from-rest-api-example-job/
 ```
 Upon successful completion of the Data Job, we should see a log similar to this:
 <details>
 <summary>Result logs</summary>
 <pre>
-2021-08-27 15:04:35,381=1630065875[VDK] rest-ingest-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630065872-e39532-3f42e6]- Data Job execution summary: {
-  "data_job_name": "rest-ingest-job",
+2021-08-27 15:04:35,381=1630065875[VDK] ingest-from-rest-api-example-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630065872-e39532-3f42e6]- Data Job execution summary: {
+  "data_job_name": "ingest-from-rest-api-example-job",
   "execution_id": "1630065872-e39532",
   "start_time": "2021-08-27T12:04:33.186862",
   "end_time": "2021-08-27T12:04:33.354630",
