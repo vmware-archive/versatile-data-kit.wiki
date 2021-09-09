@@ -10,6 +10,11 @@ You are invited to proceed and run the following example Data Job on your machin
 
 The Data Job name is: ingest-from-db-example-job.
 
+## Code
+
+The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-db-example).
+You can use it as a template and extend it to make a Data Job that fits your use case more closely.
+
 ## Database
 
 We will be using the chinook SQLite database as a source database. It is available [here](https://www.sqlitetutorial.net/sqlite-sample-database/).
@@ -174,11 +179,6 @@ We should see the following output:
 8  Callahan  Laura     IT Staff             6  1968-01-09 00:00:00  2004-03-04 00:00:00  923 7 ST NW                  Lethbridge  AB  Canada  T1H 1Y8  +1 (403) 467-3351  +1 (403) 467-8772  laura@chinookcorp.com
 -  --------  --------  -------------------  -  -------------------  -------------------  ---------------------------  ----------  --  ------  -------  -----------------  -----------------  ------------------------
 ```
-
-## Code
-
-The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-csv-example).
-You can use it as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## What's next
 
