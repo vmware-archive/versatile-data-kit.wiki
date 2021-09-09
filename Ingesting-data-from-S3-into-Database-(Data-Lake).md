@@ -10,6 +10,11 @@ You are invited to proceed and run the following example Data Job on your machin
 
 The Data Job name is: ingest-from-csv-example-job.
 
+## Code
+
+The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-csv-example).
+You can use it as a template and extend it to make a Data Job that fits your use case more closely.
+
 ## Source data
 
 For this example we use a public AWS S3 bucket which can be found [here](https://registry.opendata.aws/noaa-ghcn/). It is managed by [National Oceanic and Atmospheric Administration](https://registry.opendata.aws/collab/noaa/).
@@ -184,11 +189,6 @@ ITE00100554  17630104  TMIN  -24         E
 .
 -----------  --------  ----  ---      -  -
 ```
-
-## Code
-
-The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-csv-example).
-You can use it as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## What's next
 
