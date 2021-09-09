@@ -22,7 +22,6 @@ Versatile Data Kit CLI (VDK) requires Python 3.7+. If you're new to Python, we r
 ```bash
 pip install quickstart-vdk
 ```
-This will install VDK with support for sqlite and trino databases and job lifecycle management operations.
 
 See help to see what you can do:
 ```bash
