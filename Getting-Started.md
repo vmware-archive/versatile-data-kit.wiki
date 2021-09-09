@@ -119,4 +119,4 @@ HELLO WORLD
 ### What is next ? 
 
 
-Other examples you can see at [[Examples]]
+You can find a list of all Versatile Data Kit examples [here](https://github.com/vmware/versatile-data-kit/wiki/Examples).
