@@ -65,13 +65,13 @@ CREATE TABLE rest_target_table (userId, id, title, completed);
 import requests
 
 def run(job_input):
-    response = requests.get("https://jsonplaceholder.typicode.com/todos/1")
-    response.raise_for_status()
-    payload = response.json()
-    job_input.send_object_for_ingestion(
-        payload=payload,
-        destination_table="rest_target_table"
-    )
+    response = requests.get("https://jsonplaceholder.typicode.com/todos/1")
+    response.raise_for_status()
+    payload = response.json()
+    job_input.send_object_for_ingestion(
+        payload=payload,
+        destination_table="rest_target_table"
+    )
 </pre>
 </details>
 
