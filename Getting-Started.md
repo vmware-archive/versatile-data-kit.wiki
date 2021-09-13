@@ -9,7 +9,7 @@ The purpose of this page is to go over the anatomy of a Data Job and walk you th
 ```bash
 pip install quickstart-vdk
 ```
-See [[installation page|installation#install-sdk]] for more details
+See [[installation page|installation#install-sdk]] for more details.
 
 ## Develop your first Data Job
 In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK|dictionary#vdk]] and then we will see the results of that run.
