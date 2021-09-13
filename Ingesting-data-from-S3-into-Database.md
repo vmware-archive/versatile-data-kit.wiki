@@ -117,7 +117,7 @@ def run(job_input):
 
 - The first step deletes the target table if it exists. This query only serves to make the Data Job repeatable;
 - The second step creates the target table we will be inserting data into;
-- The third step downloads the CSV file from the public AWS S3 bucket, reads its data and the ingests it into the destination_table in the target database.
+- The third step downloads the CSV file from the public AWS S3 bucket, reads its data and then ingests it into the destination_table in the target database.
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
