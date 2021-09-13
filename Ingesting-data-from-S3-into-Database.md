@@ -1,7 +1,7 @@
 ## Overview
 
-In this example we will use the Versatile Data Kit to develop an [ingestion](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/taurus/api/job_input.py#L90)
-[Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary).
+In this example we will use the Versatile Data Kit to develop an [ingestion](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90)
+[Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job).
 This job will download its source data from a CSV file contained in an AWS S3 bucket, read the data and ingest it into a target table from a local SQLite database.
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
