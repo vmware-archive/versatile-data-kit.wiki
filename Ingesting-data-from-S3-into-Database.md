@@ -48,7 +48,7 @@ export VDK_SQLITE_FILE=vdk-sqlite.db
 The structure of our Data Job is as follows:
 
 ```
-ingest-from-db-example-job/
+ingest-from-csv-example-job/
 ├── 10_drop_table.sql
 ├── 20_create_table.sql
 ├── 30_download_and_ingest.py
