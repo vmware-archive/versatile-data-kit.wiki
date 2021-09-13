@@ -54,7 +54,7 @@ VDK provides to every python step an object - job_input - that has methods for:
 - executing queries to Database
 - ingesting data into Data Lake
 - processing Data Lake data into a dimensional model Data Warehouse.
-- **See [job_input](https://github.com/vmware/versatile-data-kit/blob/597fd40f88f30ac92e508835de2f2bb2443a5d2d/projects/vdk-core/src/taurus/api/job_input.py) documentation**
+- **See [job_input](https://github.com/vmware/versatile-data-kit/blob/977b8f903bdd530a634c2cdb7f2e0200eb9e5756/projects/vdk-core/src/vdk/api/job_input.py) documentation**
 
 ### Run Data Job Locally
 
