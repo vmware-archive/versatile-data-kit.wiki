@@ -8,7 +8,7 @@ Before you continue, make sure you are familiar with the [[Getting Started|getti
 
 The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-rest-api-example).
 
-You can follow along and run this example [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary) on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
+You can follow along and run this example [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## Database
 
