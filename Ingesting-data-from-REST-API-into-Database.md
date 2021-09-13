@@ -1,6 +1,6 @@
 ## Overview
 
-In this example we will use the Versatile Data Kit to [ingest](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/taurus/api/job_input.py#L90) data from a REST API to a SQLite database.
+In this example we will use the Versatile Data Kit to [ingest](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90) data from a REST API to a SQLite database.
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
