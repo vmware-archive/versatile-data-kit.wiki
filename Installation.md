@@ -33,7 +33,7 @@ Check out [[Getting Started]] to create your first data job.
 
 ### Optional features 
 
-VDK comes with number plugins that can be installed to change or extend behaviour of vdk. 
+VDK comes with a number plugins that can be installed to change or extend its behaviour. 
 ```bash
 pip install vdk-plugin-name
 ```
