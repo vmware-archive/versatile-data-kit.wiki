@@ -92,7 +92,7 @@ Upon successful completion of the Data Job, we should see a log similar to this:
 <details>
 <summary>Result logs</summary>
 <pre>
-2021-08-30 09:34:42,143=1630305282[VDK] sqlite-example-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630305281-1bffad-30ea28]- Data Job execution summary: {
+2021-08-30 09:34:42,143=1630305282[VDK] sqlite-example-job [INFO ] vdk.internal.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630305281-1bffad-30ea28]- Data Job execution summary: {
   "data_job_name": "sqlite-example-job",
   "execution_id": "1630305281-1bffad",
   "start_time": "2021-08-30T06:34:42.131133",
