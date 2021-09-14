@@ -17,7 +17,7 @@ You can use it as a template and extend it to make a Data Job that fits your use
 
 ## Database
 
-We will be using the chinook SQLite database. It is available from [here](https://www.sqlitetutorial.net/sqlite-sample-database/). Users of Unix-based operating systems can download it using the following commands, provided you have the `curl` and `unzip` tools installed:
+We will be using the chinook SQLite database. It is available [here](https://www.sqlitetutorial.net/sqlite-sample-database/). Users of Unix-based operating systems can download it using the following commands, provided you have the `curl` and `unzip` tools installed:
 ```sh
 curl https://www.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip >> chinook.zip
 unzip chinook.zip
