@@ -22,6 +22,8 @@ You should now find a `chinook.db` file in the same directory that you downloade
 
 Alternatively, Windows users can download the zip file through the provided link, and extract it in a convenient location.
 
+**NB: Make sure you've downloaded the `chinook.db` file and placed it in your local directory, as otherwise the sqlite3 module will create a new file named `chinook.db` and display an error stating that it cannot find the necessary table in it.**
+
 ## Configuration
 
 You can install Versatile Data Kit and the plugins required for this example by running the following command from a terminal:
