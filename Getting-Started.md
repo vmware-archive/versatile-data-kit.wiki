@@ -83,17 +83,17 @@ vdk-trino (from package vdk-trino, version 0.1.3)
 --------------------------------------------------------------------------------
 Run job with directory versatile-data-kit/examples/hello/hello-world
 
-2021-07-25 16:36:57,306=1627220217[VDK] hello-world [DEBUG] taurus.vdk.builtin_plugins.con        log_config.py:152  initialize_job  [OpId:1627220217-19b6bb-5b0632]- Initialized logging for log type LOCAL.
-2021-07-25 16:36:57,306=1627220217[VDK] hello-world [INFO ] taurus.vdk.properties_plugin   properties_plugin.py:99   initialize_job  [OpId:1627220217-19b6bb-5b0632]- Properties API is configured without authentication
-2021-07-25 16:36:57,306=1627220217[VDK] hello-world [WARNI] taurus.vdk.properties_plugin   properties_plugin.py:108  initialize_job  [OpId:1627220217-19b6bb-5b0632]- Plugin control service properties is installed but required configuration (PROPERTIES_API_URL) is not passed.Control Service based properties will not be setup.
-2021-07-25 16:36:57,306=1627220217[VDK] hello-world [DEBUG] taurus.vdk.builtin_plugins.run          data_job.py:66   run_step        [OpId:1627220217-19b6bb-5b0632]- Processing step 10_hello_world.py ...
-2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] taurus.vdk.builtin_plugins.run   file_based_step.py:80   run_python_step [OpId:1627220217-19b6bb-5b0632]- Entering 10_hello_world.py#run(...) ...
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [DEBUG] vdk.internal.builtin_plugins.con        log_config.py:152  initialize_job  [OpId:1627220217-19b6bb-5b0632]- Initialized logging for log type LOCAL.
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [INFO ] vdk.internal.properties_plugin   properties_plugin.py:99   initialize_job  [OpId:1627220217-19b6bb-5b0632]- Properties API is configured without authentication
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [WARNI] vdk.internal.properties_plugin   properties_plugin.py:108  initialize_job  [OpId:1627220217-19b6bb-5b0632]- Plugin control service properties is installed but required configuration (PROPERTIES_API_URL) is not passed.Control Service based properties will not be setup.
+2021-07-25 16:36:57,306=1627220217[VDK] hello-world [DEBUG] vdk.internal.builtin_plugins.run          data_job.py:66   run_step        [OpId:1627220217-19b6bb-5b0632]- Processing step 10_hello_world.py ...
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] vdk.internal.builtin_plugins.run   file_based_step.py:80   run_python_step [OpId:1627220217-19b6bb-5b0632]- Entering 10_hello_world.py#run(...) ...
 
 HELLO WORLD
 
-2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] taurus.vdk.builtin_plugins.run   file_based_step.py:86   run_python_step [OpId:1627220217-19b6bb-5b0632]- Exiting  10_hello_world.py#run(...) SUCCESS
-2021-07-25 16:36:57,308=1627220217[VDK] hello-world [DEBUG] taurus.vdk.builtin_plugins.run          data_job.py:68   run_step        [OpId:1627220217-19b6bb-5b0632]- Processing step 10_hello_world.py completed successfully
-2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:65   run_job         [OpId:1627220217-19b6bb-5b0632]- Data Job execution summary: {
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] vdk.internal.builtin_plugins.run   file_based_step.py:86   run_python_step [OpId:1627220217-19b6bb-5b0632]- Exiting  10_hello_world.py#run(...) SUCCESS
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [DEBUG] vdk.internal.builtin_plugins.run          data_job.py:68   run_step        [OpId:1627220217-19b6bb-5b0632]- Processing step 10_hello_world.py completed successfully
+2021-07-25 16:36:57,308=1627220217[VDK] hello-world [INFO ] vdk.internalbuiltin_plugins.run           cli_run.py:65   run_job         [OpId:1627220217-19b6bb-5b0632]- Data Job execution summary: {
 "data_job_name": "hello-world",
 "execution_id": "1627220217-19b6bb",
 "start_time": "2021-07-25T13:36:57.306486",
