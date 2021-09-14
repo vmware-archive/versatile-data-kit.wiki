@@ -87,7 +87,7 @@ Upon successful completion of the Data Job, we should see a log similar to this:
 <details>
 <summary>Result logs</summary>
 <pre>
-2021-08-27 15:04:35,381=1630065875[VDK] ingest-from-rest-api-example-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630065872-e39532-3f42e6]- Data Job execution summary: {
+2021-08-27 15:04:35,381=1630065875[VDK] ingest-from-rest-api-example-job [INFO ] vdk.internal.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630065872-e39532-3f42e6]- Data Job execution summary: {
   "data_job_name": "ingest-from-rest-api-example-job",
   "execution_id": "1630065872-e39532",
   "start_time": "2021-08-27T12:04:33.186862",
