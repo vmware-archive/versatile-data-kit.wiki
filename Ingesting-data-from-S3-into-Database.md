@@ -126,7 +126,7 @@ Upon successful completion of the Data Job, we should see a log similar to this:
 <details>
 <summary>Result logs</summary>
 <pre>
-2021-09-02 10:39:13,481=1630568353[VDK] ingest-from-csv-example-job [INFO ] taurus.vdk.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630568347-4793de-8391d6]- Data Job execution summary: {
+2021-09-02 10:39:13,481=1630568353[VDK] ingest-from-csv-example-job [INFO ] vdk.internal.builtin_plugins.run           cli_run.py:66   run_job         [OpId:1630568347-4793de-8391d6]- Data Job execution summary: {
   "data_job_name": "ingest-from-csv-example-job",
   "execution_id": "1630568347-4793de",
   "start_time": "2021-09-02T07:39:07.872347",
