@@ -33,10 +33,12 @@ Check out [[Getting Started]] to create your first data job.
 
 ### Optional features 
 
-VDK comes with a number plugins that can be installed to change or extend its behaviour. 
+VDK comes with a number plugins that can be installed to change or extend its behavior. 
 ```bash
-pip install vdk-plugin-name
+pip install <vdk-plugin-name>
 ```
+You can find a list of plugins that we have already developed in [plugins directory](./plugins).
+
 See [plugins page](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md) for more info.
 
 
