@@ -17,10 +17,15 @@ You can use it as a template and extend it to make a Data Job that fits your use
 
 ## Database
 
-We will be using the chinook SQLite database as a source database. It is available [here](https://www.sqlitetutorial.net/sqlite-sample-database/).
+We will be using the chinook SQLite database. It is available from [here](https://www.sqlitetutorial.net/sqlite-sample-database/). Users of Unix-based operating systems can download it using the following commands, provided you have the `curl` and `unzip` tools installed:
+```sh
+curl https://www.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip >> chinook.zip
+unzip chinook.zip
+rm -r chinook.zip
+```
+You should now find a `chinook.db` file in the same directory that you downloaded the original zip file in.
 
-You can also download it from [here](https://www.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip) and extract it in the directory where
-your Data Job folder will be. You now should have a chinook.db file. If you want chinook.db to be elsewhere, remember to change its path in the third step of your Data Job (see section Data Job below).
+Alternatively, Windows users can download the zip file through the provided link, and extract it in a convenient location.
 
 ## Configuration
 
