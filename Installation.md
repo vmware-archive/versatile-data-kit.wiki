@@ -29,7 +29,7 @@ See help to see what you can do:
 ```bash
 vdk --help
 ```
-Check out [[Getting Started]] to create your first data job.
+Check out [[Getting Started]] to create your first Data Job and the [[Examples]] for the various things you can do with Versatile Data Kit.
 
 ### Optional features 
 
