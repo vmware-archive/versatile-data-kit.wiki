@@ -52,12 +52,13 @@ ingest-from-csv-example-job/
 ├── 10_drop_table.sql
 ├── 20_create_table.sql
 ├── 30_download_and_ingest.py
+├── requirements.txt
 ```
 
 The purpose of this example is to demonstrate how the user can download a CSV file and then ingest its data to the
 target database. Our Data Job `ingest-from-csv-example-job` uses the public AWS S3 bucket from where it downloads the CSV file and a local SQLite database (vdk-sqlite.db) in which it ingests the data.
 
-`ingest-from-csv-example-job` consists of two SQL steps and one Python step. Note that VDK allows us the mix Python and SQL steps in whatever order we would prefer.
+`ingest-from-csv-example-job` consists of two SQL steps and one Python step. Note that VDK allows us to mix Python and SQL steps in whatever order we would prefer.
 The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
 
 <details>
@@ -114,9 +115,17 @@ def run(job_input):
 </pre>
 </details>
 
+<details>
+<summary>requirements.txt</summary>
+<pre>
+boto3
+</pre>
+</details>
+
 - The first step deletes the target table if it exists. This query only serves to make the Data Job repeatable;
 - The second step creates the target table we will be inserting data into;
 - The third step downloads the CSV file from the public AWS S3 bucket, reads its data and then ingests it into the destination_table in the target database.
+- The requirements.txt file specifies an external dependency, in our case `boto3`, which would be necessary for the data job to connect to the S3 endpoint. To install the external dependency, type `pip install -r requirements.txt` from inside the data job folder.
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
