@@ -117,12 +117,12 @@ For real-life production examples you can check [[examples]], e.g. example-inges
 Data jobs support properties stored in Control Service API by default (plugins can extend this). Job properties serve to:
 
 - store credentials securely
-- store data job state
+- store Data Job state
 - store job deployment configuration 
 
 The [IProperties](TODO) interface in JobInput is used to manipulate the properties.
 
-To be able to use data jobs properties, You can then manipulate the properties using a code like this one:
+To be able to use Data Jobs properties, You can then manipulate the properties using a code like this one:
 
 ```python
 def run(job_input: IJobInput):
@@ -137,7 +137,7 @@ vdk properties --help
 
 # Data Job Configuration
 
-In order to see how to configure data job run (locally) e.g how to set credentials, ingestion endpoints, etc.
+In order to see how to configure Data Job run (locally) e.g how to set credentials, ingestion endpoints, etc.
 
 ```python
 vdk config-help
@@ -145,7 +145,7 @@ vdk config-help
 
 ## config.ini
 
-Here, the data job owner team, execution schedule and notifications are setup. 
+Here, the Data Job owner team, execution schedule and notifications are setup. 
 The file follows the python ConfigParser format.
 (TODO: config.ini is considered to be deprecated)
 
@@ -167,7 +167,7 @@ notified_on_job_deploy = user1@vmware.com
 ```
 
 #### team
-Specified which is the team that owns the data job. Value is case-sensitive and must be an actual team name. Value must also match VDK cli --team param.
+Specified which is the team that owns the Data Job. Value is case-sensitive and must be an actual team name. Value must also match VDK cli --team param.
 (TODO: deprecate)
 
 
@@ -197,11 +197,11 @@ Notice: If this file is malformed (file structure is not as per ConfigParser), t
 
 ###### enable_attempt_notifications
 _(If enabled by Control Service operators)<br>_
-Flag to enable or disable the email notifications sent to the recipients listed above for each data job run attempt. The default value is True.
+Flag to enable or disable the email notifications sent to the recipients listed above for each Data Job run attempt. The default value is True.
 
 ###### enable_execution_notifications 
 _(If enabled by Control Service operators)<br>_
-Flag to enable or disable email notifications per data job execution and execution delays. The default value is True.
+Flag to enable or disable email notifications per Data Job execution and execution delays. The default value is True.
 
 See Dictionary for difference between [[Job Attempt|dictionary#data-job-attempt]] and [[Job Execution|dictionary#data-job-execution]]
 
@@ -211,16 +211,16 @@ _(If enabled by Control Service operators)<br>_
 Specifies the time interval (in minutes) that job execution is allowed to be delayed from its scheduled time before a notification email is sent. These emails are sent to the addresses configured in the notified_on_job_failure_platform_error property. The default value is 240 (i.e. 4 hours).
 
 # Python dependencies (requirements.txt)
-This file is needed when we have a Data Job that uses external python libraries. It is only applicable to data job runs over the Cloud (kubernetes) infrastructure. The effect is the same as executing 'pip install -r requirements.txt'.
+This file is needed when we have a Data Job that uses external python libraries. It is only applicable to Data Job runs over the Cloud (kubernetes) infrastructure. The effect is the same as executing 'pip install -r requirements.txt'.
 For local runs of the job, you will need to install the requirements manually in your execution virtualenv.
 
 requirements.txt file follows a specific format that is described here: https://pip.pypa.io/en/stable/reference/pip_install/#example-requirements-file.
 
-We recommend to explicitly specify the versions of the dependencies and to use fixed versions. This makes the data job builds much more stable and reproducible.
+We recommend to explicitly specify the versions of the dependencies and to use fixed versions. This makes the Data Job builds much more stable and reproducible.
 Do not override VDK version, all jobs are automatically running the same (maybe latest) version of VDK thus ensure better quality and reproducibility.
 
 # Data Job Execution
-See [[Getting Started]] on how to run a data job.
+See [[Getting Started]] on how to run a Data Job.
 
 When scheduled in Control Service Cloud, jobs run in a container.
 They have a couple of Gigabytes of local storage which is available only during the execution of the job. Then the container is deleted.
@@ -229,9 +229,9 @@ Those resources can be configured per job during deployment.
 
 # Resiliency
 
-All data jobs should be atomic and idempotent - should be OK for a job to fail somewhere in the middle; subsequent restart should not cause data corruption.
+All Data Jobs should be atomic and idempotent - should be OK for a job to fail somewhere in the middle; subsequent restart should not cause data corruption.
 
-Once deployed, (if operators of Control Service have enabled it) data jobs will be automatically restarted on errors caused by infrastructure issues (e.g. intermittent issues with network connectivity).
+Once deployed, (if operators of Control Service have enabled it) Data Jobs will be automatically restarted on errors caused by infrastructure issues (e.g. intermittent issues with network connectivity).
 
 
 # Data Jobs Development Workflow
