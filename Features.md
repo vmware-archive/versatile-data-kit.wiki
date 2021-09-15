@@ -39,7 +39,7 @@ See more in [[hello world example|Getting Started]]
 
 It's easy to built plugins to send data to different destinations like Snowlfake, Reshift or ETL tools like Fivetran/Stitch.
 
-See more in [SDK Ingestion interface](TODO) and [SDK Ingestion Plugin interface](TODO)
+See more in [SDK IIngester](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90) and [SDK IIngesterPlugin](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L164)
 
 #### Integrating raw data into a dimensional model 
 
@@ -47,7 +47,8 @@ Some common templates VDK provide or Slowly Changing Dimenstion type 1 and 2.
 
 Users can also build multiple templates enabling them to easily establish common ways for transforming data.
 
-See more in [SDK Templates](TODO)
+See more in [SDK ITemplate](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L286)
+and for new template can be registered as plugins using [ITemplateRegistry](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L82) 
 
 #### Plugin interfaces
 
@@ -69,8 +70,9 @@ You can use them to:
 - Keep credentials like passwords, API keys. 
 
 
-See more in [Properties API](TODO)
-See more in [SDK Properties Interfaces](TODO)
+See more in [Properties REST API](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/model/apidefs/datajob-api/api.yaml#L792)
+See more in [SDK IProperties](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L11)
+See more in [SDK Plugin interface for properties](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L49)
 
 #### Reusable Job Templates
 
@@ -78,7 +80,8 @@ Templates are pieces of reusable code, which is common to use cases of different
 Templates are executed in the context of a Data Job
 They provide an easy solution to common tasks like loading data to a data warehouse.
 
-See more in [SDK Template Plugins](TODO)
+See more in [SDK ITemplateRegistry](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L82)
+See more in [SDK ITemplate](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L286)
 
 #### Parameterized SQL
 
@@ -105,7 +108,7 @@ The API reflects the usual Data Application (or in our case Data Job) lifecycle 
 4. Monitor and operate Job
 
 
-See more in [API docs](TODO)
+See more in [API docs](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/model/apidefs/datajob-api/api.yaml)
 
 #### Job Deployment API
 
@@ -117,7 +120,7 @@ When from single source code there could be multiple deploymensts with different
 
 API is meant to allow integration with UI (e.g UI IDE) to enable non-engineers to contribute.
 
-See more in [Deployment API docs](TODO)
+See more in [Deployment API docs](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/model/apidefs/datajob-api/api.yaml)
 
 #### Job Execution API
 
@@ -125,7 +128,7 @@ Execution API enables managing execution of data jobs. It keep relations between
 and what configuration it was started with. 
 It's also designed to be the integration point with Workflow tools like Airflow.
 
-See more in [Execution API docs](TODO)
+See more in [Execution API docs](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/model/apidefs/datajob-api/api.yaml)
 
 #### GraphQL Jobs Query API
 
@@ -133,7 +136,7 @@ List Data Jobs with GraphQL like query enabling to inspect job definitions,
 deployments and executions for your team or across team. 
 The API is designed to make it easy to develop UI on top of it.
 
-See more in [Jobs Query API docs](TODO)
+See more in [Jobs Query API docs](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/model/apidefs/datajob-api/api.yaml)
 
 #### Teams support
 
@@ -143,19 +146,19 @@ Enable multiple teams to both collaborate and yet work independently.
 
 It support Oauth2 based authorization of all operations enabling easy to integrate with company SSO.
 
-See more in [Oauth2 configuration](TODO-link-in-helm-chart)
+See more in [security section of Control Service Helm chart](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L280)
 
 #### Access Control and auditing capabilities
 
 Access Control Webhooks enable to create custom rules for who is allowed to do what operations in the Control Service
 One can also subscribe for webhooks for all operations executed by Control Service
 
-See more in [Webhooks configuration](TODO-link-in-helm-chart)
+See more in [Webhooks configuration](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L226)
 
 #### Monitoring metrics
 
 Control Service is designed to easily integrate with different monitoring systems like Prometheus, Wavefront, etc. 
 It's easiest to integrate with Prometheus due to its tight collaboration with Kubernetes.
 
-
-See more in [monitoring configuration](TODO-link-in-helm-chart)
+See list of metrics supported in [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/control-service/projects/helm_charts/pipelines-control-service#metrics)
+See more in [monitoring configuration](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L391)

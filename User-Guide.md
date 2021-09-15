@@ -97,7 +97,7 @@ def run(job_input: IJobInput):
     job_input.do_something()
 ```
 
-See the [documentation of the job_input object methods](TODO) for details about the capabilities.
+See the [documentation of the job_input object methods](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py) for details about the capabilities.
 
 Only scripts which have implemented run(job_input) method will be executed.<br>
 Any other python files will not be executed by VDK and can be used to store common code (libraries) to be reused in job steps.
