@@ -59,13 +59,11 @@ hello-world/
 
 This is a Data Job template that you can modify in order to customize the Data Job to your needs. For more information on the structure of the Data Jobs, please check the [[Getting Started|getting started]] page.
 
-To change the Data Job to print a message, modify the content of the 10_python_step.py file to the following:
+For the purpose of this example, let's delete the python and sql step and just leave one python step file - 10_python_step.py with the following content:
 ```python
 def run(job_input):
     print(f'\n============ HELLO WORLD! ============\n')
 ```
-
-Delete the 20_sql_step.sql file as it is not needed.
 
 Finally, modify the `schedule_cron` property inside the config.ini file as follows:
 ```ini
