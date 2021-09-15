@@ -12,7 +12,7 @@
             "name": "Python: VDK",
             "type": "python",
             "request": "launch",
-            "module": "taurus.vdk.cli_entry",
+            "module": "vdk.internal.cli_entry",
             "args": [
                 "run",
                 "${workspaceFolder}"
