@@ -9,12 +9,12 @@
 
 <!-- <a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a> -->
 
-# Install SDK
+# Install VDK
 
-Versatile Data Kit SDK (vdk) is the go to tool for developing and running Data Jobs locally.
+Versatile Data Kit SDK (VDK) is the go to tool for developing and running Data Jobs locally.
 
 ### Prerequisites
-Versatile Data Kit CLI (VDK) requires Python 3.7+. If you're new to Python, we recommend [Anaconda](https://docs.anaconda.com/anaconda/install/index.html).
+Versatile Data Kit CLI requires Python 3.7+. If you're new to Python, we recommend [Anaconda](https://docs.anaconda.com/anaconda/install/index.html).
 
 ### Installation
 
