@@ -75,7 +75,6 @@ After the changes we have the following file structure:
 ```
 hello-world/
 ├── 10_python_step.py
-├── 20_sql_step.sql
 ├── config.ini
 ├── README.md
 ├── requirements.txt
