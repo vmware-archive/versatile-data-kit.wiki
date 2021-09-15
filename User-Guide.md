@@ -36,8 +36,8 @@ See [[Installation]]
 # Data Job Types
 There are can be different types of Data Jobs depending on what they do:
 
-- Ingestion jobs - jobs that add data to  Data Lake 
-- Processing jobs - jobs that process data from Data Lake and populate a Warehouse (DW)
+- Ingestion jobs - jobs that add data to a database
+- Processing jobs - jobs that process data one database and populate another database
 - Publishing jobs - jobs that update the end report or publish data for user-facing app consumption
 
 
@@ -51,15 +51,14 @@ A typical Ingestion job:
 
 A typical Processing job:
 
-- Creates a materialized view
-- Data comes from "Data Lake" 
-- Data goes to Data Warehouse
-- Data in Data Warehouse is in a star schema
+- Creates a materialised view
+- Data comes from a source database
+- Data goes to a target database
+- Data in the target database is in a star schema
 - Schema is populated using standard fact/dimension loading strategies (relevant ones are implemented in the platform, so it is 1-liner in terms of Data Job code)
 
 A typical Publishing Job 
 - Pull data into memory and create (tableau) extract or publishes SQL query/view to a reporting system
-- Data comes from Warehouse
 - Caches data into caching service so that it can be used by User facing UI (for example)
 
 
