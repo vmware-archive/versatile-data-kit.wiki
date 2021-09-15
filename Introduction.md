@@ -1,5 +1,5 @@
 
-Versatile Data Kit is a data engineering framework that enables Data Engineers to develop, troubleshoot, deploy, run, and manage data processing workloads (called "Data Job").
+Versatile Data Kit is a data engineering framework that enables data engineers to develop, troubleshoot, deploy, run, and manage data processing workloads (called "Data Job").
 
 # What Problem Does Versatile Data Kit Solve?
 
@@ -32,7 +32,7 @@ See [[Versatile Data Kit features|features]] for a list of features.
  
 # User Guide 
 
-[[User Guide]] is the most detailed documentation aimed at Data Engineers and Scientists wanting to use VDK. If you have a question and the answer is not there, tell us (open an issue), and we will update it.
+[[User Guide]] is the most detailed documentation aimed at data engineers and scientists wanting to use VDK. If you have a question and the answer is not there, tell us (open an issue), and we will update it.
 
 # Operators Guide 
 
