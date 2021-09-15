@@ -6,14 +6,11 @@ This job will download its source data from a CSV file contained in an AWS S3 bu
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
-You are invited to proceed and run the following example Data Job on your machine to get first-hand experience working with Data Jobs.
-
-The Data Job name is: ingest-from-csv-example-job.
-
 ## Code
 
 The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-csv-example).
-You can use it as a template and extend it to make a Data Job that fits your use case more closely.
+
+You can follow along and run this example [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## Source data
 
