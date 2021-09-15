@@ -71,6 +71,16 @@ schedule_cron = */2 * * * *
 ```
 This property specifies the execution schedule for the Data Job when it is deployed. `*/2 * * * *` indicates that the Data Job will be executed every 2 minutes.
 
+After the changes we have the following file structure:
+```
+hello-world/
+├── 10_python_step.py
+├── 20_sql_step.sql
+├── config.ini
+├── README.md
+├── requirements.txt
+```
+
 ## Deployment
 
 Now that we are done with the modifications to the Data Job, we will deploy it in the local Control Service by using the following command:
