@@ -1,7 +1,7 @@
 - [Data Jobs development Kit (VDK)](#data-jobs-development-kit--vdk-)
   * [CLI for running and developing data jobs](#cli-for-running-and-developing-data-jobs)
   * [Sending data for ingestion from different sources to different destinations](#sending-data-for-ingestion-from-different-sources-to-different-destinations)
-  * [Integrating raw data into a dimensional model](#integrating-raw-data-into-a-dimensional-model)
+  * [Transforming raw data into a dimensional model](#transforming-raw-data-into-a-dimensional-model)
   * [Plugin interfaces](#plugin-interfaces)
   * [Keeping state, configuration and secrets](#keeping-state--configuration-and-secrets)
   * [Reusable Job Templates](#reusable-job-templates)
@@ -30,7 +30,7 @@ It comes with common functionality for data ingestion and processing like:
 
 #### CLI for running and developing data jobs 
 
-CLI can be used to run data job locally or can be attached to [[debugger]] to debug jobs.
+CLI can be used to run data job locally or can be attached to [[debugger|example-using-debugger]] to debug jobs.
 Users can use plugins to mock almost any part of the data job enabling easier debugging.
 
 See more in [[hello world example|Getting Started]]
@@ -41,7 +41,7 @@ It's easy to built plugins to send data to different destinations like Snowlfake
 
 See more in [SDK IIngester](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90) and [SDK IIngesterPlugin](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L164)
 
-#### Integrating raw data into a dimensional model 
+#### Transforming raw data into a dimensional model 
 
 Some common templates VDK provide or Slowly Changing Dimenstion type 1 and 2. 
 
@@ -57,7 +57,7 @@ It's meant to make it easy to customize CLI for any organization use-case.
 It's meant to also make it easy to integrate with any open source tool - like _DBT_ for SQL only transformations, 
 or _dagster_ for functional dataflow or _great_expectations_ for data quality checks.
 
-See more in [[Plugin documentation|plugins]]
+See more in [[Plugin documentation|https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md]]
 
 #### Keeping state, configuration and secrets
 
