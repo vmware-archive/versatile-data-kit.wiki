@@ -22,7 +22,7 @@ You should now find a `chinook.db` file in the same directory that you downloade
 
 Alternatively, Windows users can download the zip file through the provided link, and extract it in a convenient location.
 
-**NB: Make sure you've downloaded the `chinook.db` file and placed it in your local directory, as otherwise the sqlite3 module will create a new file named `chinook.db` and display an error stating that it cannot find the necessary table in it.**
+**NB: After downloading and extracting the `chinook.db` file, place it in your local directory (the Data Job parent directory), as otherwise the sqlite3 module will create a new file named `chinook.db` and display an error stating that it cannot find the necessary table in it.**
 
 ## Configuration
 
@@ -33,7 +33,7 @@ pip install quickstart-vdk
 
 Your instance of Versatile Data Kit is pre-configured to connect to a SQLite database. We must, however, declare the path of the database we just downloaded as an environment variable.
 ```sh
-export VDK_SQLITE_FILE=*insert path to the SQLite database file*
+export VDK_SQLITE_FILE=chinook.db
 ```
 
 ## Data Job
