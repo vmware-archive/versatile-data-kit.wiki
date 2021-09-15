@@ -1,6 +1,6 @@
 ## Overview
 
-In this example, we will use a local installation of the Versatile Data Kit Control Service to create and schedule a continuously running Data Job. The job itself will merely print a message in the logs.
+In this example, we will use a local installation of the Versatile Data Kit Control Service to create and schedule a continuously running [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). The job itself will merely print a message in the logs.
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
