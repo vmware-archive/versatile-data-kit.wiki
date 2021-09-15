@@ -11,7 +11,7 @@
 
 # Install SDK
 
-Versatile Data Kit SDK (vdk) is the go to tool for developing and running data jobs locally.
+Versatile Data Kit SDK (vdk) is the go to tool for developing and running Data Jobs locally.
 
 ### Prerequisites
 Versatile Data Kit CLI (VDK) requires Python 3.7+. If you're new to Python, we recommend [Anaconda](https://docs.anaconda.com/anaconda/install/index.html).
@@ -44,7 +44,7 @@ See [plugins page](https://github.com/vmware/versatile-data-kit/blob/main/projec
 
 # Install Versatile Data Kit Control Service
 
-Versatile Data Kit includes Control Service server enabling deploying, managing and monitoring data jobs.
+Versatile Data Kit includes Control Service server enabling deploying, managing and monitoring Data Jobs.
 
 ## Install locally  
 
@@ -60,7 +60,7 @@ Then run:
 ```bash 
    vdk server --install 
 ```
-This will install Control Service on your local machine and configure local installation of vdk to use it. 
+This will install Control Service on your local machine and configure local installation of VDK to use it. 
 
 ## Install in Production
 
