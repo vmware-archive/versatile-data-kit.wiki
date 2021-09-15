@@ -140,7 +140,7 @@ See more in [Jobs Query API docs](https://github.com/vmware/versatile-data-kit/b
 
 #### Teams support
 
-Enable multiple teams to both collaborate and yet work independently.
+Enable multiple teams to both collaborate and yet work independently - think [Distributed Data Mesh](https://martinfowler.com/articles/data-mesh-principles.html)
 
 #### SSO support
 
