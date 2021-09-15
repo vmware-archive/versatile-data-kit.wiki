@@ -31,7 +31,7 @@ Ingestion requires us to set environment variables for:
 - the type of database in which we will be ingesting;
 - the ingestion method;
 - the ingestion target - the location of the target database - if this file is not present, ingestion will create it in the current directory. For this example, we will use vdk-sqlite.db file which will be created in the current directory;
-- the file of the default SQLite database against which vdk runs (same value as ingestion target in this case);
+- the file of the default SQLite database against which VDK runs (same value as ingestion target in this case);
 
 ```sh
 export VDK_DB_DEFAULT_TYPE=SQLITE
@@ -122,7 +122,7 @@ boto3
 - The first step deletes the target table if it exists. This query only serves to make the Data Job repeatable;
 - The second step creates the target table we will be inserting data into;
 - The third step downloads the CSV file from the public AWS S3 bucket, reads its data and then ingests it into the destination_table in the target database.
-- The requirements.txt file specifies an external dependency, in our case `boto3`, which would be necessary for the data job to connect to the S3 endpoint. To install the external dependency, type `pip install -r requirements.txt` from inside the Data Job folder.
+- The requirements.txt file specifies an external dependency, in our case `boto3`, which would be necessary for the Data Job to connect to the S3 endpoint. To install the external dependency, type `pip install -r requirements.txt` from inside the Data Job folder.
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
