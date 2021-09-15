@@ -23,14 +23,14 @@ In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK
 > * **config.ini** is needed in order to schedule a job.
 > * **requirements.txt** is needed when your Python steps use external python libraries.
 
-Below is the hello-world data job file structure:
+Below is the hello-world Data Job file structure:
 
 ```
 hello-world/
 ├── 10_hello_world.py
 ```
 
-The name of the data job is defined by the name of the directory. In this case, we have named the data job: hello-world
+The name of the Data Job is defined by the name of the directory. In this case, we have named the Data Job: hello-world
 
 10_hello_world.py is a python step that will print "HELLO WORLD" to the console.
 
