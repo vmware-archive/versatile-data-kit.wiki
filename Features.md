@@ -1,4 +1,5 @@
 - [Data Jobs development Kit (VDK)](#data-jobs-development-kit--vdk-)
+  * [Data Jobs](#Data-Jobs)
   * [CLI for running and developing data jobs](#cli-for-running-and-developing-data-jobs)
   * [Sending data for ingestion from different sources to different destinations](#sending-data-for-ingestion-from-different-sources-to-different-destinations)
   * [Transforming raw data into a dimensional model](#transforming-raw-data-into-a-dimensional-model)
@@ -26,6 +27,10 @@ Versatile Data Kit provides the following features to enable building data pipel
 
 It enables engineers to develop, test and run [[Data Jobs|dictionary#Data Job]] on a local machine.
 It comes with common functionality for data ingestion and processing like:
+
+#### Data Jobs
+
+Data Jobs are the central feature around which all others go around. It represents single unit of work - it can be a project (job can have many files) or a single SQL query. This is where the main business logic is being written. They provide ability to write SQL only transformation or complex python steps and run them both locally and in cloud.
 
 #### CLI for running and developing data jobs 
 
