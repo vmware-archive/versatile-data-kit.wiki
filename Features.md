@@ -1,10 +1,31 @@
+- [Data Job development Kit (VDK)](#--data-jobs-dictionary-data-job---development-kit--vdk-)
+  * [CLI for running and developing data jobs](#cli-for-running-and-developing-data-jobs)
+  * [Sending data for ingestion from different sources to different destinations](#sending-data-for-ingestion-from-different-sources-to-different-destinations)
+  * [Integrating raw table data into a dimensional model in Data Warehouse](#integrating-raw-table-data-into-a-dimensional-model-in-data-warehouse)
+  * [Plugin interfaces makes all jobs extremely extensible and adaptable](#plugin-interfaces-makes-all-jobs-extremely-extensible-and-adaptable)
+  * [Keeping state, configuration and secrets](#keeping-state--configuration-and-secrets)
+  * [Reusable Job Templates](#reusable-job-templates)
+  * [Parameterized SQL](#parameterized-sql)
+- [Control Service](#control-service)
+  * [Job Lifecycle API](#job-lifecycle-api)
+  * [Job Deployment API](#job-deployment-api)
+  * [Job Execution API](#job-execution-api)
+  * [GraphQL Jobs Query API](#graphql-jobs-query-api)
+  * [Teams support](#teams-support)
+  * [SSO support](#sso-support)
+  * [Access Control and auditing capabilities](#access-control-and-auditing-capabilities)
+  * [Monitoring metrics](#monitoring-metrics)
+
+<-- 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+-->
 
 Versatile Data Kit provides the following features to enable building data pipelines:
 
 
-### [[Data Jobs|dictionary#Data Job]] development Kit (VDK)
+### Data Jobs development Kit (VDK)
 
-It enables engineers to develop, test and run Data Jobs on a local machine.
+It enables engineers to develop, test and run [[Data Jobs|dictionary#Data Job]] on a local machine.
 It comes with common functionality for data ingestion and processing like:
 
 #### CLI for running and developing data jobs 
