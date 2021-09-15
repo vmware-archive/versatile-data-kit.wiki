@@ -2,7 +2,7 @@
 
 In this example we will use the Versatile Data Kit to develop an [ingestion](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90)
 [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job).
-This job will read data from one local SQLite database and write the same into another local SQLite database, thus creating a backup for a table.
+This job will read data from one local SQLite database and write it into another local SQLite database, thus creating a backup for a table.
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
