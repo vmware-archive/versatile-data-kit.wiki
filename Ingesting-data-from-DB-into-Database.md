@@ -121,7 +121,7 @@ To run the Data Job, we navigate to the parent directory of the Job, and run the
 vdk run ingest-from-db-example-job/
 ```
 
-**NB: If your current directory is not the parent directory of the Job, some `chinook.db` path tweaks might be needed for the Job to complete successfully.**
+**NB: If your current directory is not the parent directory of the Job, some command and path tweaks might be needed for the Job to complete successfully.**
 
 Upon successful completion of the Data Job, we should see a log similar to this:
 <details>
