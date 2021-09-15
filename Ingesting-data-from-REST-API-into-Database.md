@@ -38,12 +38,12 @@ ingest-from-rest-api-example-job/
 ├── 20_create_table.sql
 ├── 30_rest_ingest.py
 ```
-Note that the name of a data job is defined by the name of the directory its steps are contained in.
+Note that the name of a Data Job is defined by the name of the directory its steps are contained in.
 
 The purpose of our Data Job `ingest-from-rest-api-example-job` is to make a GET request to a REST API, and then ingest the returned JSON
 to the target database.
 
-Our data job consists of two SQL steps and one Python step. Note that VDK allows us the mix Python and SQL steps in whatever order we would prefer.
+Our Data Job consists of two SQL steps and one Python step. Note that VDK allows us the mix Python and SQL steps in whatever order we would prefer.
 The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
 
 <details>
