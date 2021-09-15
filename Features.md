@@ -16,8 +16,7 @@
   * [Access Control and auditing capabilities](#access-control-and-auditing-capabilities)
   * [Monitoring metrics](#monitoring-metrics)
 
-<-- 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<!--  Generated using http://ecotrust-canada.github.io/markdown-toc
 -->
 
 Versatile Data Kit provides the following features to enable building data pipelines:
