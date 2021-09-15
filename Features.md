@@ -1,8 +1,8 @@
 - [Data Job development Kit (VDK)](#--data-jobs-dictionary-data-job---development-kit--vdk-)
   * [CLI for running and developing data jobs](#cli-for-running-and-developing-data-jobs)
   * [Sending data for ingestion from different sources to different destinations](#sending-data-for-ingestion-from-different-sources-to-different-destinations)
-  * [Integrating raw table data into a dimensional model in Data Warehouse](#integrating-raw-table-data-into-a-dimensional-model-in-data-warehouse)
-  * [Plugin interfaces makes all jobs extremely extensible and adaptable](#plugin-interfaces-makes-all-jobs-extremely-extensible-and-adaptable)
+  * [Integrating raw table data into a dimensional model](#integrating-raw-table-data-into-a-dimensional-model-in-data-warehouse)
+  * [Plugin interfaces](#plugin-interfaces)
   * [Keeping state, configuration and secrets](#keeping-state--configuration-and-secrets)
   * [Reusable Job Templates](#reusable-job-templates)
   * [Parameterized SQL](#parameterized-sql)
@@ -41,7 +41,7 @@ It's easy to built plugins to send data to different destinations like Snowlfake
 
 See more in [SDK Ingestion interface](TODO) and [SDK Ingestion Plugin interface](TODO)
 
-#### Integrating raw table data into a dimensional model in Data Warehouse
+#### Integrating raw table data into a dimensional model 
 
 Some common templates VDK provide or Slowly Changing Dimenstion type 1 and 2. 
 
@@ -49,7 +49,7 @@ Users can also build multiple templates enabling them to easily establish common
 
 See more in [SDK Templates](TODO)
 
-#### Plugin interfaces makes all jobs extremely extensible and adaptable
+#### Plugin interfaces
 
 Extensibility system has been designed to be able to plugin at almost all points of execution of the CLI.
 It's meant to make it easy to customize CLI for any organization use-case. 
