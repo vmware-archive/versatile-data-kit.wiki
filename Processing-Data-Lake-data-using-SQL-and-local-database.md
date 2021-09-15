@@ -1,6 +1,6 @@
 ## Overview
 
-In this example we will use the Versatile Data Kit to develop a processing Data Job. This job will read data from a local SQLite database, process it and write the result to the same database.
+In this example we will use the Versatile Data Kit to develop a processing [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). This job will read data from a local SQLite database, process it and write the result to the same database.
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
