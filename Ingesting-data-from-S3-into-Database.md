@@ -8,7 +8,7 @@ Before you continue, make sure you are familiar with the [[Getting Started|getti
 
 ## Code
 
-The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-csv-example).
+The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-s3-example).
 
 You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
 
@@ -45,7 +45,7 @@ export VDK_SQLITE_FILE=vdk-sqlite.db
 The structure of our Data Job is as follows:
 
 ```
-ingest-from-csv-example-job/
+ingest-from-s3-example-job/
 ├── 10_drop_table.sql
 ├── 20_create_table.sql
 ├── 30_download_and_ingest.py
@@ -53,9 +53,9 @@ ingest-from-csv-example-job/
 ```
 
 The purpose of this example is to demonstrate how the user can download a CSV file and then ingest its data to the
-target database. Our Data Job `ingest-from-csv-example-job` uses the public AWS S3 bucket from where it downloads the CSV file and a local SQLite database (vdk-sqlite.db) in which it ingests the data.
+target database. Our Data Job `ingest-from-s3-example-job` uses the public AWS S3 bucket from where it downloads the CSV file and a local SQLite database (vdk-sqlite.db) in which it ingests the data.
 
-`ingest-from-csv-example-job` consists of two SQL steps and one Python step. Note that VDK allows us to mix Python and SQL steps in whatever order we would prefer.
+`ingest-from-s3-example-job` consists of two SQL steps and one Python step. Note that VDK allows us to mix Python and SQL steps in whatever order we would prefer.
 The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
 
 <details>
@@ -126,7 +126,7 @@ boto3
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
-vdk run ingest-from-csv-example-job/
+vdk run ingest-from-s3-example-job/
 ```
 
 **NB: If your current directory is not the parent directory of the Job, some command and path tweaks might be needed for the Job to complete successfully.**
