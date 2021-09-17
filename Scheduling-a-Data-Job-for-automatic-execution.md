@@ -144,7 +144,7 @@ A new execution can be started manually at any time by using the following comma
 vdk execute --start -n hello-world -t my-team
 ```
 
-This command can potentially fail if there is an already running Data Job execution at this time because parallel executions are currently not supported.
+This command can potentially fail if there is an already running Data Job execution of the hello-world job at this time because parallel executions of the same job are currently not supported.
 
 ### Check execution logs
 
