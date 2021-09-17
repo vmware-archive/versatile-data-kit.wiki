@@ -27,6 +27,12 @@ vdk server --install
 
 This will create a Kind cluster (called "vdk") and deploy the Control Service (with all necessary components) inside this cluster. This will also create two docker containers locally (called "vdk-docker-registry" and "vdk-git-server" respectively) which are required for the Control Service to work.
 
+Optionally, you can check the status of the Control Service installation by running:
+```sh
+vdk server --status
+```
+This should display the following message if the installation was successful: "The Versatile Data Kit Control Service is installed"
+
 ## Data Job
 
 After the Control Service is installed, you can create a new Data Job by running the following command:
