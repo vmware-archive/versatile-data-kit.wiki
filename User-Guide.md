@@ -241,7 +241,3 @@ Once deployed, (if operators of Control Service have enabled it) Data Jobs will 
 The deployment/un-deployment/modification of Data Jobs is done using VDK Command Line interface (which is user friendly wrapper against Control Service API).
 
 See `vdk --help` for full details and examples on how those commands work.
-
-# Data Jobs Development Lifecycle
-
-![](vdk-data-job-lifecycle-state-diagram.png)
