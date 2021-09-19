@@ -11,7 +11,7 @@
 - [Python dependencies (requirements.txt)](#python-dependencies--requirementstxt-)
 - [Data Job Execution](#data-job-execution)
 - [Resiliency](#resiliency)
-- [Data Jobs Development Workflow] (#data-jobs-development-workflow)
+- [Data Jobs Development Workflow](#data-jobs-development-workflow)
 
 <!-- Table of contents generated with markdown-toc: http://ecotrust-canada.github.io/markdown-toc -->
 
