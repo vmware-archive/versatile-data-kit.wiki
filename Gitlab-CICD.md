@@ -11,7 +11,7 @@
 CI is based on Gitlab CI. 
 
 The project CICD can be seen at https://gitlab.com/vmware-analytics/versatile-data-kit/-/pipelines 
-Request access to get access to the CICD 
+[Contact us](https://github.com/vmware/versatile-data-kit#contacts) if you need access 
 
 # CICD/Demo Installation of Versatile Data Kit 
 
