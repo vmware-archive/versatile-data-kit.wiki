@@ -165,7 +165,7 @@ notified_on_job_deploy = user1@vmware.com
 ```
 
 #### team
-Specified which is the team that owns the Data Job. Value is case-sensitive and must be an actual team name. Generally, it should be auto-populated when creating a job. It is primarily for information purposes. Changing it won't have effect.
+Specified which is the [team](https://github.com/vmware/versatile-data-kit/wiki/Features#teams-support) that owns the Data Job. Value is case-sensitive and must be an actual team name. Generally, it should be auto-populated when creating a job. It is primarily for information purposes. Changing it won't have effect.
 
 #### schedule_cron
 cron scheduling format is described here: https://en.wikipedia.org/wiki/Cron.
