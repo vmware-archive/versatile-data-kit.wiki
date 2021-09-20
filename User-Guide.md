@@ -146,7 +146,6 @@ vdk config-help
 
 Here, the Data Job owner team, execution schedule and notifications are setup. 
 The file follows the python ConfigParser format.
-(TODO: config.ini is considered to be deprecated)
 
 This is an example config file:
 
@@ -166,8 +165,7 @@ notified_on_job_deploy = user1@vmware.com
 ```
 
 #### team
-Specified which is the team that owns the Data Job. Value is case-sensitive and must be an actual team name. Value must also match VDK cli --team param.
-(TODO: deprecate)
+Specified which is the team that owns the Data Job. Value is case-sensitive and must be an actual team name. Value must also match VDK cli --team param. 
 
 
 #### schedule_cron
