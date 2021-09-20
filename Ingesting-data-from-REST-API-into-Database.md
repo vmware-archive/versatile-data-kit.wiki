@@ -79,6 +79,17 @@ def run(job_input):
 - The first step deletes the new table if it exists. This query only serves to make the Data Job repeatable;
 - The second step creates the table we will be inserting data into;
 - The third step requests the payload from the specified REST API, and the ingests it into the destination_table in the target database.
+<details>
+<summary>Sample json</summary>
+<pre>
+{
+userId: 1,
+id: 1,
+title: "delectus aut autem",
+completed: false
+}
+</pre>
+</details>
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
