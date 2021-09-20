@@ -22,10 +22,12 @@ Downloading data from a public AWS S3 bucket does not require having an AWS acco
 
 ## Configuration
 
-If you have not done so already, you can install Versatile Data Kit and the plugins required for this example by running the following command from a terminal:
+If you have not done so already, you can install Versatile Data Kit and the plugins required for this example by running the following commands from a terminal:
 ```sh
+pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
+Note that Versatile Data Kit requires Python 3.7+. 
 
 Ingestion requires us to set environment variables for:
 - the type of database in which we will be ingesting;
