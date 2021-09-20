@@ -37,7 +37,7 @@ VDK comes with a number plugins that can be installed to change or extend its be
 ```bash
 pip install <vdk-plugin-name>
 ```
-You can find a list of plugins that we have already developed in [plugins directory](./plugins).
+You can find a list of plugins that we have already developed in [plugins directory](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins).
 
 See [plugins page](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md) for more info.
 
