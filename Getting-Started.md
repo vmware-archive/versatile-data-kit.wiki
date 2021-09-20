@@ -7,8 +7,11 @@ The purpose of this page is to go over the anatomy of a Data Job and walk you th
 ## Install VDK
 
 ```bash
+pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
+Note that Versatile Data Kit requires Python 3.7+.
+
 See [[installation page|installation#install-sdk]] for more details.
 
 ## Develop your first Data Job
