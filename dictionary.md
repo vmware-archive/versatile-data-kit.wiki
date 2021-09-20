@@ -11,7 +11,8 @@ A single unit of work for a Data Job. Usually this is SQL or Python file. Steps 
 All Python, SQL files, and requirements.txt (and others) of the Data Job. These are versioned and tracked per job.
 
 ### Data Job Properties 
-Any saved state, configuration, and secrets of a Data Job. Those are tracked per deployment. They can be used across different job executions. In the future they should also be versioned.
+Any saved state, configuration, and secrets of a Data Job. Those are tracked per deployment. They can be used across different job executions. In the future, they should also be versioned.<br>
+They can be accessed using [IProperties python interface](https://gitlab.eng.vmware.com/product-analytics/data-pipelines/vdk/-/blob/master/src/vacloud/api/job_input.py#L8) within a data job or CLI vdk properties command.
 
 ### Data Job Deployment 
 Deployment takes both the build/code and the deployment-specific properties, builds and packages them and once a Data Job is deployed, it is ready for immediate execution in the execution environment. It can be scheduled to run periodically.
