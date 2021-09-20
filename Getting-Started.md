@@ -1,5 +1,5 @@
 
-VDK helps you with developing, testing and debugging [[Data Jobs|dictionary#data-job]] on your laptop.
+VDK helps you with developing, testing and debugging [[Data Jobs|dictionary#data-job]] on your local PC/laptop.
 
 The purpose of this page is to go over the anatomy of a Data Job and walk you through a simple Hello World example.
 
