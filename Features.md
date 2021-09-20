@@ -144,6 +144,7 @@ See more in [Jobs Query API docs](https://github.com/vmware/versatile-data-kit/b
 
 #### Teams support
 
+Group data jobs that belong to a single team together. Can also apply authorization rules using [access control webhooks](#access-control-and-auditing-capabilities)
 Enable multiple teams to both collaborate and yet work independently - think [Distributed Data Mesh](https://martinfowler.com/articles/data-mesh-principles.html)
 
 #### SSO support
