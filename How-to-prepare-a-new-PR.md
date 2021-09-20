@@ -34,6 +34,8 @@ It's recommended to start with changes in user-facing interfaces necessary - mak
 4. Introduce change implementation in the relevant Command Line Interface (CLI) / config for the change;
 5. Update the user documentation.
 
+This is just an example. For some changes, it may make sense to do them together in a single PR. Just make sure to keep to the "spirit of the rules" - let's make changes that are easy to review, test, merge, troubleshoot, rollback. 
+
 ### Write a good commit message
 
 Commit messages are invaluable in understanding the project and down the road are invaluable in troubleshooting problems. Your message should contain the what and why of the change. While the reviewer will evaluate if you have achieved what you say you seek to achieve,   providing  the Why eliminates guessing on the part of the reviewer on why the patch even exists. Further  in the commit message should include test results  and itemise any and all tests that were not performed. The latter often stems from a  lack of some special purpose hardware or inability to access some cloud instance.
