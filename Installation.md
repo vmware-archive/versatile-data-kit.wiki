@@ -53,7 +53,7 @@ Versatile Data Kit includes Control Service server enabling deploying, managing 
 
 - Install [helm](https://helm.sh/docs/intro/install)
 - Install [docker](https://docs.docker.com/get-docker)
-- Install [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation)
+- Install [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation) (version 0.11.1 or later)
 
 Then run:
 
