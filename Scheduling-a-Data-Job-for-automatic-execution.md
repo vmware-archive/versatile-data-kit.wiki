@@ -9,7 +9,7 @@ Before you continue, make sure you are familiar with the [[Getting Started|getti
 In order to install the Control Service of the Versatile Data Kit locally, the following products are required:
 - [helm](https://helm.sh/docs/intro/install)
 - [docker](https://docs.docker.com/get-docker)
-- [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation)
+- [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation) (version 0.11.1 or later)
 
 Optionally, you can install [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl) to be able to inspect the Kind cluster directly.
 
