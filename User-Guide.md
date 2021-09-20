@@ -119,7 +119,7 @@ Data jobs support properties stored in Control Service API by default (plugins c
 - store Data Job state
 - store job deployment configuration 
 
-The [IProperties](TODO) interface in JobInput is used to manipulate the properties.
+The [IProperties](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-properties) interface in JobInput is used to manipulate the properties.
 
 To be able to use Data Jobs properties, You can then manipulate the properties using a code like this one:
 
@@ -165,8 +165,7 @@ notified_on_job_deploy = user1@vmware.com
 ```
 
 #### team
-Specified which is the team that owns the Data Job. Value is case-sensitive and must be an actual team name. Value must also match VDK cli --team param. 
-
+Specified which is the team that owns the Data Job. Value is case-sensitive and must be an actual team name. Generally, it should be auto-populated when creating a job. It is primarily for information purposes. Changing it won't have effect.
 
 #### schedule_cron
 cron scheduling format is described here: https://en.wikipedia.org/wiki/Cron.
