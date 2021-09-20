@@ -26,7 +26,7 @@ Alternatively, Windows users can download the zip file through the provided link
 
 ## Configuration
 
-You can install Versatile Data Kit and the plugins required for this example by running the following command from a terminal:
+You can install Versatile Data Kit and the plugins required for this example by running the following commands from a terminal:
 ```sh
 pip install -U pip setuptools wheel
 pip install quickstart-vdk
