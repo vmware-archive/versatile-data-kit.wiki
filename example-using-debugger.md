@@ -2,7 +2,7 @@
 
 ## Visual Studio Code 
 
-1. [Install VDK](install.md#install-sdk)
+1. [Install VDK](./Installation)
 2. In VSCode go to debug (Ctrl+Shift+D) and go to options (launch.json)
 3. Add the following configuration
 ```
