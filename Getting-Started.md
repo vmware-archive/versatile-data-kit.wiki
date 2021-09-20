@@ -18,7 +18,7 @@ In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK
 
 > _Data Job directory can contain any files, however, there are some files that are treated in a specific way:_
 > 
-> * **SQL files (.sql)** - called SQL steps - are directly executed as queries against default database.
+> * **SQL files (.sql)** - called SQL steps - are directly executed as queries against a database.
 > * **Python files (.py)** - called Python steps - are python scripts that define a run function that takes as an argument the job_input object.
 > * **config.ini** is needed in order to schedule a job.
 > * **requirements.txt** is needed when your Python steps use external python libraries.
