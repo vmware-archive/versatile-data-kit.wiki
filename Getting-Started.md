@@ -12,7 +12,7 @@ pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+.
 
-See [[installation page|installation#install-sdk]] for more details.
+See the [[Installation page|installation#install-sdk]] for more details.
 
 ## Develop your first Data Job
 In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK|dictionary#vdk]] and then we will see the results of that run.
