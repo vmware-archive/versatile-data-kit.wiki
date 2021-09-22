@@ -5,7 +5,7 @@ Examples use cases solved with
 - [[Ingesting data from REST API into Database]]
 - [[Ingesting data from DB into Database]]
 - [[Ingesting data from S3 into Database]]
-- [[Ingesting CSV data into Database]]
+- [[Ingesting local CSV file into Database]]
 - [[Processing data using SQL and local database]]
 - [[Scheduling a Data Job for automatic execution]]
 - Processing data using VDK templates and a Big Data database (Presto/Trino) (not ready - todo)
