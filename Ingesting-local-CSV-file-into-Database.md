@@ -1,6 +1,6 @@
 ## Overview
 
-In this example, we will use the Versatile Data Kit (VDK) to ingest a local .csv file into a local SQLite database, thus exploring the possibility to ingest large locally stored data set into a local or remote database.
+In this example, we will use the Versatile Data Kit (VDK) to ingest a local .csv file into a database. In our case we will use local SQLite.  Thus  exploring the possibility to ingest large locally stored data set into a local or remote database.
 
 Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
