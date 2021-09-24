@@ -11,8 +11,6 @@ In order to install the Control Service of the Versatile Data Kit locally, the f
 - [docker](https://docs.docker.com/get-docker)
 - [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation) (version 0.11.1 or later)
 
-Optionally, you can install [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl) to be able to inspect the Kind cluster directly.
-
 ## Installation
 
 ### Install SDK
@@ -30,8 +28,18 @@ Now you can install the Control Service in a local Kind cluster by running:
 ```sh
 vdk server --install
 ```
+This will install and start up the Versatile Data Kit Control Service.
 
-This will create a Kind cluster (called "vdk") and deploy the Control Service (with all necessary components) inside this cluster. This will also create two docker containers locally (called "vdk-docker-registry" and "vdk-git-server" respectively) which are required for the Control Service to work.
+
+<details>
+<summary><i>For the curious: what is going on behind the scene?</i></summary>
+
+> This will create a Kind cluster (called "vdk") and deploy the Control Service (with all necessary components) inside this cluster.
+<br> This will also create two docker containers locally (called "vdk-docker-registry" and "vdk-git-server" respectively) which are required for the Control Service to work.
+
+
+</details>
+
 
 Optionally, you can check the status of the Control Service installation by running:
 ```sh
@@ -41,11 +49,14 @@ This should display the following message if the installation was successful: "T
 
 ## Data Job
 
-After the Control Service is installed, you can create a new Data Job by running the following command:
+After the Control Service is installed, you can create a new Data Job by running the `vdk create` command:
+Run `vdk create --help` to see what are all the options and examples. 
+
+If you run
 ```sh
-vdk create -n hello-world -t my-team -p . --local --cloud
+vdk create 
 ```
-This will create a new Data Job locally (`--local`) in a directory with the same name as the job (hello-world) inside the current directory (`-p .`) and also register the job in the local Control Service (`--cloud`). For more information about the individual command options, run `vdk create --help`.
+It will prompt you for all the necessary info.
 
 To verify that the job was indeed created in the Control Service, list all jobs:
 
@@ -69,7 +80,7 @@ hello-world/
 ├── requirements.txt
 ```
 
-This is a Data Job template that you can modify in order to customize the Data Job to your needs. For more information on the structure of the Data Jobs, please check the [[Getting Started|getting started]] page.
+This is a Data Job sample that you can modify in order to customize the Data Job to your needs. For more information on the structure of the Data Jobs, please check the [[Getting Started|getting started]] page.
 
 For the purpose of this example, let's delete the python and sql step and just leave one python step file - 10_python_step.py with the following content:
 ```python
@@ -116,22 +127,26 @@ job_name     job_version       last_deployed_by    last_deployed_date           
 hello-world  5000/hello-world                      2021-09-14T12:06:32.999160Z  True
 ```
 
+
+<details>
+<summary><i>For the curious: what is going on behind the scene?</i></summary>
 If you have [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl) you can observe the Deployment creation process directly in the Kind cluster. To do this, first get all the pods in the cluster by using:
 ```sh
 kubectl get pods
 ```
-
+<br><br>
 This will list all pods in the cluster. The one of interest starts with `builder-hello-world` and is dedicated to creating the Data Job image from the Data Job's source code. This image will be subsequently used for the job execution. The builder pod will look like this:
 <pre>
 NAME                                       READY   STATUS             RESTARTS      AGE
 builder-hello-world--1-kcvt9               1/1     Running            0             4s
 </pre>
-
+<br>
 Once this pod completes, the Control Service will create a [cronjob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) corresponding to the Data Job Deployment. This cronjob is responsible for scheduling the job executions. Listing the cronjobs in the cluster with `kubectl get cronjobs` will show:
 <pre>
 NAME                 SCHEDULE      SUSPEND   ACTIVE   LAST SCHEDULE   AGE
 hello-world-latest   */2 * * * *   False     0        66s             8m33s
 </pre>
+</details>
 
 ## Execution
 
@@ -156,18 +171,16 @@ A new execution can be started manually at any time by using the following comma
 vdk execute --start -n hello-world -t my-team
 ```
 
-This command can potentially fail if there is an already running Data Job execution of the hello-world job at this time because parallel executions of the same job are currently not supported.
+
+This command can potentially fail if there is an already running Data Job execution of the hello-world job at this time because parallel executions of the same job are currently not allowed to ensure data integrity.
 
 ### Check execution logs
 
-Finally, to check the logs of a [Data Job Execution](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-execution), you need to go to the Kind cluster, again. Keep in mind that the Kind cluster contains only the last few executions of a Data Job so looking too far into the past is not possible.
-
-First, get the list of pods in the cluster (every execution is carried out by a pod):
-```sh
-kubectl get pods
+Finally, to check the logs of a [Data Job Execution](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-execution) use: 
+```bash
+vdk execute --logs -n hello-world -t my-team
 ```
 
-The names of the pods corresponding to our Data Job start with the Data Job name (e.g. hello-world-latest-27193734--1-gb8t2). Find one such pod and show its logs by running:
-```sh
-kubectl logs hello-world-latest-27193734--1-gb8t2
+Keep in mind that logs are kept only for the last few executions of a Data Job so looking too far into the past is not possible.
+
 ```
