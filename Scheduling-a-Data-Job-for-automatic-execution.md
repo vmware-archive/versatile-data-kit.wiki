@@ -32,7 +32,7 @@ This will install and start up the Versatile Data Kit Control Service.
 
 
 <details>
-<summary><i>For the curious: what is going on behind the scene?</i></summary>
+<summary><i>For the curious: what is going on behind the scenes?</i></summary>
 
 > This will create a Kind cluster (called "vdk") and deploy the Control Service (with all necessary components) inside this cluster.
 <br> This will also create two docker containers locally (called "vdk-docker-registry" and "vdk-git-server" respectively) which are required for the Control Service to work.
@@ -129,7 +129,7 @@ hello-world  5000/hello-world                      2021-09-14T12:06:32.999160Z  
 
 
 <details>
-<summary><i>For the curious: what is going on behind the scene?</i></summary>
+<summary><i>For the curious: what is going on behind the scenes?</i></summary>
 If you have kubectl (https://kubernetes.io/docs/tasks/tools/#kubectl) you can observe the Deployment creation process directly in the Kind cluster. To do this, first get all the pods in the cluster by using:
 ```sh
 kubectl get pods
@@ -170,11 +170,11 @@ A new execution can be started manually at any time by using the following comma
 vdk execute --start -n hello-world -t my-team
 ```
 
-This command can potentially fail if there is an already running Data Job execution of the hello-world job at this time because parallel executions of the same job are currently not allowed to ensure data integrity.
+This command can potentially fail if there is an already running Data Job execution of the hello-world job at this time because parallel executions of the same job are currently not allowed, in order to ensure data integrity.
 
 
 <details>
-<summary><i>For the curious: what is going on behind the scene?</i></summary>
+<summary><i>For the curious: what is going on behind the scenes?</i></summary>
 
 Every execution is carried out by a pod. You can see the execution if you get the list of pods in the cluster:
 ```sh
