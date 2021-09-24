@@ -7,17 +7,38 @@ The purpose of this page is to go over the anatomy of a Data Job and walk you th
 ## Install VDK
 
 ```bash
-pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+.
 
 See the [[Installation page|installation#install-sdk]] for more details.
 
+
+## Familiarize with vdk 
+
+VDK has a very good help. See list of all commands with: 
+```bash
+vdk --help
+```
+
+Or details on each command with
+```bash
+vdk [command-name] --help 
+```
+
 ## Develop your first Data Job
 In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK|dictionary#vdk]] and then we will see the results of that run.
 
-### Create Data Job files
+### Create Data Job
+
+```
+vdk create
+```
+This will create a data job locally with sample files that can be used to start quickly developing. 
+If you have Control Service installed it will also register/create it in the cloud.
+
+
+### Data Job files
 
 > _Data Job directory can contain any files, however, there are some files that are treated in a specific way:_
 > 
