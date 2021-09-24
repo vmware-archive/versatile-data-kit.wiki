@@ -131,9 +131,9 @@ hello-world  5000/hello-world                      2021-09-14T12:06:32.999160Z  
 <details>
 <summary><i>For the curious: what is going on behind the scene?</i></summary>
 If you have kubectl (https://kubernetes.io/docs/tasks/tools/#kubectl) you can observe the Deployment creation process directly in the Kind cluster. To do this, first get all the pods in the cluster by using:
-<pre>
+```sh
 kubectl get pods
-</pre>
+```
 This will list all pods in the cluster. The one of interest starts with `builder-hello-world` and is dedicated to creating the Data Job image from the Data Job's source code. This image will be subsequently used for the job execution. The builder pod will look like this:
 <pre>
 NAME                                       READY   STATUS             RESTARTS      AGE
@@ -193,9 +193,6 @@ kubectl describe hello-world-latest-27193734--1-gb8t2
 Finally, to check the logs of a [Data Job Execution](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-execution) use: 
 ```bash
 vdk execute --logs -n hello-world -t my-team --execution-id [execution-id-printed-from-vdk-execute-start]
-
 ```
 
 Keep in mind that logs are kept only for the last few executions of a Data Job so looking too far into the past is not possible.
-
-```
