@@ -35,8 +35,8 @@ In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK
 vdk create
 ```
 This will create a data job locally with sample files that can be used to start quickly developing. 
-If you have Control Service installed it will also register/create it in the cloud.
 
+If you have Control Service installed it will also register/create it in the cloud. But let's leave this part for [later](https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution).
 
 ### Data Job files
 
