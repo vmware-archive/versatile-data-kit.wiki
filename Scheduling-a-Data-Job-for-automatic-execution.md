@@ -56,7 +56,7 @@ If you run
 ```sh
 vdk create 
 ```
-It will prompt you for all the necessary info.
+It will prompt you for all the necessary info. The rest of this example assumes that the selected job name is hello-world.
 
 To verify that the job was indeed created in the Control Service, list all jobs:
 
