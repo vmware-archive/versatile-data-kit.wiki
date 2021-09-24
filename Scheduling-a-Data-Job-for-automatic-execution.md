@@ -21,6 +21,7 @@ pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+. 
+See the [[Installation page|installation#install-sdk]] for more details.
 
 Now you can install the Control Service in a local Kind cluster by running:
 ```sh
