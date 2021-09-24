@@ -16,6 +16,11 @@ Versatile Data Kit SDK (VDK) is the go to tool for developing and running Data J
 ### Prerequisites
 Versatile Data Kit CLI requires Python 3.7+. If you're new to Python, we recommend [Anaconda](https://docs.anaconda.com/anaconda/install/index.html).
 
+It's recommended to have the latest version of pip : 
+```bash
+pip install -U pip setuptools wheel
+```
+
 ### Installation
 
 
