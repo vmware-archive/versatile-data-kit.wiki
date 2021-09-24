@@ -37,7 +37,7 @@
 
 ![](https://github.com/vmware/versatile-data-kit/wiki/docs/intellij-vdk-set-project-sdk.png).
 
-4. IntelliJ run configuration should look like below screenshot (data job's name is "example"):
+4. IntelliJ run configuration should look like below screenshot (data job's name is "foo-job"):
  - module name must be `vdk.internal.cli_entry`
  - parameter `run .`
  - Working directory should point to the data job directory
