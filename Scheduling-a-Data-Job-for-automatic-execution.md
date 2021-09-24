@@ -193,7 +193,8 @@ kubectl describe hello-world-latest-27193734--1-gb8t2
 
 Finally, to check the logs of a [Data Job Execution](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-execution) use: 
 ```bash
-vdk execute --logs -n hello-world -t my-team
+vdk execute --logs -n hello-world -t my-team --execution-id [execution-id-printed-from-vdk-execute-start]
+
 ```
 
 Keep in mind that logs are kept only for the last few executions of a Data Job so looking too far into the past is not possible.
