@@ -130,10 +130,11 @@ hello-world  5000/hello-world                      2021-09-14T12:06:32.999160Z  
 
 <details>
 <summary><i>For the curious: what is going on behind the scenes?</i></summary>
+<blockquote>
 If you have kubectl (https://kubernetes.io/docs/tasks/tools/#kubectl) you can observe the Deployment creation process directly in the Kind cluster. To do this, first get all the pods in the cluster by using:
-```sh
+<pre>
 kubectl get pods
-```
+</pre>
 This will list all pods in the cluster. The one of interest starts with `builder-hello-world` and is dedicated to creating the Data Job image from the Data Job's source code. This image will be subsequently used for the job execution. The builder pod will look like this:
 <pre>
 NAME                                       READY   STATUS             RESTARTS      AGE
@@ -145,6 +146,7 @@ Once this pod completes, the Control Service will create a [cronjob](https://kub
 NAME                 SCHEDULE      SUSPEND   ACTIVE   LAST SCHEDULE   AGE
 hello-world-latest   */2 * * * *   False     0        66s             8m33s
 </pre>
+</blockquote>
 </details>
 
 ## Execution
@@ -175,6 +177,7 @@ This command can potentially fail if there is an already running Data Job execut
 
 <details>
 <summary><i>For the curious: what is going on behind the scenes?</i></summary>
+<blockquote>
 
 Every execution is carried out by a pod. You can see the execution if you get the list of pods in the cluster:
 ```sh
@@ -185,7 +188,7 @@ The names of the pods corresponding to our Data Job start with the Data Job name
 ```sh
 kubectl describe hello-world-latest-27193734--1-gb8t2
 ```
-
+</blockquote>
 </details>
 
 ### Check execution logs
