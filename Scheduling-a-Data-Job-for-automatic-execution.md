@@ -177,7 +177,7 @@ This command can potentially fail if there is an already running Data Job execut
 <details>
 <summary><i>For the curious: what is going on behind the scene?</i></summary>
 
-First, get the list of pods in the cluster (every execution is carried out by a pod):
+Every execution is carried out by a pod. You can see the execution if you get the list of pods in the cluster:
 ```sh
 kubectl get pods
 ```
