@@ -19,10 +19,10 @@ We will be using a temporary SQLite database, which will be created for us autom
 
 You can install Versatile Data Kit and the plugins required for this example by running the following commands from a terminal:
 ```sh
-pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+.
+See the [[Installation page|installation#install-sdk]] for more details.
 
 Ingestion requires us to set the default database type and the ingestion method, or the type of database we will be ingesting to, as environment variables:
 ```sh
