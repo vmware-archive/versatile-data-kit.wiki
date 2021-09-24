@@ -15,13 +15,16 @@ Optionally, you can install [kubectl](https://kubernetes.io/docs/tasks/tools/#ku
 
 ## Installation
 
+### Install SDK
+
 You can install Versatile Data Kit and the plugins required for this example by running the following commands from a terminal:
 ```sh
-pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+. 
 See the [[Installation page|installation#install-sdk]] for more details.
+
+### Install and start the server
 
 Now you can install the Control Service in a local Kind cluster by running:
 ```sh
