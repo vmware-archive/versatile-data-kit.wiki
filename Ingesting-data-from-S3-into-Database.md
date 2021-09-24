@@ -28,6 +28,7 @@ pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+. 
+See the [[Installation page|installation#install-sdk]] for more details.
 
 Ingestion requires us to set environment variables for:
 - the type of database in which we will be ingesting;
