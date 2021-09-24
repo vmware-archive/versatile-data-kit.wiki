@@ -30,7 +30,6 @@ Alternatively, Windows users can download the zip file through the provided link
 
 If you have not done so already, you can install Versatile Data Kit and the plugins required for this example by running the following commands from a terminal:
 ```sh
-pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+. 
