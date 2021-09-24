@@ -37,7 +37,6 @@ This will install and start up the Versatile Data Kit Control Service.
 > This will create a Kind cluster (called "vdk") and deploy the Control Service (with all necessary components) inside this cluster.
 <br> This will also create two docker containers locally (called "vdk-docker-registry" and "vdk-git-server" respectively) which are required for the Control Service to work.
 
-
 </details>
 
 
@@ -50,6 +49,7 @@ This should display the following message if the installation was successful: "T
 ## Data Job
 
 After the Control Service is installed, you can create a new Data Job by running the `vdk create` command:
+
 Run `vdk create --help` to see what are all the options and examples. 
 
 If you run
@@ -130,7 +130,7 @@ hello-world  5000/hello-world                      2021-09-14T12:06:32.999160Z  
 
 <details>
 <summary><i>For the curious: what is going on behind the scene?</i></summary>
-If you have [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl) you can observe the Deployment creation process directly in the Kind cluster. To do this, first get all the pods in the cluster by using:
+If you have kubectl (https://kubernetes.io/docs/tasks/tools/#kubectl) you can observe the Deployment creation process directly in the Kind cluster. To do this, first get all the pods in the cluster by using:
 ```sh
 kubectl get pods
 ```
@@ -171,8 +171,23 @@ A new execution can be started manually at any time by using the following comma
 vdk execute --start -n hello-world -t my-team
 ```
 
-
 This command can potentially fail if there is an already running Data Job execution of the hello-world job at this time because parallel executions of the same job are currently not allowed to ensure data integrity.
+
+
+<details>
+<summary><i>For the curious: what is going on behind the scene?</i></summary>
+
+First, get the list of pods in the cluster (every execution is carried out by a pod):
+```sh
+kubectl get pods
+```
+
+The names of the pods corresponding to our Data Job start with the Data Job name (e.g. hello-world-latest-27193734--1-gb8t2). Find one such pod and show details by running:
+```sh
+kubectl describe hello-world-latest-27193734--1-gb8t2
+```
+
+</details>
 
 ### Check execution logs
 
