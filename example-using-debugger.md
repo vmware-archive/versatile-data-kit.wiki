@@ -27,4 +27,23 @@
 
 ## IntelliJ
 
-> :warning: IN PROGRESS (Not done yet)
+1. [Install VDK](./Installation)
+
+2. Setup Project SDK to the python virtual environment setup (where vdk is installed) in Step 1. 
+
+![](https://github.com/vmware/versatile-data-kit/wiki/docs/intellij-vdk-add-python.png).
+
+3. Create a new project with the root the data job directory. And set the Project SDK created in Step 2.
+
+![](https://github.com/vmware/versatile-data-kit/wiki/docs/intellij-vdk-set-project-sdk.png).
+
+4. IntelliJ run configuration should look like below screenshot (data job's name is "example"):
+ - module name must be `vdk.internal.cli_entry`
+ - parameter `run .`
+ - Working directory should point to the data job directory
+ - If necessary set the project SDK configured in step 2 and 3 as Interpreter
+
+![](https://github.com/vmware/versatile-data-kit/wiki/docs/intellij-vdk-run-configuration.png).
+
+
+
