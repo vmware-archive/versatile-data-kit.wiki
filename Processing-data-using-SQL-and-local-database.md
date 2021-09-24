@@ -28,10 +28,10 @@ Alternatively, Windows users can download the zip file through the provided link
 
 You can install Versatile Data Kit and the plugins required for this example by running the following commands from a terminal:
 ```sh
-pip install -U pip setuptools wheel
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+.
+See the [[Installation page|installation#install-sdk]] for more details.
 
 Your instance of Versatile Data Kit is pre-configured to connect to a SQLite database. We must, however, declare the path of the database we just downloaded as an environment variable.
 ```sh
