@@ -3,7 +3,7 @@ The page contains some recommendation to follow when preparing a new change (PR)
 
 ### Self-evaluate Change/Feature Proposal
 
-Before suggesting a change/feature to an open source project, think if this change only serves your needs, or it is broader, that is good for the project itself because it serves multiple users. If it is a very specific change limited in its usefulness, can it be generalised to meet the needs of more users? If yes, propose the more broadly useful feature.
+Before suggesting a change/feature, think if this change only serves your needs, or it is broader, that is good for the project itself because it serves multiple users. If it is a very specific change limited in its usefulness, can it be generalised to meet the needs of more users? If yes, propose the more broadly useful feature.
 Reach out to us and the community - through slack, mail to discuss your idea. We are happy to help.
 
 ### Submit Design (if needed)
