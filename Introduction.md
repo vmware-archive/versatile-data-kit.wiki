@@ -9,11 +9,11 @@ The more data we have, the more we can automate business value, however, more da
 
 Versatile Data Kit aims to optimize the work of data engineers at every step of the engineering cycle. 
 
-During development, Versatile Data Kit automates and simplifies a lot of complex transformation and data integration tasks by removing boilerplate and engineers can focus only on data modeling logic like the ability to ingest data seamlessly, create declarative transformations using only SQL, implementing common data patterns like Kimbal or Slowly Changing Dimension types of transformations. 
+1. During development, Versatile Data Kit automates and simplifies a lot of complex transformation and data integration tasks by removing boilerplate and engineers can focus only on data modeling logic like the ability to ingest data seamlessly, create declarative transformations using only SQL, implementing common data patterns like Kimbal or Slowly Changing Dimension types of transformations. 
 
-During deployment, Versatile Data Kit takes care of building packaging and scheduling the data applications. 
+2. During deployment, Versatile Data Kit takes care of building, packaging, and scheduling the data applications. 
 
-During operations, Versatile Data Kit takes care of monitoring, tracking data lineage, and code lineage - thus enabling engineers to quickly pinpoint issues (trace code and data changes, monitor data quality), revert to the latest stable version, etc. 
+3. During operations, Versatile Data Kit takes care of monitoring, tracking data lineage, and code lineage - thus enabling engineers to quickly pinpoint issues (trace code and data changes, monitor data quality), revert to the latest stable version, etc. 
 
 We live in a diverse ecosystem and organizations assemble multiple open source components and internal toolings into an end-to-end solution.
 And often multi-tenancy, SSO, access management & governance are necessary for organizations. 
