@@ -19,6 +19,7 @@ We live in a diverse ecosystem and organizations assemble multiple open source c
 And often multi-tenancy, SSO, access management & governance are necessary for organizations. 
 Versatile Data Kit is extremely extensible enabling users to easily adopt new technologies and apply internal toolings and practices. 
 
+See our [introduction blog post](https://blogs.vmware.com/opensource/2021/10/07/versatile-data-kit) 
 
 # Getting Started
 
