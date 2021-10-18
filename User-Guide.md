@@ -36,8 +36,8 @@ See [[Installation]]
 There are can be different types of Data Jobs depending on what they do:
 
 - Ingestion jobs - jobs that add data to a database
-- Processing jobs - jobs that process data one database and populate another database
-- Publishing jobs - jobs that update the end report or publish data for user-facing app consumption
+- Processing jobs - jobs that process data from one database and populate another database
+- Publishing jobs - jobs that update and publish the end-user facing report or export data for user-facing app consumption
 
 
 
