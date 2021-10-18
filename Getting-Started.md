@@ -32,9 +32,9 @@ In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK
 ### Create Data Job
 
 ```
-vdk create -n hello-world -t world
+vdk create -n hello-world -t my-team
 ```
-This will create a data job locally with sample files that can be used to start quickly developing. 
+This will create a data job locally with sample files that can be used to start quickly developing. See `vdk create --help` for details on what each argument does.
 
 If you have Control Service installed it will also register/create it in the cloud. But let's leave this part for [later](https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution).
 
