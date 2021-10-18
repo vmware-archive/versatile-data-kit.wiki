@@ -1,1 +1,1 @@
-[Home](https://github.com/vmware/versatile-data-kit/wiki) | [[Introduction]] | [[Installation]] | [[Getting Started]] | [[Examples]] | [[User Guide]] | [[Dev Guide]] 
+[Home](https://github.com/vmware/versatile-data-kit/wiki) | [[Introduction]] | [[Getting Started]] | [[Installation]] | [[User Guide]] | [[Examples]] | [[Dev Guide]] 
