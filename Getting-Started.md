@@ -32,7 +32,7 @@ In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK
 ### Create Data Job
 
 ```
-vdk create
+vdk create -n hello-world -t world
 ```
 This will create a data job locally with sample files that can be used to start quickly developing. 
 
