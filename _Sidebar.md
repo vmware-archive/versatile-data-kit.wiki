@@ -2,10 +2,10 @@
 
 User Documentation
 - [[Introduction]]
-- [[Installation]]
 - [[Getting Started]]
-- [[Examples]]
+- [[Installation]]
 - [[User Guide]]
+- [[Examples]]
 
 Developer Guide
 - [[Dev Guide]]
