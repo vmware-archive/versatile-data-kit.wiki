@@ -65,7 +65,7 @@ The name of the Data Job is defined by the name of the directory. In this case, 
 > VDK supports having many Python and/or SQL steps in a single Data Job. Steps are executed in ascending alphabetical order based on file names.<br>
 > Prefixing file names with numbers, makes it easy to have meaningful names while maintaining steps execution order.
 
-Create file 10_hello_world.py with following content: 
+Delete the sample files created by previous step and create single file 10_hello_world.py with the following content: 
 ```python
 def run(job_input):
     print("\n", "HELLO WORLD", "\n")
