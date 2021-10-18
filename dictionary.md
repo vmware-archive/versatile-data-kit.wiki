@@ -43,3 +43,7 @@ It provides common functionality for data ingestion and processing and CLI for m
 ### Control Service
 
 The "backend" part. It provides [API](http://aff1e6c25782e47f0986f00adf27c1bd-995619779.us-west-1.elb.amazonaws.com:8092/swagger-ui.html) for managing the lifecycle of Data Jobs. 
+
+### VDK Plugins 
+Versatile Data Kit provides a way to extend or change the behavior of any SDK command using VDK Plugins. 
+One can plugin into any stage of the job runtime. For a list of already developed plugins see [plugins directory here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins). For how to install and develop plugin see [plugin doc](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md)
