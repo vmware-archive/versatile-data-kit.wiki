@@ -27,6 +27,10 @@ See [[Getting Started]] if you are impatient to get started quickly.
 
 Afterwards jump into more complex [[examples]].
 
+# Installation 
+
+See the [[Installation]] for more details.
+
 # Features
 
 See [[Versatile Data Kit features|features]] for a list of features.
