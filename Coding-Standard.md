@@ -2,11 +2,16 @@
 
 
 
-REST: 
+## REST
+TODO
+ideas: 
 https://opensource.zalando.com/restful-api-guidelines/#100
 
 
-##Python
+## Java 
+TODO: maybe https://google.github.io/styleguide/javaguide.html
+
+## Python
 
 The coding standard is the Python regular [PEP 8](https://www.python.org/dev/peps/pep-0008/). It's enforced by [pre-commit hooks](https://github.com/vmware/versatile-data-kit/blob/main/.pre-commit-config.yaml#L18) like [black](https://github.com/psf/black) 
 
