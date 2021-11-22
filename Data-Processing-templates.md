@@ -10,7 +10,7 @@ Data loading templates support depend on the database of choice. For the below e
 pip install vdk-trino
 ```
 
-# Data Loading Templates
+# SQL Processing Templates
 
 The VDK offers different data loading templates that abstract over different data loading strategies. Conceptually, a data loading template consumes a source_view located in a source_schema and load the source data in a target_table located in a target_schema.
 
