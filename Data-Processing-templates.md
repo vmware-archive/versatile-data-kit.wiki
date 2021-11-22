@@ -1,0 +1,139 @@
+# Overview 
+
+Data Jobs can instantiate Data Processing Templates that hide SQL (or Python) specifics behind a more functional, ETL/ELT-oriented interface. The current document presents the available template types by example.
+
+# Prerequisites 
+
+The example assumes You have finished [Getting Started](https://github.com/vmware/versatile-data-kit/wiki/Getting-Started)
+Data loading templates support depend on the database of choice. For the below example we would use trino. We need to install trino plugin:
+```
+pip install vdk-trino
+```
+
+# Data Loading Templates
+
+The VDK offers different data loading templates that abstract over different data loading strategies. Conceptually, a data loading template consumes a source_view located in a source_schema and load the source data in a target_table located in a target_schema.
+
+When building the source_view make sure to follow the best practices for creating efficient queries: Optimizing SQL queries.
+
+##  Overwrite Strategy
+The SDC1 (slowly changing dimension type 1) strategy overwrites the data in target table with the data defined in the source. This is the recommended strategy for populating Slowly Changing Dimension (SCD) tables of Type 1 in data warehousing ELT jobs.
+
+Assume that you have a target table dw.dim_org that holds dimension data about customer organizations.
+
+|org_id|org_name           |org_type           |company_name     |sddc_limIt|org_host_limit|
+|------|-------------------|-------------------|-----------------|----------|--------------|
+|1     |mullen@actual.com  |CUSTOMER_MSP_TENANT|actual Master Org|2         |32            |
+|2     |johnlocke@other.com|CUSTOMER_POC       |Other            |1         |6             |
+
+The logic in the source view dw.dim_org_view defines the following changes (marked with a different background color). Simply said, the SQL logic of the source view dw.dim_org_view defines what is the "latest state" - is it based on values, timestamp, etc.
+
+|org_id|org_name|org_type|company_name|sddc_limit|org_host_limit|
+|-------------|---------------------|---------------------|-----------------------------|-------------------------|---------------------------------|
+|2      |johnlocke@other.com|CUSTOMER_POC|VMware            |4                  |16                        |
+|3      |lilly.johnsonn@goofys.com|CUSTOMER|Goofy's          |2                  |32                        |
+|1      |mullen@actual.com|CUSTOMER_MSP_TENANT|actual Master Org|2                  |32                        |
+
+The API call to execute the template from a Python step looks as follows.
+
+```python
+def run(job_input: IJobInput) -> None:
+    # ...
+    job_input.execute_template(
+        template_name='scd1',
+        template_args={
+            'source_schema': 'dw',
+            'source_view': 'dim_org_view',
+            'target_schema': 'dw',
+            'target_table': 'dim_org',
+        },
+    )
+    # ...
+```
+
+## Versioned Strategy
+
+The versioned strategy accumulates updates from the data source as versioned records in the target table. This is the recommended strategy for populating Slowly Changing Dimension (SCD) tables of Type 2 in data warehousing ELT jobs.
+
+Assume that you have a target table dw.dim_sddc that holds dimension data about Software Defined Data Centers (SDDCs). So far you have only observed a single version of two distinct SDDC records on the first day of the year.
+
+|sddc_sk|active_from        |active_to          |sddc_id          |updated_by_user_id|state|is_nsxt|cloud_vendor|version|
+|-------|-------------------|-------------------|-----------------|------------------|-----|-------|------------|-------|
+|sddc01-v01|1.01.19            |31.12.99           |1                |9                 |STOPPED|FALSE  |AWS         |500    |
+|sddc02-v01|1.01.19            |31.12.99           |2                |2                 |RUNNING|TRUE   |Azure       |497    |
+
+The surrogate key column sddc_sk that uniquely identifies each record version. In this example, surrogate keys adhere to a fixed pattern sddc{PK}-v{VERSION} for better readability. In practice, the loading template will automatically populate the surrogate keys column with unique random strings. For simplicity, here we have also truncated all timestamps to a YYYY-MM-DD format. The 9999-12-31 value in the active_to column is the biggest timestamp value supported by Impala and indicates that the corresponding record version is open (that is, this is the currently active record version).
+
+On the next day, you observe changes in the values of both SDDCs, and a new version of a third SDDC. These are reflected by populating the data source dw.dim_sddc_updates_view with the following data (we refer to this set of updates as U1).
+
+|updated_at|sddc_id            |updated_by_user_id |state            |is_nsxt|cloud_vendor|version|
+|----------|-------------------|-------------------|-----------------|-------|------------|-------|
+|2.01.19   |1                  |9                  |**RUNNING**          |FALSE  |AWS         |500    |
+|2.01.19   |2                  |2                  |**PAUSED**           |**FALSE**  |Azure       |497    |
+|2.01.19   |3                  |7                  |STOPPED          |TRUE   |AWS         |499    |
+
+The API call to integrate the updates from dw.dim_sddc_updates_view into the versioned target table dw.dim_sddc looks as follows.
+
+```python
+def run(job_input: IJobInput) -> None:
+    # ...
+    job_input.execute_template(
+        template_name='load/versioned',
+        template_args={
+            'source_schema': 'dw',
+            'source_view': 'dim_sddc_updates_view',
+            'target_schema': 'dw',
+            'target_table': 'dim_sddc',
+            'id_column': 'sddc_id',
+            'sk_column': 'sddc_sk',
+            'value_columns': ['updated_by_user_id', 'state', 'is_nsxt', 'cloud_vendor', 'version'],
+            'tracked_columns': ['state', 'is_nsxt', 'cloud_vendor', 'version'],
+        },
+    )
+    # ...
+```
+Upon execution, the target table will look as follows.
+
+|sddc_sk|active_from        |active_to          |sddc_id          |updated_by_user_id|state|is_nsxt|cloud_vendor|version|
+|-------|-------------------|-------------------|-----------------|------------------|-----|-------|------------|-------|
+|sddc01-v01|1.01.19            |2.01.19            |1                |9                 |STOPPED|FALSE  |AWS         |500    |
+|sddc01-v02|2.01.19            |31.12.99           |1                |9                 |RUNNING|FALSE  |AWS         |500    |
+|sddc02-v01|1.01.19            |2.01.19            |2                |2                 |RUNNING|TRUE   |Azure       |497    |
+|sddc02-v02|2.01.19            |31.12.99           |2                |2                 |PAUSED|FALSE  |Azure       |497    |
+|sddc03-v01|1.01.19            |31.12.99           |3                |7                 |STOPPED|TRUE   |AWS         |499    |
+
+The following aspects are automatically handled by the template.
+
+1. Out-of-order updates are generally supported. If you do not have records with matching (id_column, updatet_at_column) values and conflicting value_columns, the order in which the updates are partitioned and ingested as a series of template executions does not affect the final result.
+1. An update record with specific (id_column, updated_at_column) values will always replace a target table an existing record version with matching (id_column, active_from_column) values.
+1. Adjacent versions of the same record with matching tracked_columns are merged, in the sense that the more recent record version is dropped from the resulting target table.
+
+
+To illustrate these aspects, let's see what happens if we apply the following set of updates (let's call it U2) to the new version of the target table.
+
+|updated_at|sddc_id            |updated_by_user_id |state            |is_nsxt|cloud_vendor|version|
+|----------|-------------------|-------------------|-----------------|-------|------------|-------|
+|2.01.19   |1                  |9                  |RUNNING          |FALSE  |AWS         |500    |
+|2.01.19   |2                  |2                  |**RUNNING**          |**TRUE**   |Azure       |497    |
+|2.01.19   |3                  |5                  |STOPPED          |TRUE   |AWS         |499    |
+|3.01.19   |3                  |5                  |**RUNNING**          |TRUE   |AWS         |499    |
+
+After we apply these updates with a second template run, the target table will look like this.
+
+
+|sddc_sk|active_from        |active_to          |sddc_id          |updated_by_user_id|state|is_nsxt|cloud_vendor|version|
+|-------|-------------------|-------------------|-----------------|------------------|-----|-------|------------|-------|
+|sddc01-v01|1.01.19            |2.01.19            |1                |9                 |STOPPED|FALSE  |AWS         |500    |
+|sddc01-v02|2.01.19            |31.12.99           |1                |9                 |RUNNING|FALSE  |AWS         |500    |
+|sddc02-v01|2.01.19            |31.12.99           |2                |2                 |RUNNING|TRUE   |AWS         |497    |
+|sddc03-v01|2.01.19            |3.01.19            |3                |5                 |STOPPED|TRUE   |AWS         |499    |
+|sddc03-v02|3.01.19            |31.12.99           |3                |5                 |RUNNING|TRUE   |AWS         |499    |
+
+The net result is the sum of the following actions:
+
+* The first update message overwrites sddc01-v2 without a visible effect as both the update message and the record version have the same values (aspect 2).
+* The second update message overwrites sddc02-v2 (aspect 2). Since the updated sddc02-v2 version has the same tracked_columns values as sddc02-v1, the template has merged it with its predecessor (aspect 3).
+* The third update message overwrites the updated_by_user_id value of sddc02-v2 to 5 (aspect 1).
+* The last update message creates a new version sddc03-v02 of the SDDC with sddc_id = 3 and appends it right after the sddc03-v01 version. Note that even if the update messages for sddc03-v01 and sddc03-v02 were swapped in U1 and U2,  the final result would be unchanged (aspect 1).
+
+
