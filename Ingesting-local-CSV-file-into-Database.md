@@ -31,7 +31,7 @@ export VDK_INGEST_TARGET_DEFAULT=vdk-sqlite.db
 export VDK_SQLITE_FILE=vdk-sqlite.db
 ```
 
-Note: if you want to ingest data into another target (another database for example - Postgres, Trino), install the appropriate plugin. See a list of plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins)
+Note: if you want to ingest data into another target (another database for example - Postgres, Trino), install the appropriate plugin and change VDK_INGEST_METHOD_DEFAULT. See a list of plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins)
 
 ## vdk ingest-csv 
 
