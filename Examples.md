@@ -8,7 +8,7 @@ Examples use cases solved with
 - [[Ingesting local CSV file into Database]]
 - [[Processing data using SQL and local database]]
 - [[Scheduling a Data Job for automatic execution]]
-- Processing data using VDK templates and a Big Data database (Presto/Trino) (not ready - todo)
+- [Processing data using VDK templates and a Big Data database (Presto/Trino)](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples)
 - Incremental ingestion using Job Properties  (not ready - todo)
 - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)
 - Integration with Airflow (not ready - todo)
