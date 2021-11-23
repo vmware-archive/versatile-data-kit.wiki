@@ -54,7 +54,7 @@ Users can also build multiple templates enabling them to easily establish common
 See more in [SDK ITemplate](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L286)
 and for new template can be registered as plugins using [ITemplateRegistry](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L82) 
 
-See usage examples in [Data Processing Templates Examples](https://github.com/vmware/versatile-data-kit/wiki/Data-Processing-templates) 
+See usage examples in [Data Processing Templates Examples](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples) 
 
 #### Plugin interfaces
 
@@ -89,7 +89,7 @@ They provide an easy solution to common tasks like loading data to a data wareho
 See more in [SDK ITemplateRegistry](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L82)
 See more in [SDK ITemplate](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L286)
 
-See usage examples in [Data Processing Templates Examples](https://github.com/vmware/versatile-data-kit/wiki/Data-Processing-templates) 
+See usage examples in [Data Processing Templates Examples](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples) 
 
 #### Parameterized SQL
 
