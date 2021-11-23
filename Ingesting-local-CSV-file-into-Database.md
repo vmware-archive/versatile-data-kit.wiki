@@ -31,16 +31,12 @@ export VDK_INGEST_TARGET_DEFAULT=vdk-sqlite.db
 export VDK_SQLITE_FILE=vdk-sqlite.db
 ```
 
-## Database Table
+## vdk ingest-csv 
 
-Now that the Versatile Data Kit and its plugins are properly set, the database table needs to be created. This is easy to do using VDK, just run the following command
-
-```sh
-vdk sqlite-query -q "CREATE TABLE my_csv_example_table(FirstName NVARCHAR, LastName NVARCHAR, Position NVARCHAR)"
+Make sure to check the help! It has pretty good documentation and examples 
 ```
-With the above command, we create the `my_csv_example_table` table with columns `FirstName`, `LastName`, and `Position`. To accomplish this, VDK uses the vdk-sqlite plugin in the background.
-
-Now, that the table is created, you should see a file named `vdk-sqlite.db` in the current directory.
+vdk ingest-csv --help
+```
 
 ## Ingestion
 
