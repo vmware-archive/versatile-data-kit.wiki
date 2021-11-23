@@ -4,7 +4,8 @@ Data Jobs can instantiate Data Processing Templates that hide SQL (or Python) sp
 
 # Prerequisites 
 
-The example assumes You have finished [Getting Started](https://github.com/vmware/versatile-data-kit/wiki/Getting-Started)
+The example assumes you have finished [Getting Started](https://github.com/vmware/versatile-data-kit/wiki/Getting-Started)
+
 Data loading templates support depend on the database of choice. For the below example we would use trino. We need to install trino plugin:
 ```
 pip install vdk-trino
