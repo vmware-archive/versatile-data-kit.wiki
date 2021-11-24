@@ -30,7 +30,7 @@ export VDK_DB_DEFAULT_TYPE=SQLITE
 export VDK_INGEST_METHOD_DEFAULT=SQLITE
 ```
 
-Note: if you want to ingest data into another target (another database for example - Postgres, Trino), install the appropriate plugin and change VDK_INGEST_METHOD_DEFAULT. See a list of plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins).
+Note: if you want to ingest data into another target (another database for example - Postgres, Trino), install the appropriate plugin and change VDK_INGEST_METHOD_DEFAULT. See a list of plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins).
 
 
 ## Data Job

@@ -46,4 +46,4 @@ The "backend" part. It provides [API](http://aff1e6c25782e47f0986f00adf27c1bd-99
 
 ### VDK Plugins 
 Versatile Data Kit provides a way to extend or change the behavior of any SDK command using VDK Plugins. 
-One can plugin into any stage of the job runtime. For a list of already developed plugins see [plugins directory here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins). For how to install and develop plugin see [plugin doc](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md)
+One can plugin into any stage of the job runtime. For a list of already developed plugins see [plugins directory here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins). For how to install and develop plugin see [plugin doc](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md)

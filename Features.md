@@ -63,7 +63,7 @@ It's meant to make it easy to customize CLI for any organization use-case.
 It's meant to also make it easy to integrate with any open source tool - like _DBT_ for SQL only transformations, 
 or _dagster_ for functional dataflow or _great_expectations_ for data quality checks.
 
-See more in [[Plugin documentation|https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md]]
+See more in the [[Plugin README|https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-plugins/README.md]]
 
 #### Keeping state, configuration and secrets
 
