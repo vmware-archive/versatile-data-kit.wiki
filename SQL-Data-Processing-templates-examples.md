@@ -19,7 +19,7 @@ Data loading templates support depend on the database of choice. For the below e
 pip install vdk-trino
 ```
 
-To run a local Trino server (in order to test them), [install Docker](https://docs.docker.com/get-docker/) and then start it
+To run a local Trino server (in order to try the templates locally), [install Docker](https://docs.docker.com/get-docker/) and then start the trino db with: 
 ```
 docker run -d -p 18080:8080 --name trino trinodb/trino
 
