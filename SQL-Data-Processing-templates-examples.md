@@ -4,7 +4,7 @@
   * [Overwrite Strategy (Slowly changing dimension type 1)](#overwrite-strategy--slowly-changing-dimension-type-1-)
   * [Versioned Strategy  (Slowly changing dimension type 2)](#versioned-strategy---slowly-changing-dimension-type-2-)
   * [Append Strategy (Periodic Snapshot Fact)](#append-strategy--periodic-snapshot-fact-)
-  * [What's next](#what-s-next)
+- [What's next](#what-s-next)
 
 # Overview 
 
@@ -216,6 +216,6 @@ For a full list of the required prerequisites and available template parameters,
  
 
 
-## What's next
+# What's next
 
 You can find a list of all Versatile Data Kit examples [here](https://github.com/vmware/versatile-data-kit/wiki/Examples).
