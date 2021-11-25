@@ -19,6 +19,20 @@ Data loading templates support depend on the database of choice. For the below e
 pip install vdk-trino
 ```
 
+To run a local Trino server (in order to test them), [install Docker](https://docs.docker.com/get-docker/) and then start it
+```
+docker run -d -p 18080:8080 --name trino trinodb/trino
+
+# then set following vdk variables: 
+export VDK_DB_DEFAULT_TYPE=TRINO
+export VDK_TRINO_HOST=localhost
+export VDK_TRINO_PORT=18080
+export VDK_TRINO_USE_SSL=false
+
+# you can now access local trino server
+vdk trino-query -q "show catalogs"
+```
+
 # SQL Processing Templates
 
 The VDK offers different data loading templates that abstract over different data loading strategies. Conceptually, a data loading template consumes a source_view located in a source_schema and load the source data in a target_table located in a target_schema.
