@@ -1,6 +1,14 @@
+- [Overview](#overview)
+- [Prerequisites](#prerequisites)
+- [SQL Processing Templates](#sql-processing-templates)
+  * [Overwrite Strategy (Slowly changing dimension type 1)](#overwrite-strategy--slowly-changing-dimension-type-1-)
+  * [Versioned Strategy  (Slowly changing dimension type 2)](#versioned-strategy---slowly-changing-dimension-type-2-)
+  * [Append Strategy (Periodic Snapshot Fact)](#append-strategy--periodic-snapshot-fact-)
+
+
 # Overview 
 
-Data Jobs can instantiate Data Processing Templates that hide SQL (or Python) specifics behind a more functional, ETL/ELT-oriented interface. The current document presents the available template types by example.
+Data Jobs can instantiate Data Processing Templates that hide SQL (or Python) specifics behind a more functional, ETL/ELT-oriented interface. The current document presents the Kimball-based slowly changing type template types by example.
 
 # Prerequisites 
 
@@ -17,7 +25,7 @@ The VDK offers different data loading templates that abstract over different dat
 
 When building the source_view make sure to follow the best practices for creating efficient queries: Optimizing SQL queries.
 
-##  Overwrite Strategy
+##  Overwrite Strategy (Slowly changing dimension type 1)
 The SDC1 (slowly changing dimension type 1) strategy overwrites the data in target table with the data defined in the source. This is the recommended strategy for populating Slowly Changing Dimension (SCD) tables of Type 1 in data warehousing ELT jobs.
 
 Assume that you have a target table dw.dim_org that holds dimension data about customer organizations.
@@ -52,7 +60,10 @@ def run(job_input: IJobInput) -> None:
     # ...
 ```
 
-## Versioned Strategy
+For a full list of the required prerequisites and available template parameters, please consult the [scd1 template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/dimension/scd1).
+
+
+## Versioned Strategy  (Slowly changing dimension type 2)
 
 The versioned strategy accumulates updates from the data source as versioned records in the target table. This is the recommended strategy for populating Slowly Changing Dimension (SCD) tables of Type 2 in data warehousing ELT jobs.
 
@@ -136,5 +147,75 @@ The net result is the sum of the following actions:
 * The second update message overwrites sddc02-v2 (aspect 2). Since the updated sddc02-v2 version has the same tracked_columns values as sddc02-v1, the template has merged it with its predecessor (aspect 3).
 * The third update message overwrites the updated_by_user_id value of sddc02-v2 to 5 (aspect 1).
 * The last update message creates a new version sddc03-v02 of the SDDC with sddc_id = 3 and appends it right after the sddc03-v01 version. Note that even if the update messages for sddc03-v01 and sddc03-v02 were swapped in U1 and U2,  the final result would be unchanged (aspect 1).
+
+
+For a full list of the required prerequisites and available template parameters, please consult the [scd2 template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/dimension/scd2).
+
+## Append Strategy (Periodic Snapshot Fact)
+
+The append strategy appends a snapshot of records observed between time t1 and t2 from the source table to the target table, truncating all present target table records observed after t1. This is a strategy for updating Periodic Snapshot Fact Tables in data warehousing ETL jobs.
+
+As an example, consider a target table dw.fact_sddc_daily that takes a daily snapshot of facts about Software Defined Data Centers (SDDCs).
+
+|dim_sddc_sk|dim_org_id|dim_date_id|host_count|cluster_count|observed_at  |
+|-----------|----------|-----------|----------|-------------|-------------|
+|sddc01-r01 |1         |18.11.19   |5         |1            |18.11.19 9:00|
+|sddc02-r01 |2         |18.11.19   |4         |1            |18.11.19 9:00|
+|sddc01-r02 |1         |19.11.19   |5         |1            |19.11.19 9:00|
+|sddc01-r01 |2         |19.11.19   |5         |1            |19.11.19 9:00|
+
+The table contains two facts observed at 9AM on 2019-11-18 and two facts observed at the same time one day later.
+
+Assume that your source view dw.fact_sddc_daily_view contains all the facts observed in the last 48 hours. At 9AM on 2019-11-19, it has the following data.
+
+|dim_sddc_sk|dim_org_id|dim_date_id|host_count|cluster_count|observed_at  |
+|-----------|----------|-----------|----------|-------------|-------------|
+|sddc03-r01 |5         |18.11.19   |18        |4            |18.11.19 9:30|
+|sddc01-r02 |1         |19.11.19   |5         |1            |19.11.19 9:00|
+|sddc01-r01 |2         |19.11.19   |5         |1            |19.11.19 9:00|
+|sddc03-r01 |5         |19.11.19   |18        |4            |19.11.19 9:30|
+|sddc01-r03 |1         |20.11.19   |5         |1            |20.11.19 9:00|
+|sddc01-r02 |2         |20.11.19   |5         |1            |20.11.19 9:00|
+|sddc03-r02 |5         |20.11.19   |20        |4            |20.11.19 9:00|
+
+The source contains two late arriving facts for 2019-11-18 and 2019-11-19 (marked with blue background), the two facts for 2019-11-19 that are already present in the target table (marked with white background), and three new facts for 2019-11-20 (marked with yellow background).
+
+The API call to integrate the snapshot of facts from dw.fact_sddc_daily_view into the target fact table dw.fact_sddc_daily looks as follows.
+
+```python
+def run(job_input: IJobInput) -> None:
+    # ...
+    job_input.execute_template(
+        template_name='load/fact/snapshot',
+        template_args={
+            'source_schema': 'dw',
+            'source_view': 'fact_sddc_daily_view',
+            'target_schema': 'dw',
+            'target_table': 'fact_sddc_daily',
+            'last_arrival_ts': 'observed_at',
+        },
+    )
+    # ...
+```
+Upon execution, the target table will look as follows.
+
+|dim_sddc_sk|dim_org_id|dim_date_id|host_count|cluster_count|observed_at  |
+|-----------|----------|-----------|----------|-------------|-------------|
+|sddc01-r01 |1         |18.11.19   |5         |1            |18.11.19 9:00|
+|sddc02-r01 |2         |18.11.19   |4         |1            |18.11.19 9:00|
+|sddc03-r01 |5         |18.11.19   |18        |4            |18.11.19 9:30|
+|sddc01-r02 |1         |19.11.19   |5         |1            |19.11.19 9:00|
+|sddc01-r01 |2         |19.11.19   |5         |1            |19.11.19 9:00|
+|sddc03-r01 |5         |19.11.19   |18        |4            |19.11.19 9:30|
+|sddc01-r03 |1         |20.11.19   |5         |1            |20.11.19 9:00|
+|sddc01-r02 |2         |20.11.19   |5         |1            |20.11.19 9:00|
+|sddc03-r02 |5         |20.11.19   |20        |4            |20.11.19 9:00|
+
+For a full list of the required prerequisites and available template parameters, please consult the [snapshot template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/fact/periodic_snapshot).
+
+
+.
+
+
 
 
