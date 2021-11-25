@@ -1,10 +1,3 @@
-- [Overview](#overview)
-- [Prerequisites](#prerequisites)
-- [SQL Processing Templates](#sql-processing-templates)
-  * [Overwrite Strategy (Slowly changing dimension type 1)](#overwrite-strategy--slowly-changing-dimension-type-1-)
-  * [Versioned Strategy  (Slowly changing dimension type 2)](#versioned-strategy---slowly-changing-dimension-type-2-)
-  * [Append Strategy (Periodic Snapshot Fact)](#append-strategy--periodic-snapshot-fact-)
-
 
 # Overview 
 
@@ -213,9 +206,9 @@ Upon execution, the target table will look as follows.
 
 For a full list of the required prerequisites and available template parameters, please consult the [snapshot template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/fact/periodic_snapshot).
 
-
-.
-
+ 
 
 
+## What's next
 
+You can find a list of all Versatile Data Kit examples [here](https://github.com/vmware/versatile-data-kit/wiki/Examples).
