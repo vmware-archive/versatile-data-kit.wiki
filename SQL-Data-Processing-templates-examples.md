@@ -1,8 +1,8 @@
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
 - [SQL Processing Templates](#sql-processing-templates)
-  * [Overwrite Strategy (Slowly changing dimension type 1)](#overwrite-strategy--slowly-changing-dimension-type-1-)
-  * [Versioned Strategy  (Slowly changing dimension type 2)](#versioned-strategy---slowly-changing-dimension-type-2-)
+  * [Overwrite Strategy (Slowly changing dimension type 1)](#overwrite-strategy-slowly-changing-dimension-type-1)
+  * [Versioned Strategy  (Slowly changing dimension type 2)](#versioned-strategy-slowly-changing-dimension-type-2)
   * [Append Strategy (Periodic Snapshot Fact)](#append-strategy--periodic-snapshot-fact-)
 - [What's next](#what-s-next)
 
