@@ -26,7 +26,7 @@ The VDK offers different data loading templates that abstract over different dat
 When building the source_view make sure to follow the best practices for creating efficient queries: Optimizing SQL queries.
 
 ##  Overwrite Strategy (Slowly changing dimension type 1)
-The SDC1 (slowly changing dimension type 1) strategy overwrites the data in target table with the data defined in the source. This is the recommended strategy for populating Slowly Changing Dimension (SCD) tables of Type 1 in data warehousing ELT jobs.
+The SDC1 (slowly changing dimension type 1) strategy overwrites the data in target table with the data defined in the source. This is the recommended strategy for populating [Slowly Changing Dimension (SCD) tables of Type 1](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-1/) in data warehousing ELT jobs.
 
 Assume that you have a target table dw.dim_org that holds dimension data about customer organizations.
 
@@ -65,7 +65,7 @@ For a full list of the required prerequisites and available template parameters,
 
 ## Versioned Strategy  (Slowly changing dimension type 2)
 
-The versioned strategy accumulates updates from the data source as versioned records in the target table. This is the recommended strategy for populating Slowly Changing Dimension (SCD) tables of Type 2 in data warehousing ELT jobs.
+The versioned strategy accumulates updates from the data source as versioned records in the target table. This is the recommended strategy for populating [Slowly Changing Dimension (SCD) tables of Type 2](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-2/) in data warehousing ELT jobs.
 
 Assume that you have a target table dw.dim_sddc that holds dimension data about Software Defined Data Centers (SDDCs). So far you have only observed a single version of two distinct SDDC records on the first day of the year.
 
@@ -153,7 +153,7 @@ For a full list of the required prerequisites and available template parameters,
 
 ## Append Strategy (Periodic Snapshot Fact)
 
-The append strategy appends a snapshot of records observed between time t1 and t2 from the source table to the target table, truncating all present target table records observed after t1. This is a strategy for updating Periodic Snapshot Fact Tables in data warehousing ETL jobs.
+The append strategy appends a snapshot of records observed between time t1 and t2 from the source table to the target table, truncating all present target table records observed after t1. This is a strategy for updating [Periodic Snapshot Fact Tables](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/periodic-snapshot-fact-table/) in data warehousing ETL jobs.
 
 As an example, consider a target table dw.fact_sddc_daily that takes a daily snapshot of facts about Software Defined Data Centers (SDDCs).
 
