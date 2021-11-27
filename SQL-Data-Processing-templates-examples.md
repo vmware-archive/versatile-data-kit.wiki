@@ -104,7 +104,7 @@ The API call to integrate the updates from dw.dim_sddc_updates_view into the ver
 def run(job_input: IJobInput) -> None:
     # ...
     job_input.execute_template(
-        template_name='load/versioned',
+        template_name='scd2',
         template_args={
             'source_schema': 'dw',
             'source_view': 'dim_sddc_updates_view',
@@ -200,7 +200,7 @@ The API call to integrate the snapshot of facts from dw.fact_sddc_daily_view int
 def run(job_input: IJobInput) -> None:
     # ...
     job_input.execute_template(
-        template_name='load/fact/snapshot',
+        template_name='periodic_snapshot',
         template_args={
             'source_schema': 'dw',
             'source_view': 'fact_sddc_daily_view',
