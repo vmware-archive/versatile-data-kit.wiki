@@ -47,3 +47,13 @@ The "backend" part. It provides [API](http://aff1e6c25782e47f0986f00adf27c1bd-99
 ### VDK Plugins 
 Versatile Data Kit provides a way to extend or change the behavior of any SDK command using VDK Plugins. 
 One can plugin into any stage of the job runtime. For a list of already developed plugins see [plugins directory here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins). For how to install and develop plugin see [plugin doc](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md)
+
+### OpId, ExecutionId, AttemptId
+
+![](https://mermaid.ink/img/eyJjb2RlIjoiXG5ncmFwaCBUQlxuICAgIE9wSWQoT3BJZCAwMSlcbiAgICBFeGVjdXRpb24xKEV4ZWN1dGlvbklkOiAwMSlcbiAgICBFeGVjdXRpb24yKEV4ZWN1dGlvbklkOiAwMilcbiAgICBBdHRlbXB0MTEoRXhlYyAwMSBBdHRlbXB0SWQ6IDAxKVxuICAgIEF0dGVtcHQxMihFeGVjIDAxIEF0dGVtcHRJZDogMDIpXG4gICAgQXR0ZW1wdDIxKEV4ZWMgMDIgQXR0ZW1wdElkOiAwMSlcblxuICAgIE9wSWQgLS0-IEV4ZWN1dGlvbjFcbiAgICBPcElkIC0tPiBFeGVjdXRpb24yXG4gICAgRXhlY3V0aW9uMSAtLT4gQXR0ZW1wdDExXG4gICAgRXhlY3V0aW9uMSAtLT4gQXR0ZW1wdDEyXG4gICAgRXhlY3V0aW9uMiAtLT4gQXR0ZW1wdDIxIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQifSwidXBkYXRlRWRpdG9yIjpmYWxzZSwiYXV0b1N5bmMiOnRydWUsInVwZGF0ZURpYWdyYW0iOmZhbHNlfQ)
+
+OpId identifies the trigger that initiated this job. If left empty it will be auto-generated. OpID is similar to trace ID in open tracing. It enable tracing multiple operations across different services and datasets. For example, it is possible to have N jobs with the same OpID (if Job1 started Job2 then Job1.opId = Job2.opId). In HTTP requests it is passed as header 'X-OPID' by the Control Service. 
+
+ExecutionId - see definition of [Executiion](#Execution)
+AttemptId - see definition of [Attempt](#Attempt)
+
