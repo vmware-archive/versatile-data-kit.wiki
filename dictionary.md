@@ -54,6 +54,6 @@ One can plugin into any stage of the job runtime. For a list of already develope
 
 OpId identifies the trigger that initiated this job. If left empty it will be auto-generated. OpID is similar to trace ID in open tracing. It enable tracing multiple operations across different services and datasets. For example, it is possible to have N jobs with the same OpID (if Job1 started Job2 then Job1.opId = Job2.opId). In HTTP requests it is passed as header 'X-OPID' by the Control Service. 
 
-For ExecutionId - see definition of [Execution](#Execution)<br>
-For AttemptId - see definition of [Attempt](#Attempt)
+For ExecutionId - see definition of [Execution](#data-job-execution)<br>
+For AttemptId - see definition of [Attempt](#data-job-attempt)
 
