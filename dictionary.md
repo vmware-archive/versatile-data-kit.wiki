@@ -52,7 +52,7 @@ One can plugin into any stage of the job runtime. For a list of already develope
 
 ![](https://mermaid.ink/img/eyJjb2RlIjoiXG5ncmFwaCBUQlxuICAgIE9wSWQoT3BJZCAwMSlcbiAgICBBaXJmbG9nREFHKEFpcmZsb3cgREFHKVxuICAgIFZES0FQSShWREsgUkVTVCBBUEkpXG4gICAgRXhlY3V0aW9uMShFeGVjdXRpb25JZDogMDEpXG4gICAgRXhlY3V0aW9uMihFeGVjdXRpb25JZDogMDIpXG4gICAgQXR0ZW1wdDExKEV4ZWMgMDEgQXR0ZW1wdElkOiAwMSlcbiAgICBBdHRlbXB0MTIoRXhlYyAwMSBBdHRlbXB0SWQ6IDAyKVxuICAgIEF0dGVtcHQyMShFeGVjIDAyIEF0dGVtcHRJZDogMDEpXG5cbiAgICBPcElkIC0tPiBBaXJmbG9nREFHXG4gICAgT3BJZCAtLT4gVkRLQVBJXG4gICAgT3BJZCAtLT4gRXhlY3V0aW9uMVxuICAgIE9wSWQgLS0-IEV4ZWN1dGlvbjJcbiAgICBFeGVjdXRpb24xIC0tPiBBdHRlbXB0MTFcbiAgICBFeGVjdXRpb24xIC0tPiBBdHRlbXB0MTJcbiAgICBFeGVjdXRpb24yIC0tPiBBdHRlbXB0MjEiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6ZmFsc2V9)
 
-OpId identifies the trigger that initiated this job. If left empty it will be auto-generated. OpID is similar to trace ID in open tracing. It enable tracing multiple operations across different services and datasets. For example, it is possible to have N jobs with the same OpID (if Job1 started Job2 then Job1.opId = Job2.opId). In HTTP requests it is passed as header 'X-OPID' by the Control Service. 
+OpId identifies the trigger that initiated this job. OpID is similar to trace ID in open tracing. It enable tracing multiple operations across different services and datasets. For example, it is possible to have N jobs with the same OpID (if Job1 started Job2 then Job1.opId = Job2.opId). In HTTP requests it is passed as header 'X-OPID' by the Control Service. 
 
 For ExecutionId - see definition of [Execution](#data-job-execution)<br>
 For AttemptId - see definition of [Attempt](#data-job-attempt)
