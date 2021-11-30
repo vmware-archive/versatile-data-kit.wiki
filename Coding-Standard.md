@@ -19,8 +19,8 @@ The coding standard is the Python regular [PEP 8](https://www.python.org/dev/pep
 
 Python uses `_` (underscore) symbol to determine the access control for a specific data member or a member function of a class
 - Public methods have not underscore prefix
-- Protected methods or attributes have single underscore as prefix   (for example `_execute_protected()`
-- Private methods or attributes have double underscore as prefix     (for example `__execute_private()`)
+- Protected methods or attributes have single underscore as prefix - for example `_execute_protected()`
+- Private methods or attributes have double underscore as prefix - for example `__execute_private()`
 
 ### Public interfaces 
 
