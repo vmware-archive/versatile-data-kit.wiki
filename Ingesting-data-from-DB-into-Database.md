@@ -47,11 +47,10 @@ export VDK_INGEST_METHOD_DEFAULT=sqlite
 export VDK_INGEST_TARGET_DEFAULT=vdk-sqlite.db
 export VDK_SQLITE_FILE=vdk-sqlite.db
 ```
+
 **Note:** if you want to ingest data into another target (another database for example - Postgres, Trino), install the appropriate plugin using `pip install vdk-plugin-name` and change VDK_INGEST_METHOD_DEFAULT. See a list of plugins [here](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-DB-into-Database) 
 
-To see all possible configuration option use `vdk config-help`
-
-
+To see all possible configuration options use command `vdk config-help`
 
 ## Data Job
 
