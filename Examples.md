@@ -9,7 +9,7 @@ Examples use cases solved with
 - [[Processing data using SQL and local database]]
 - [[Scheduling a Data Job for automatic execution]]
 - [Processing data using VDK templates and a Big Data database (Presto/Trino)](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples)
-- [Incremental ingestion using Job Properties](examples/incremental-ingest-from-db-example/README.md)
+- [Incremental ingestion using Job Properties](https://github.com/vmware/versatile-data-kit/blob/main/examples/incremental-ingest-from-db-example/README.md)
 - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)
 - Integration with Airflow (not ready - todo)
 - End to end example of IaaS Cloud Service Provider consumption analytics (not ready - todo)
