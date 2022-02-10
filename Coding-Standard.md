@@ -12,10 +12,10 @@ VDK coding styles aim for code style and formatting consistent across its compon
 
 We follow [12 factor app](https://12factor.net) recommendation for building web/api services
 
-TODO: ideas: https://opensource.zalando.com/restful-api-guidelines/#100 
+The rules outlined in https://opensource.zalando.com/restful-api-guidelines/ are recommended but not a must.
 
 ## Java 
-TODO: maybe https://google.github.io/styleguide/javaguide.html
+We follow [Google Java Coding style](https://google.github.io/styleguide/javaguide.html) and is enforced by pre-commit hook
 
 ## Python
 
