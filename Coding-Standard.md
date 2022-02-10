@@ -9,11 +9,10 @@ We aim for:
 VDK coding styles aim for code style and formatting consistent across its components. The value of consistency is enabling automated formatting, avoiding back and forth reformatting, and making the code easy to read for all team members. 
 
 ## REST API and Services 
-TODO
-ideas: 
-https://opensource.zalando.com/restful-api-guidelines/#100
 
-We follow [12 factor app](https://12factor.net) recommendation for building web/api services. 
+We follow [12 factor app](https://12factor.net) recommendation for building web/api services
+
+TODO: ideas: https://opensource.zalando.com/restful-api-guidelines/#100 
 
 ## Java 
 TODO: maybe https://google.github.io/styleguide/javaguide.html
@@ -37,4 +36,24 @@ Any backwards compatibility guarantees apply only to public interfaces. Public i
 ## CLI (Command Line interfaces)
 
 CLI is built following [12 Factor CLI Apps](https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46) 
+
+## Error handling 
+
+Do not explain your (the developer) problem. Explain their (the user, and sometimes the caller) problem, and provide info valuable for THEM to understand what actions to take.
+
+For more details see https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling
+
+## README files
+
+Each VDK [project](https://github.com/vmware/versatile-data-kit/tree/main/projects) or [plugin](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins) has a README file that resides in its root folder and is named README.md.
+
+A README file is written in [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
+
+A README file of a project or a plugin should contain (whichever applicable):
+
+- what the project is about (e.g. its purpose)
+- how to install the project (e.g. how to install its dependencies)
+- how to configure the project (e.g. where the configuration file resides, and what each configuration property means)
+- how to build the project (e.g. how to compile its source code)
+- how to use it (e.g. what command to execute and examples)
 
