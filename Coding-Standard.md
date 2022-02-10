@@ -39,7 +39,7 @@ CLI is built following [12 Factor CLI Apps](https://medium.com/@jdxcode/12-facto
 
 ## Error handling 
 
-Do not explain your (the developer) problem. Explain their (the user, and sometimes the caller) problem, and provide info valuable for THEM to understand what actions to take.
+Errors should not explain our (the developer) problem. Explain their (the user, and sometimes the caller) problem, and provide info valuable for THEM to understand what actions to take.
 
 For more details see https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling
 
