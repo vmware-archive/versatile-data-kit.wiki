@@ -6,7 +6,7 @@ We aim for:
 * Low [coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)#Types_of_coupling) and high [cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)#Types_of_cohesion)
 * Simplicity (don't overengineer)
 
-VDK coding styles aim for code style and formatting consistent across its components. The value of consistency is enabling automated formatting, avoiding back and forth reformatting, and making the code easy to read for all team members. 
+VDK coding styles aim for code style and formatting consistent across its components. The value of consistency is enabling automated formatting, avoiding back and forth reformatting, and making the code easy to read for all contributors. 
 
 ## REST API and Services 
 
