@@ -1,5 +1,15 @@
 :warning: In progress
 
+- [REST API and Services](#rest-api-and-services)
+- [Java](#java)
+- [Python](#python)
+  * [Clarification on access modifiers in python](#clarification-on-access-modifiers-in-python)
+  * [Public Python interfaces](#public-python-interfaces)
+- [CLI (Command Line interfaces)](#cli--command-line-interfaces-)
+- [Error handling](#error-handling)
+- [README files](#readme-files)
+
+
 We aim for:
 
 * Code [maintainability](https://en.wikipedia.org/wiki/Maintainability)
@@ -56,4 +66,4 @@ A README file of a project or a plugin should contain (whichever applicable):
 - how to configure the project (e.g. where the configuration file resides, and what each configuration property means)
 - how to build the project (e.g. how to compile its source code)
 - how to use it (e.g. what command to execute and examples)
-
+ 
