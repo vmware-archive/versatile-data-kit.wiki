@@ -46,6 +46,21 @@ Any backwards compatibility guarantees apply only to public interfaces. Public i
 ## CLI (Command Line interfaces)
 
 CLI is built following [12 Factor CLI Apps](https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46) 
+Summarized those are 
+1. Great help is essential. And every command and option should have a good help description. 
+2. Prefer flags (key/value input) to arguments (positional input)
+3. Version option/comand
+4. Stdout is for data and output and stderr is for logs and messages!
+5. Make errors informative. Follow [VDK error guidelines](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling)
+6. Be fancy if you can
+7. Prompt if you can
+8. Use tables but allow output in csv or json
+9. Be speedy (< 1 second respond time!)
+10. Encourage contributions 
+11. Be clear about subcommands
+12. Follow [XDG-spec](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html) for config or data files.
+
+
 
 ## Error handling 
 
