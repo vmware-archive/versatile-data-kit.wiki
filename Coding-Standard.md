@@ -47,7 +47,7 @@ Any backwards compatibility guarantees apply only to public interfaces. Public i
 
 CLI is built following [12 Factor CLI Apps](https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46) 
 Summarized those are 
-1. Great help is essential. And every command and option should have a good help description. 
+1. Great help is essential. And every command and option should have detailed help and examples. 
 2. Prefer flags (key/value input) to arguments (positional input)
 3. Version option/comand
 4. Stdout is for data and output and stderr is for logs and messages!
