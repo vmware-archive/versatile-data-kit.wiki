@@ -42,7 +42,7 @@ It provides common functionality for data ingestion and processing and CLI for m
  
 ### Control Service
 
-The "backend" part. It provides [API](http://aff1e6c25782e47f0986f00adf27c1bd-995619779.us-west-1.elb.amazonaws.com:8092/data-jobs/swagger-ui.html) for managing the lifecycle of Data Jobs. 
+The "backend" part. It provides [API](http://ac6502b637b6641b9bbb6ca95c2df190-1965366291.us-west-1.elb.amazonaws.com:8092/data-jobs/swagger-ui.html#/) for managing the lifecycle of Data Jobs. 
 
 ### VDK Plugins 
 Versatile Data Kit provides a way to extend or change the behavior of any SDK command using VDK Plugins. 
