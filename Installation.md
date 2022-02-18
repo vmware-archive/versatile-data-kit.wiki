@@ -29,6 +29,10 @@ pip install quickstart-vdk
 ```
 This will install VDK with support for some common databases and job lifecycle management operations.
 
+In order to upgrade use: 
+```bash
+pip install --upgrade --upgrade-strategy eager quickstart-vdk
+```
 
 See help to see what you can do:
 ```bash
