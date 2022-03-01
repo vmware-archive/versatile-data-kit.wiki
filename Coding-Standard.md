@@ -20,12 +20,12 @@ VDK coding styles aim for code style and formatting consistent across its compon
 
 ## REST API and Services 
 
-We follow [12 factor app](https://12factor.net) recommendation for building web/api services
+We follow [12 factor app](https://12factor.net) recommendation for building web/api services. Make sure you have read and are familiarized with the document.
 
-The rules outlined in https://opensource.zalando.com/restful-api-guidelines/ are recommended but not a must.
+The rules outlined in https://opensource.zalando.com/restful-api-guidelines/ are recommended read and nice to follow but not a must.
 
 ## Java 
-We follow [Google Java Coding style](https://google.github.io/styleguide/javaguide.html) and is enforced by pre-commit hook
+We follow [Google Java Coding style](https://google.github.io/styleguide/javaguide.html) and is enforced by pre-commit hook. 
 
 ## Python
 
@@ -45,8 +45,9 @@ Any backwards compatibility guarantees apply only to public interfaces. Public i
 
 ## CLI (Command Line interfaces)
 
-CLI is built following [12 Factor CLI Apps](https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46) 
-Summarized those are 
+CLI is built following [12 Factor CLI Apps](https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46). Make sure you have read and are familiarized with the document.
+ 
+Summarized those are:
 1. Great help is essential. Every command and option should have detailed help and examples. 
 2. Prefer flags (key/value input) to arguments (positional input)
 3. Version option/comand
@@ -66,7 +67,7 @@ Summarized those are
 
 Errors should not explain our (the developer) problem. Explain their (the user, and sometimes the caller) problem, and provide info valuable for THEM to understand what actions to take.
 
-For more details see https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling
+Make sure you have read: https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling
 
 ## README files
 
