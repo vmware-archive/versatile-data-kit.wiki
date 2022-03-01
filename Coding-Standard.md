@@ -25,11 +25,11 @@ We follow [12 factor app](https://12factor.net) recommendation for building web/
 The rules outlined in https://opensource.zalando.com/restful-api-guidelines/ are recommended read and nice to follow but not a must.
 
 ## Java 
-We follow [Google Java Coding style](https://google.github.io/styleguide/javaguide.html) and is enforced by pre-commit hook. 
+We follow [Google Java Coding style](https://google.github.io/styleguide/javaguide.html) and it is enforced by a pre-commit hook. 
 
 ## Python
 
-The coding standard is the Python regular [PEP 8](https://www.python.org/dev/peps/pep-0008/). It's enforced by [pre-commit hooks](https://github.com/vmware/versatile-data-kit/blob/main/.pre-commit-config.yaml#L18) like [black](https://github.com/psf/black) 
+The coding standard is the Python regular [PEP 8](https://www.python.org/dev/peps/pep-0008/). It's enforced by [pre-commit hooks](https://github.com/vmware/versatile-data-kit/blob/main/.pre-commit-config.yaml#L18) like [black](https://github.com/psf/black).
 
 ### Clarification on access modifiers in python
 
@@ -77,9 +77,9 @@ A README file is written in [Markdown](https://docs.github.com/en/get-started/wr
 
 A README file of a project or a plugin should contain (whichever applicable):
 
-- what the project is about (e.g. its purpose)
-- how to install the project (e.g. how to install its dependencies)
-- how to configure the project (e.g. where the configuration file resides, and what each configuration property means)
-- how to build the project (e.g. how to compile its source code)
-- how to use it (e.g. what command to execute and examples)
+- what the project is about (e.g. its purpose);
+- how to install the project (e.g. how to install its dependencies);
+- how to configure the project (e.g. where the configuration file resides, and what each configuration property means);
+- how to build the project (e.g. how to compile its source code);
+- how to use it (e.g. what command to execute and examples).
  
