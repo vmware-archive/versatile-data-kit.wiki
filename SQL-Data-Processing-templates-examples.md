@@ -126,7 +126,7 @@ Upon execution, the target table will look as follows.
 |sddc01-v02|2.01.19            |31.12.99           |1                |9                 |RUNNING|FALSE  |AWS         |500    |
 |sddc02-v01|1.01.19            |2.01.19            |2                |2                 |RUNNING|TRUE   |Azure       |497    |
 |sddc02-v02|2.01.19            |31.12.99           |2                |2                 |PAUSED|FALSE  |Azure       |497    |
-|sddc03-v01|1.01.19            |31.12.99           |3                |7                 |STOPPED|TRUE   |AWS         |499    |
+|sddc03-v01|2.01.19            |31.12.99           |3                |7                 |STOPPED|TRUE   |AWS         |499    |
 
 The following aspects are automatically handled by the template.
 
@@ -151,7 +151,7 @@ After we apply these updates with a second template run, the target table will l
 |-------|-------------------|-------------------|-----------------|------------------|-----|-------|------------|-------|
 |sddc01-v01|1.01.19            |2.01.19            |1                |9                 |STOPPED|FALSE  |AWS         |500    |
 |sddc01-v02|2.01.19            |31.12.99           |1                |9                 |RUNNING|FALSE  |AWS         |500    |
-|sddc02-v01|2.01.19            |31.12.99           |2                |2                 |RUNNING|TRUE   |AWS         |497    |
+|sddc02-v01|1.01.19            |31.12.99           |2                |2                 |RUNNING|TRUE   |Azure         |497    |
 |sddc03-v01|2.01.19            |3.01.19            |3                |5                 |STOPPED|TRUE   |AWS         |499    |
 |sddc03-v02|3.01.19            |31.12.99           |3                |5                 |RUNNING|TRUE   |AWS         |499    |
 
