@@ -41,6 +41,11 @@ Python uses `_` (underscore) symbol to determine the access control for a specif
 ### Public Python interfaces 
 
 Any backwards compatibility guarantees apply only to public interfaces. Public interfaces are modules and packages defined or imported in vdk.api.*. unless the documentation explicitly declares them to be provisional or internal interfaces. Anything else is considered internal. All public interfaces (classes or methods) must have documentation.
+The documentation must specify clearly: 
+* What is the purpose of the method/class
+* What are the possible effects and side effects
+* For each argument what are the preconditions 
+* Example usages 
 
 
 ## CLI (Command Line interfaces)
