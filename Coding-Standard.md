@@ -1,4 +1,3 @@
-:warning: In progress
 
 - [REST API and Services](#rest-api-and-services)
 - [Java](#java)
