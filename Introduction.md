@@ -25,7 +25,7 @@ See our [introduction blog post](https://blogs.vmware.com/opensource/2021/10/07/
 
 See [[Getting Started]] if you are impatient to get started quickly.
 
-Afterwards jump into more complex [[examples]].
+## [[eCheckout more interesting xamples]].
 
 # Installation 
 
