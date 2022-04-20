@@ -1,14 +1,14 @@
 ## April 20, 2022
 
 
-Attendees: 
+### Attendees: 
 - Agita Jaunzeme
 - Dimira Petrova
 - Dako Dakov 
 - Antoni Ivanov
 - 
 
-Agenda: 
+### Agenda: 
 
 - Welcome (Agi)
 - Intro of the team (all)
@@ -16,3 +16,6 @@ Agenda:
 - What are we doing lately (Antoni) 
 - What are we planning to do in the near future (Dako) 
 - Conclusion (Agi)
+
+
+### Discussion Topics:
