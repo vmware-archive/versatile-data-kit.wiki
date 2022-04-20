@@ -20,10 +20,9 @@
 
 
 ### Discussion Topics:
-- 
-- meeting frequency / next meeting  - the week of 23rd of May
-- 
-- 
+- Kubernetes / .. 
+- Meeting frequency / next meeting  - the week of 23rd of May
+- Agenda for the next meeting to be more specific
 
 ### Useful links: 
 * Repo   https://github.com/vmware/versatile-data-kit/
