@@ -1,5 +1,5 @@
 
-Examples use cases solved with 
+Examples use cases solved with Versatile Data Kit: 
 
 - [[Hello World Data Job|getting started]]
 - [[Ingesting data from REST API into Database]]
@@ -13,5 +13,11 @@ Examples use cases solved with
 - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)
 - Integration with Airflow (not ready - todo)
 - End to end example of IaaS Cloud Service Provider consumption analytics (not ready - todo)
+
   
 - [[Debug Data Job in IDE|example-using-debugger]]
+
+
+_The source code for the examples can found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
+
+
