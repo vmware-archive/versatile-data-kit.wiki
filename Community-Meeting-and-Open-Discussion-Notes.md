@@ -1,8 +1,11 @@
+## April 20, 2022
+
+
 Attendees: 
-- 
-- 
-- 
-- 
+- Agita Jaunzeme
+- Dimira Petrova
+- Dako Dakov 
+- Antoni Ivanov
 - 
 
 Agenda: 
