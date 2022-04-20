@@ -21,7 +21,7 @@
 
 ### Discussion Topics:
 - 
-- 
+- meeting frequency / next meeting  - the week of 23rd of May
 - 
 - 
 
