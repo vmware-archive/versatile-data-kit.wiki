@@ -29,3 +29,4 @@
 * Wiki  https://github.com/vmware/versatile-data-kit/wiki/Community-Meeting-and-Open-Discussion-Notes
 * Slack  https://cloud-native.slack.com/archives/C033PSLKCPR
 * Youtube   https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q
+* Release notes  https://github.com/vmware/versatile-data-kit/releases/tag/v0.3
