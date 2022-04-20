@@ -15,6 +15,7 @@
 - Intro of the project (Agi)
 - What are we doing lately (Antoni) 
 - What are we planning to do in the near future (Dako) 
+- Discussion 
 - Conclusion (Agi)
 
 
