@@ -7,16 +7,24 @@
 
 ### Agenda: 
 
-- Welcome (Agi)
-- Intro of the team (all)
-- Intro of the project (Agi)
-- What's new (Antoni) 
-- What's planned (Dako) 
-- Discussion 
-- Conclusion (Agi)
+1. Welcome / intro to the project and team (Agi) 
+2. VDK community update (Agi):
+- VDK public calendar https://calendar.google.com/calendar/u/0?cid=dmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
+- List of good first issues https://github.com/vmware/versatile-data-kit/labels/good%20first%20issue
+- Blog post-https://towardsdatascience.com/how-to-build-a-web-app-with-data-ingested-through-versatile-data-kit-ddae43b5f62d
+3. Latest release
+4. Roadmap
+- Apache Airflow integration
+- Security Improvements 
+- Provide users with better notifications/information about non-gracefully failed data job execution
+5. Open questions about Kubecon – discussion
+6. Conclusion and relevant links (Twitter / Slack / YT / blogs etc. )
+
 
 ### Discussion Topics:
-- 
+- Possibility to collaborate with universities to get students to contribute/do we wish to consider this?
+- Do we want to donate the project to CNCF, the price vs benefits - why?
+- Conclusion: CNCF is full of potential people who want to contribute BUT
 - 
 
 ### Useful links: 
