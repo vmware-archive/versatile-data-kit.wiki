@@ -23,10 +23,10 @@
 
 
 ### Discussion Topics:
-- Possibility to collaborate with universities to get students to contribute/do we wish to consider this?
+- Documentation
+- CNCF requirements: 
 - Do we want to donate the project to CNCF, the price vs benefits - why?
 - Conclusion: CNCF is full of potential people who want to contribute BUT
-- 
 
 ### Useful links: 
 * Repo   https://github.com/vmware/versatile-data-kit/
