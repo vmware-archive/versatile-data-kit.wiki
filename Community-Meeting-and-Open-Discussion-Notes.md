@@ -7,19 +7,19 @@
 
 ### Agenda: 
 
-1. Welcome and team (Agi) 
+####  1. Welcome and team (Agi) 
 / intro to the project 
-2. VDK community update (Agi):
+#### 2. VDK community update (Agi):
 - VDK public calendar https://calendar.google.com/calendar/u/0?cid=dmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
 - List of good first issues https://github.com/vmware/versatile-data-kit/labels/good%20first%20issue
 - Blog post https://towardsdatascience.com/how-to-build-a-web-app-with-data-ingested-through-versatile-data-kit-ddae43b5f62d
-3. Latest release
-4. Roadmap (Dako) 
+#### 3. Latest release
+#### 4. Roadmap (Dako) 
 - Apache Airflow integration
 - Security Improvements 
 - Provide users with better notifications/information about non-gracefully failed data job execution
-5. Open questions about Kubecon – discussion
-6. Conclusion and relevant links (Twitter / Slack / YT / blogs etc. )
+#### 5. Open questions about Kubecon – discussion
+#### 6. Conclusion and relevant links (Twitter / Slack / YT / blogs etc. )
 
 
 ### Discussion Topics:
