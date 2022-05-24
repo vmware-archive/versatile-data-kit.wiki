@@ -7,7 +7,8 @@
 
 ### Agenda: 
 
-1. Welcome / intro to the project and team (Agi) 
+1. Welcome and team (Agi) 
+/ intro to the project 
 2. VDK community update (Agi):
 - VDK public calendar https://calendar.google.com/calendar/u/0?cid=dmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
 - List of good first issues https://github.com/vmware/versatile-data-kit/labels/good%20first%20issue
