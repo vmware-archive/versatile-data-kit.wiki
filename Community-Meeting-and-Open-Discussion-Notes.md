@@ -23,7 +23,7 @@
 
 
 ### Discussion Topics:
-- Documentation
+- Community track / Documentation
 - CNCF requirements: https://github.com/cncf/toc/blob/main/process/README.md
 - Do we want to donate the project to CNCF, the price vs benefits - why?
 - Conclusion: CNCF is full of potential people who want to contribute BUT
