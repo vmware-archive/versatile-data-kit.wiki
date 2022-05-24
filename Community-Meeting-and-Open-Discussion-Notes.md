@@ -2,7 +2,7 @@
 
 
 ### Attendees: 
-- 
+- Agita Jaunzeme Agi (VDK Community Manager)
 - 
 
 ### Agenda: 
