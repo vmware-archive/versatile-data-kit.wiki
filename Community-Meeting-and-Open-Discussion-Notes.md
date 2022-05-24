@@ -14,7 +14,7 @@
 - List of good first issues https://github.com/vmware/versatile-data-kit/labels/good%20first%20issue
 - Blog post https://towardsdatascience.com/how-to-build-a-web-app-with-data-ingested-through-versatile-data-kit-ddae43b5f62d
 3. Latest release
-4. Roadmap
+4. Roadmap (Dako) 
 - Apache Airflow integration
 - Security Improvements 
 - Provide users with better notifications/information about non-gracefully failed data job execution
