@@ -25,7 +25,7 @@
 ### Discussion Topics:
 * Community track / Documentation
 * Do we want to donate the project to CNCF, the price vs benefits - why?
-* CNCF requirements: https://github.com/cncf/toc/blob/main/process/README.md
+* CNCF requirements: https://github.com/cncf/toc/blob/main/process/README.md https://github.com/cncf/toc/blob/main/process/graduation_criteria.md#incubation-stage
 * Conclusion: CNCF is full of potential people who want to contribute BUT
 
 ### Useful links: 
