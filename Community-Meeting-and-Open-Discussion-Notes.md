@@ -45,7 +45,7 @@
 - Dimira Petrova
 - Dako Dakov 
 - Antoni Ivanov
-- 
+- Gabriel Georgiev
 
 ### Agenda: 
 
