@@ -28,7 +28,7 @@ Visit [Community Meeting and Open Discussion page](https://github.com/vmware/ver
 | [Data Ingestion with Versatile Data Kit](https://www.youtube.com/watch?v=JRV_5cxVQDU) | [Gabriel Georgiev](https://github.com/gageorgiev) | 09-December-2021 |
 | [Versatile Data Kit Introduction](https://www.youtube.com/watch?v=457S98K6i60) | [Dimira Petrova](https://github.com/dimirapetrova) | 02-December-2021 |
 
-For all youtube videos visit the Versatile Data Kit channel: https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q
+For all youtube videos visit the [Versatile Data Kit channel](https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q)
 
 ### Blog posts 
 
