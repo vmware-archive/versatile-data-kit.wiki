@@ -14,15 +14,21 @@ Welcome to the Versatile Data Kit community page where you can find:
 
 It would be great to hear from you especially if you have any of the above and want to share it with the rest of the community. Edit the page if you can or submit a Github Issue.
 
+### Community Meetings Recordings 
+
+Visit [Community Meeting and Open Discussion page](https://github.com/vmware/versatile-data-kit/wiki/Community-Meeting-and-Open-Discussion-Notes)
+
 ### Featured Videos
 
 [Back to top](#versatile-data-kit-community)
 
 | Title                                                              | Presenter       | Date      |
 | ------------------------------------------------------------------ | --------------- | --------- |
+| [Data Transformation with Versatile Data Kit](https://www.youtube.com/watch?v=2F6_REtupgA) | [Gabriel Georgiev](https://github.com/gageorgiev) | 16-December-2021 |
+| [Data Ingestion with Versatile Data Kit](https://www.youtube.com/watch?v=JRV_5cxVQDU) | [Gabriel Georgiev](https://github.com/gageorgiev) | 09-December-2021 |
+| [Versatile Data Kit Introduction](https://www.youtube.com/watch?v=457S98K6i60) | [Dimira Petrova](https://github.com/dimirapetrova) | 02-December-2021 |
 
-
-
+For all youtube videos visit the Versatile Data Kit channel: https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q
 
 ### Blog posts 
 
@@ -44,5 +50,7 @@ It would be great to hear from you especially if you have any of the above and w
 
 | Event name and description                                          | Speaker      | Location | Date        |
 |---------------------------------------------------------------------|--------------|----------|-------------|
+| [Marquez Community Meeting](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481442#MarquezCommunityMeetings&Calendar-May26,2022) | [Antoni Ivanov](https://github.com/tozka) | Online | 26-May-2022
+| [Close the Gap between Proof-of-Concept & Data Science Product Workshop](https://appliedmldays.org/events/amld-epfl-2022/workshops/close-the-gap-between-proof-of-concept-and-data-science-product) | [Dimira Petrova](https://github.com/dimirapetrova) | Lausanne, Switzerland | 26-March-2022
 
 
