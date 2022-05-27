@@ -12,12 +12,7 @@ Welcome to the Versatile Data Kit community page where you can find:
 
 #### How to submit a link to this page
 
-[Back to top](#versatile-data-kit-community)
-
-It would be great to hear from you especially if you have any of the above and want to share it with the rest of the community. Pull Request or submit a Github Issue.
-
-> Note: You will need to sign-off the commit too using `git commit -s` or add `Signed-off-by: {your full name} <{your email address}>` to the commit message when using the UI.
-
+It would be great to hear from you especially if you have any of the above and want to share it with the rest of the community. Edit the page if you can or submit a Github Issue.
 
 ### Featured Videos
 
