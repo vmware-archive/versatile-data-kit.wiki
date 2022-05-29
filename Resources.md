@@ -1,6 +1,6 @@
 # Videos 
-[Versatile Data Kit introduction](https://youtu.be/457S98K6i60)<br>
-[Data Transformation with Versatile Data Kit](https://youtu.be/2F6_REtupgA)<br>
+[![Versatile Data Kit introduction](https://img.youtube.com/vi/457S98K6i60/maxresdefault.jpg)](https://youtu.be/457S98K6i60)<br>
+[![Data Transformation with Versatile Data Kit](https://img.youtube.com/vi/2F6_REtupgA/maxresdefault.jpg)](https://youtu.be/2F6_REtupgA)<br>
 
 # Blog Posts 
 [An Overview of Versatile Data Kit](https://towardsdatascience.com/an-overview-of-versatile-data-kit-a812cfb26de7) - [Angelica Lo Duca](https://medium.com/@alod83)<br>
