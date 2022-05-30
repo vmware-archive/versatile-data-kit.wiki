@@ -10,4 +10,4 @@ Our community meeting notes can be found here:<br>
 :arrow_right: Go to [[Community Meeting and Open Discussion Notes]]
 
 All the resources / tutorials / videos about VDK:<br>
-:arrow_right: Go to [[Resources]]
+:arrow_right: Go to [[Community]]
