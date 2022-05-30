@@ -1,4 +1,4 @@
-## May 25, 2022
+## May 25, 2022 - https://youtu.be/w0teqOw9qjc
 
 
 ### Attendees: 
