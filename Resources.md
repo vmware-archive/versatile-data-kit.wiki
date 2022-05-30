@@ -1,5 +1,5 @@
 # Videos 
-<a href="http://example.com/" target="_blank">Hello, world!</a>
+
 [Versatile Data Kit introduction](https://youtu.be/457S98K6i60)<br>
 [Data Ingestion with Versatile Data Kit](https://youtu.be/JRV_5cxVQDU)<br>
 [Data Transformation with Versatile Data Kit](https://youtu.be/2F6_REtupgA)<br>
