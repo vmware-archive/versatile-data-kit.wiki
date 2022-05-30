@@ -16,7 +16,8 @@ It would be great to hear from you especially if you have any of the above and w
 
 ### Community Meetings Recordings 
 
-Visit [Community Meeting and Open Discussion page](https://github.com/vmware/versatile-data-kit/wiki/Community-Meeting-and-Open-Discussion-Notes)
+Visit [Community Meeting and Open Discussion page](https://github.com/vmware/versatile-data-kit/wiki/Community-Meeting-and-Open-Discussion-Notes) <br>
+Or [Community Meeting YouTube Playlist](https://youtube.com/playlist?list=PL7TEE8NoRdVTTi1kxuG5iRN1Yt5EXAhi2) 
 
 ### Featured Videos
 
@@ -37,8 +38,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 | Blog/repo name and description                                          | Author       | Site     | Date        |
 |-------------------------------------------------------------------------|--------------|----------|-------------|
 | [How to Build a Web App with Data Ingested through Versatile Data Kit](https://towardsdatascience.com/how-to-build-a-web-app-with-data-ingested-through-versatile-data-kit-ddae43b5f62d) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 23-May-2022 |
-| [Efficient Data Troubleshooting](https://medium.com/versatile-data-kit/efficient-data-troubleshooting-a9655dc80b2c) | [Antoni Ivanov](https://github.com/tozka) | medium.com/versatile-data-kit | 12 April 2022 |
-| [Using Versatile Data Kit to Ingest and Process Data from REST API](https://medium.com/towards-data-science/using-versatile-data-kit-to-ingest-and-process-data-from-rest-api-6e3e0660b791) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 15 March 2022
+| [Efficient Data Troubleshooting](https://medium.com/versatile-data-kit/efficient-data-troubleshooting-a9655dc80b2c) | [Antoni Ivanov](https://github.com/tozka) | medium.com/versatile-data-kit | 12-April-2022 |
+| [Using Versatile Data Kit to Ingest and Process Data from REST API](https://medium.com/towards-data-science/using-versatile-data-kit-to-ingest-and-process-data-from-rest-api-6e3e0660b791) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 15-March-2022
 | [From Raw Data to a Cleaned Database: A Deep Dive into Versatile Data Kit](https://towardsdatascience.com/from-raw-data-to-a-cleaned-database-a-deep-dive-into-versatile-data-kit-ab5fd992a02e) |  [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 11-Feburary-2022 |
 | [An Overview of Versatile Data Kit](https://towardsdatascience.com/an-overview-of-versatile-data-kit-a812cfb26de7) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 17-November-2021 |
 | [Efficient Data Engineering with Versatile Data Kit](https://blogs.vmware.com/opensource/2021/10/07/versatile-data-kit/) | [Antoni Ivanov](https://github.com/tozka) | blogs.vmware.com | 7-October-2021 |
