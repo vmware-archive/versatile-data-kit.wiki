@@ -80,7 +80,7 @@ deploymentVdkDistributionImage:
   tag: "release"
 
 
-helm install --wait --timeout 10m0s my-vdk-runtime vdk-gitlab/pipelines-control-service -f values.yaml
+helm install my-vdk-runtime vdk-gitlab/pipelines-control-service -f values.yaml
  
  
 
