@@ -81,13 +81,12 @@ deploymentVdkDistributionImage:
 
 
 helm install --wait --timeout 10m0s my-vdk-runtime vdk-gitlab/pipelines-control-service -f values.yaml
+ 
+ 
 
-
-
-
-
-
-
+export VDK_CONTROL_SERVICE_REST_API_URL=http://localhost:8092
+vdk create -n example -t team -p .
+vdk deploy -p example -r "reason"
 
 
 
