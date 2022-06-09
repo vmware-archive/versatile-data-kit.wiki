@@ -8,7 +8,7 @@ Page with random cool ideas about improvements in VDK that we are not sure to ha
 
 https://github.com/spyder-ide/spyder
 
-Spyder is a free and open-source scientific environment written in Python, for Python, and designed by and for scientists, engineers and data analysts. It's also extensible, so maybe we can create a few plugins for spyder . It may go nicely with jupyter notebooks (you can run notebooks inside spyder)
+Spyder is a free and open-source scientific environment written in Python, for Python, and designed by and for scientists, engineers and data analysts. It's also extensible, so maybe we can create a few plugins for spyder to make it easier to develop, run, manage vdk jobs . It may go nicely with jupyter notebooks (you can run notebooks inside spyder)
 
 ##  Event Sensor 
 Extensible (publish/subscribe) service where you can install plugins (python?) which act as sensor for events 
