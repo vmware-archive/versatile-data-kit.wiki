@@ -24,7 +24,7 @@ We follow [12 factor app](https://12factor.net) recommendation for building web/
 The rules outlined in https://opensource.zalando.com/restful-api-guidelines/ are recommended read and nice to follow but not a must.
 
 ## Java 
-We follow [Google Java Coding style](https://google.github.io/styleguide/javaguide.html) and it is enforced by a pre-commit hook. 
+We follow [Google Java Coding style](https://google.github.io/styleguide/javaguide.html) and it is enforced by a pre-commit hook (or will be when https://github.com/vmware/versatile-data-kit/pull/757 is completed). 
 
 ## Python
 
