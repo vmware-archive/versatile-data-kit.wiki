@@ -16,9 +16,9 @@ kind create cluster --name demo
 
 Let's create our sdk flavour folder
 
-mkdir my-org-sdk
+mkdir my-org-vdk
 
-cd my-org-sdk
+cd my-org-vdk
 
 Then we simply create setup.py
 
@@ -58,7 +58,7 @@ WORKDIR /vdk
 
 ENV VDK_VERSION $vdk_version
 
-Install VDK
+#Install VDK
 RUN pip install --extra-index-url https://test.pypi.org/simple my-org-vdk
 
 docker build -t ghcr.io/tozka/my-org-vdk:1.0 -t ghcr.io/tozka/my-org-vdk:release -f Dockerfile-vdk-base .
@@ -85,10 +85,10 @@ helm install my-vdk-runtime vdk-gitlab/pipelines-control-service -f values.yaml
  
 
 export VDK_CONTROL_SERVICE_REST_API_URL=http://localhost:8092
-vdk create -n example -t team -p .
-vdk deploy -p example -r "reason"
+vdk create --name example --team team --path .
+vdk deploy --job-path example --reason "reason"
 
-
+vdk show --name example --team team
 
 
 
