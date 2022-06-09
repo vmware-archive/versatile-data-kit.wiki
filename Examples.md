@@ -1,6 +1,8 @@
 
 Examples use cases solved with Versatile Data Kit: 
 
+# Data Engineering
+
 - [[Hello World Data Job|getting started]]
 - [[Ingesting data from REST API into Database]]
 - [[Ingesting data from DB into Database]]
@@ -12,12 +14,17 @@ Examples use cases solved with Versatile Data Kit:
 - [Incremental ingestion using Job Properties](https://github.com/vmware/versatile-data-kit/blob/main/examples/incremental-ingest-from-db-example/README.md)
 - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)
 - Integration with Airflow (not ready - todo)
-- End to end example of IaaS Cloud Service Provider consumption analytics (not ready - todo)
 
-  
+- [Ingest, process, and publish using VDK & Streamlit Vincent Van Gogh's paintings](https://github.com/vmware/versatile-data-kit/tree/main/examples/online-exhibition)
+- [Ingest, process, and publish using VDK & Streamlit American states life expectancy](https://github.com/vmware/versatile-data-kit/tree/main/examples/life-expectancy)
+- [Ingest, process, and publish using VDK & Streamlit analysis of relationship between Natural Gas prices and the temperature](https://github.com/vmware/versatile-data-kit/tree/main/examples/energy)
+ 
+
 - [[Debug Data Job in IDE|example-using-debugger]]
 
 
 _The source code for the examples can found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
+
+
 
 
