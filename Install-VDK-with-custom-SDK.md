@@ -1,15 +1,14 @@
+
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
-  * [1. Create a new GiHub repository.](#1-create-a-new-gihub-repository)
+  * [1. Create a new GitHub repository.](#1-create-a-new-github-repository)
   * [2. Generate Github Token.](#2-generate-github-token)
   * [3. Setup test.pypi.org](#3-setup-testpypiorg)
   * [4. Setup Kubernetes](#4-setup-kubernetes)
-- [Create custom SDK](#create-custom-sdk)
-  * [1. Create a directory for our SDK](#1-create-a-directory-for-our-sdk)
-  * [2. Create and edit setup.py](#2-create-and-edit-setuppy)
-  * [3. Upload our SDK distribution to a PiPy repository](#3-upload-our-sdk-distribution-to-a-pipy-repository)
-  * [4. Create SDK Docker image](#4-create-sdk-docker-image)
-  * [5. Install Versatile Data Kit Control Service with Helm.](#5-install-versatile-data-kit-control-service-with-helm)
+- [Install Versatile Data Kit with custom SDK](#install-versatile-data-kit-with-custom-sdk)
+  * [1. Create custom VDK](#1-create-custom-vdk)
+  * [2. Create SDK Docker image](#2-create-sdk-docker-image)
+  * [3. Install Versatile Data Kit Control Service with Helm.](#3-install-versatile-data-kit-control-service-with-helm)
 - [Use](#use)
   * [Install custom VDK](#install-custom-vdk)
   * [Configure VDK to know about Control Service](#configure-vdk-to-know-about-control-service)
@@ -21,13 +20,13 @@
 
 # Overview 
 
-In this tutorial, we will nstall the Versatile Data Kit Control Service using custom created SDK. 
+In this tutorial, we will install the Versatile Data Kit Control Service using custom created SDK. 
 
 This SDK will be used automatically by all Data Jobs being deployed to it. And any change to the SDK will be automatically applied for all deployed data jobs instantaneously (starting from the next run).
 
 # Prerequisites
 
-## 1. Create a new GiHub repository. 
+## 1. Create a new GitHub repository. 
 
 This tutorial assumes Github will be used. Go to https://github.com/new and create a repository. 
 For this example, we have created "github.com/tozka/demo-vdk.git"
@@ -67,13 +66,16 @@ Here we will install the Versatile Data Kit.
 First, we will create our custom SDK. This is a very simple process.
 If you are familiar with python packaging using setuptools, you will find these steps trivial.
 
-## 1. Create a directory for our SDK
+
+## 1. Create custom VDK 
+
+### 1. Create a directory for our SDK
 ```
 mkdir my-org-vdk
 cd my-org-vdk
 ```
 
-## 2. Create and edit setup.py 
+### 2. Create and edit setup.py 
 
 Open `setup.py` in your favorite IDE. 
 
@@ -101,7 +103,7 @@ setuptools.setup(
 )
 ```
 
-## 3. Upload our SDK distribution to a PiPy repository
+### 3. Upload our SDK distribution to a PiPy repository
 
 In order for our python SDK to be installable and usable, we need to release it. 
 
@@ -114,7 +116,7 @@ python setup.py sdist --formats=gztar
 ```
 twine upload --repository-url https://test.pypi.org/legacy -u "$PIP_REPO_UPLOAD_USER_NAME" -p "$PIP_REPO_UPLOAD_USER_PASSWORD" dist/my-org-vdk-1.0.tar.gz
 ```
-## 4. Create SDK Docker image 
+## 2. Create SDK Docker image 
 
 We need to create a simple docker image with our SDK installed which will be used by all jobs managed by VDK Control Service. 
 
@@ -147,7 +149,7 @@ docker push ghcr.io/tozka/my-org-vdk:release
 docker push ghcr.io/tozka/my-org-vdk:1.0
  ```
 
-## 5. Install Versatile Data Kit Control Service with Helm.
+## 3. Install Versatile Data Kit Control Service with Helm.
 
 ### 1. Create and edit new file values.yaml
 
@@ -219,7 +221,9 @@ helm repo update
 helm install my-vdk-runtime vdk-gitlab/pipelines-control-service -f values.yaml
 ```
 
-### 3. Expose Control Service API
+### 3. Expose Control Service API 
+
+In order to access the application from our browser we need to expose it using `kubectl port-forward` command: 
 
 ```
 kubectl port-forward service/my-vdk-runtime-svc 8092:8092
