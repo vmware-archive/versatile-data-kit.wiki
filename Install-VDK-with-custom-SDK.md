@@ -1,3 +1,24 @@
+- [Overview](#overview)
+- [Prerequisites](#prerequisites)
+  * [1. Create a new GiHub repository.](#1-create-a-new-gihub-repository)
+  * [2. Generate Github Token.](#2-generate-github-token)
+  * [3. Setup test.pypi.org](#3-setup-testpypiorg)
+  * [4. Setup Kubernetes](#4-setup-kubernetes)
+- [Create custom SDK](#create-custom-sdk)
+  * [1. Create a directory for our SDK](#1-create-a-directory-for-our-sdk)
+  * [2. Create and edit setup.py](#2-create-and-edit-setuppy)
+  * [3. Upload our SDK distribution to a PiPy repository](#3-upload-our-sdk-distribution-to-a-pipy-repository)
+  * [4. Create SDK Docker image](#4-create-sdk-docker-image)
+  * [5. Install Versatile Data Kit Control Service with Helm.](#5-install-versatile-data-kit-control-service-with-helm)
+- [Use](#use)
+  * [Install custom VDK](#install-custom-vdk)
+  * [Configure VDK to know about Control Service](#configure-vdk-to-know-about-control-service)
+  * [Create a sample data job](#create-a-sample-data-job)
+  * [Develop the data job](#develop-the-data-job)
+  * [Deploy the data job](#deploy-the-data-job)
+  * [We can see some details about our job](#we-can-see-some-details-about-our-job)
+
+
 # Overview 
 
 In this tutorial, we will nstall the Versatile Data Kit Control Service using custom created SDK. 
@@ -39,9 +60,11 @@ We will use [kind](https://kind.sigs.k8s.io/) in our example.
 kind create cluster --name demo
 ```
 
-# Create custom SDK
+# Install Versatile Data Kit with custom SDK
 
-Now we will create our custom SDK. This is a very simple process.
+Here we will install the Versatile Data Kit. 
+
+First, we will create our custom SDK. This is a very simple process.
 If you are familiar with python packaging using setuptools, you will find these steps trivial.
 
 ## 1. Create a directory for our SDK
@@ -91,7 +114,7 @@ python setup.py sdist --formats=gztar
 ```
 twine upload --repository-url https://test.pypi.org/legacy -u "$PIP_REPO_UPLOAD_USER_NAME" -p "$PIP_REPO_UPLOAD_USER_PASSWORD" dist/my-org-vdk-1.0.tar.gz
 ```
-## Create SDK Docker image 
+## 4. Create SDK Docker image 
 
 We need to create a simple docker image with our SDK installed which will be used by all jobs managed by VDK Control Service. 
 
@@ -124,7 +147,7 @@ docker push ghcr.io/tozka/my-org-vdk:release
 docker push ghcr.io/tozka/my-org-vdk:1.0
  ```
 
-## Install Versatile Data Kit Control Service with Helm.
+## 5. Install Versatile Data Kit Control Service with Helm.
 
 ### 1. Create and edit new file values.yaml
 
