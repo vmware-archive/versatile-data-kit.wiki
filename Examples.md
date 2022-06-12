@@ -22,8 +22,11 @@ Examples use cases solved with Versatile Data Kit:
 
 - [[Debug Data Job in IDE|example-using-debugger]]
 
+# Infrastructure operators 
 
-_The source code for the examples can found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
+- [Install VDK Control Service with custom SDK](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
+
+_The source code for the examples can be found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
 
 
 
