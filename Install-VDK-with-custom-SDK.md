@@ -1,0 +1,253 @@
+# Overview 
+
+In this tutorial, we will nstall the Versatile Data Kit Control Service using custom created SDK. 
+
+This SDK will be used automatically by all Data Jobs being deployed to it. And any change to the SDK will be automatically applied for all deployed data jobs instantaneously (starting from the next run).
+
+# Prerequisites
+
+## 1. Create a new GiHub repository. 
+
+This tutorial assumes Github will be used. Go to https://github.com/new and create a repository. 
+For this example, we have created "github.com/tozka/demo-vdk.git"
+
+## 2. Generate Github Token. 
+
+You will need this Github Token later. Make sure to save it in a known place. 
+
+Make sure you gave permissions for both repo and packages similar to:  
+
+<img width="1205" alt="github-token" src="https://user-images.githubusercontent.com/2536458/172898412-4128d7ea-cf7f-40cd-8c31-fd484b6be46a.png">
+
+## 3. Setup test.pypi.org 
+
+This is where we will release (upload) our custom SDK. 
+ 
+- Create an account using https://test.pypi.org/account/register/
+- Go to https://test.pypi.org/manage/account/
+- Click Add API Token and generate new API Token (you will need it later, save it for now)
+
+![image](https://user-images.githubusercontent.com/2536458/172899639-42b8ca85-0f2d-4d76-9d8a-20d9aa9a137c.png)
+
+## 4. Setup Kubernetes 
+
+We will use [kind](https://kind.sigs.k8s.io/) in our example. 
+
+- First, install [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation)
+- Create a demo cluster using: 
+```
+kind create cluster --name demo
+```
+
+# Create custom SDK
+
+Now we will create our custom SDK. This is a very simple process.
+If you are familiar with python packaging using setuptools, you will find these steps trivial.
+
+## 1. Create a directory for our SDK
+```
+mkdir my-org-vdk
+cd my-org-vdk
+```
+
+## 2. Create and edit setup.py 
+
+Open `setup.py` in your favorite IDE. 
+
+We want to create an SDK that will support
+* Database queries to both Postgres and Snowflake
+* Ingesting Data into Postgres, Snowflake and using HTTP and using file. 
+* Control Service Operations - deploying data jobs. 
+
+In `install_requires` we specify the plugins we need to achieve that: 
+ 
+```
+import setuptools
+
+setuptools.setup(
+    name="my-org-vdk",
+    version="1.0",
+    install_requires=[
+        "vdk-core",
+        "vdk-plugin-control-cli",
+        "vdk-postgres",
+        "vdk-snowflake",
+        "vdk-ingest-http",
+        "vdk-ingest-file",
+    ]
+)
+```
+
+## 3. Upload our SDK distribution to a PiPy repository
+
+In order for our python SDK to be installable and usable, we need to release it. 
+
+- First, we build and package it: 
+``` 
+python setup.py sdist --formats=gztar
+```
+
+- Then we upload it to pypi.org. Fill out PIP_REPO_UPLOAD_USER_PASSWORD and PIP_REPO_UPLOAD_USER_NAME from step 3 of the Prerequisites section.
+```
+twine upload --repository-url https://test.pypi.org/legacy -u "$PIP_REPO_UPLOAD_USER_NAME" -p "$PIP_REPO_UPLOAD_USER_PASSWORD" dist/my-org-vdk-1.0.tar.gz
+```
+## Create SDK Docker image 
+
+We need to create a simple docker image with our SDK installed which will be used by all jobs managed by VDK Control Service. 
+
+### 1. Create Dockerfile with our SDK installed
+
+Open empty `Dockerfile-vdk-base` with a text editor or IDE. 
+The content of the Dockerfile is simply this: 
+
+```
+FROM python:3.7-slim
+
+WORKDIR /vdk
+
+ENV VDK_VERSION $vdk_version
+
+#Install VDK
+RUN pip install --extra-index-url https://test.pypi.org/simple my-org-vdk
+```
+
+As you can see it's pretty basic. We just want to install VDK. 
+
+### 2. Build and publish the Docker image
+
+Make sure to tag it both with the version of the SDK and with the tag "release" 
+
+```
+docker build -t ghcr.io/tozka/my-org-vdk:1.0 -t ghcr.io/tozka/my-org-vdk:release -f Dockerfile-vdk-base .
+
+docker push ghcr.io/tozka/my-org-vdk:release
+docker push ghcr.io/tozka/my-org-vdk:1.0
+ ```
+
+## Install Versatile Data Kit Control Service with Helm.
+
+### 1. Create and edit new file values.yaml
+
+Here we will use the GitHub token, account name, and repo created in step 2 of the Prerequisites. 
+
+In my case those are
+- GITHUB_ACCOUNT_NAME = tozka
+- GITHUB_URL = github.com/tozka/demo-vdk.git
+
+The content of the values.yaml is
+
+```
+
+resources:
+   limits:
+      memory: 0
+   requests:
+      memory: 0
+
+cockroachdb:
+   statefulset:
+      resources:
+         limits:
+            memory: 0
+         requests:
+            memory: 0  
+   init:
+      resources:
+         limits:
+            cpu: 0
+            memory: 0
+         requests:
+            cpu: 0
+            memory: 0
+
+
+deploymentGitUrl: "${GITHUB_URL}"
+deploymentGitUsername: "${GITHUB_ACCOUNT_NAME}"
+deploymentGitPassword: "${GITHUB_TOKEN}"
+uploadGitReadWriteUsername: "${GITHUB_ACCOUNT_NAME}"
+uploadGitReadWritePassword: "${GITHUB_TOKEN}"
+deploymentDockerRegistryType: generic
+deploymentDockerRegistryUsernameReadOnly: "${GITHUB_ACCOUNT_NAME}"
+deploymentDockerRegistryPasswordReadOnly: "${GITHUB_TOKEN}"
+deploymentDockerRegistryUsername: "${GITHUB_ACCOUNT_NAME}"
+deploymentDockerRegistryPassword: "${GITHUB_TOKEN}"
+deploymentDockerRepository: "ghcr.io/${GITHUB_ACCOUNT_NAME}/data-jobs/demo-vdk"
+proxyRepositoryURL: "ghcr.io/${GITHUB_ACCOUNT_NAME}/data-jobs/demo-vdk"
+
+
+deploymentVdkDistributionImage:
+
+  registryUsernameReadOnly: "tozka"
+  registryPasswordReadOnly: "${GITHUB_TOKEN}"
+
+  registry: ghcr.io/tozka
+  repository: "my-org-vdk"
+  tag: "release"
+
+security:
+  enabled: False
+```
+
+### 2. Install VDK Helm chart
+```
+helm repo add vdk-gitlab https://gitlab.com/api/v4/projects/28814611/packages/helm/stable
+helm repo update
+
+helm install my-vdk-runtime vdk-gitlab/pipelines-control-service -f values.yaml
+```
+
+### 3. Expose Control Service API
+
+```
+kubectl port-forward service/my-vdk-runtime-svc 8092:8092
+```
+ 
+# Use 
+
+Then we'd create and deploy a job: 
+
+## Install custom VDK 
+```
+pip install --extra-index-url https://test.pypi.org/legacy my-org-vdk
+```
+
+## Configure VDK to know about Control Service 
+
+```
+export VDK_CONTROL_SERVICE_REST_API_URL=http://localhost:8092
+```
+
+## Create a sample data job
+
+This will create a data job and register it in the Control Service. 
+Locally it will create a directory with sample files of a data job: 
+```
+vdk create --name example --team my-team --path .
+```
+
+## Develop the data job
+
+Browse the files in the example directory
+
+## Deploy the data job
+
+It's a single "click" (or CLI command). 
+Behind the scenes, VDK will package and install all dependencies, create docker images and container and finally schedule it (if configured) for execution. 
+
+```
+vdk deploy --job-path example --reason "reason"
+```
+
+## We can see some details about our job 
+
+```
+vdk show --name example --team my-team
+```
+
+Note how there is both a VDK version and a Job Version. Those are deployed independently. 
+VDK version is taken from the Control Service configuration and managed centrally. 
+While the Job version is separate and the data engineer developing the job is in control .
+
+Both the VDK version and job version can be changed if needed with `vdk deploy --update` command.
+
+---
