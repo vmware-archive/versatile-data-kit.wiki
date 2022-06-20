@@ -197,6 +197,7 @@ As you can see it's pretty basic. We just want to install VDK.
 
 Make sure to tag it both with the version of the SDK and with the tag "release" 
 
+For example (replace with your own GitHub repo created in prerequisite):
 ```
 docker build -t ghcr.io/tozka/my-org-vdk:1.0 -t ghcr.io/tozka/my-org-vdk:release -f Dockerfile-vdk-base .
 
@@ -257,10 +258,10 @@ proxyRepositoryURL: "ghcr.io/${GITHUB_ACCOUNT_NAME}/data-jobs/demo-vdk"
 
 deploymentVdkDistributionImage:
 
-  registryUsernameReadOnly: "tozka"
+  registryUsernameReadOnly: "${GITHUB_ACCOUNT_NAME}"
   registryPasswordReadOnly: "${GITHUB_TOKEN}"
 
-  registry: ghcr.io/tozka
+  registry: ghcr.io/${GITHUB_ACCOUNT_NAME}
   repository: "my-org-vdk"
   tag: "release"
 
