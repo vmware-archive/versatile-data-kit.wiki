@@ -39,7 +39,9 @@ For this example, we have created "github.com/tozka/demo-vdk.git"
 
 You will need this Github Token later. Make sure to save it in a known place. 
 
-Make sure you gave permissions for both repo and packages similar to:  
+Make sure you gave permissions for both repo and packages (as we'd use it for both git and docker repository)
+
+See example: 
 
 <img width="1205" alt="github-token" src="https://user-images.githubusercontent.com/2536458/172898412-4128d7ea-cf7f-40cd-8c31-fd484b6be46a.png">
 
