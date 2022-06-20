@@ -4,7 +4,7 @@
   * [1. Git repository.](#1-git-repository)
   * [2. Python (PyPi) repository](#2-python--pypi--repository)
   * [3. Kubernetes](#3-kubernetes)
-- [Optional](#optional)
+- [Optional](#optional-integrations)
 - [Install Versatile Data Kit with custom SDK](#install-versatile-data-kit-with-custom-sdk)
   * [1. Create custom VDK](#1-create-custom-vdk)
   * [2. Create SDK Docker image](#2-create-sdk-docker-image)
@@ -63,29 +63,49 @@ In this example though, we will use [kind](https://kind.sigs.k8s.io/) and set up
 kind create cluster --name demo
 ```
 
-# Optional
+# Optional integrations
 
-VDK comes with some optional features that can be enabled with configuration only. 
+VDK comes with some optional integrations with 3th party systems to provide more value that can be enabled with configuration only.
 
 Start [a new discussion](https://github.com/vmware/versatile-data-kit/discussions) or contact us on [slack](https://cloud-native.slack.com/archives/C033PSLKCPR) on how to integrate since the options are currently not clearly documented. 
 
-## 1. Integration with logging system using either [SysLog](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CHANGELOG.md#126---31082021) or [Fluentd](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L821). 
- 
-## 2. SMPT Server for mail notifications. It's configured in bother [SDK](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/notification/notification_configuration.py) and Control Service
+### 1. External Logging
 
-## 3. Integration with a monitoring system (e.g Prometheus). 
+All job logs can be forwarded to a centralized logging system. 
+
+**Prerequisites**: [SysLog](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CHANGELOG.md#126---31082021) or [Fluentd](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L821)
+ 
+### 2. Notifications
+
+SMPT Server for mail notifications. It's configured in in both [SDK](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/notification/notification_configuration.py) and [Control Service](https://javaee.github.io/javamail/docs/api/com/sun/mail/smtp/package-summary.html)
+
+**Prerequisites**: SMTP Server
+
+### 3. Integration with a monitoring system (e.g Prometheus). 
 
 See list of metrics supported in [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/control-service/projects/helm_charts/pipelines-control-service#metrics) See more in [monitoring configuration](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L391)
 
-## 4. Advanced Alerting rules (e.g Job Delay alerting) require [AlertManager](https://prometheus.io/docs/alerting/latest/alertmanager)
+**Prerequisites**: Prometheus or Wavefront or similar
 
-## 5. SSO Support 
+### 4. Advanced Alerting rules 
+
+You can define some more advanced monitoring rules. The Helm chart comes with prepared PrometheusRules (e.g Job Delay alerting) that can be used with AlertManager and Prometheus
+
+**Prerequisites**: The out of the box rules require [AlertManager](https://prometheus.io/docs/alerting/latest/alertmanager)
+
+### 5. SSO Support 
 
 It supports Oauth2-based authorization of all operations enabling easy to integrate with company SSO.
 
 See more in [security section of Control Service Helm chart](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L280)
 
-## 6. [Access Control Webhooks](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L226)
+**Prerequisites**: OAuth2
+
+### 6. Access Control Webhooks
+
+[Access Control Webhooks](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L226) enables to create custom rules for who is allowed to do what operations in the Control Service
+
+**Prerequisites**: Webhook endpoint
 
 # Install Versatile Data Kit with custom SDK
 
