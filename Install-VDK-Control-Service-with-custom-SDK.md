@@ -121,6 +121,9 @@ If you are familiar with python packaging using setuptools, you will find these 
 
 ## 1. Create custom VDK 
 
+<img width="333" alt="custom-sdk-process" src="https://user-images.githubusercontent.com/2536458/174633735-8572f0c8-864d-42e3-b759-1b53c528093a.png">
+
+
 ### 1. Create a directory for our SDK
 ```
 mkdir my-org-vdk
@@ -211,7 +214,7 @@ In my case those are
 - GITHUB_ACCOUNT_NAME = tozka
 - GITHUB_URL = github.com/tozka/demo-vdk.git
 
-The content of the values.yaml is
+The content of the values.yaml is:
 
 ```
 
