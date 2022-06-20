@@ -109,7 +109,7 @@ See more in [security section of Control Service Helm chart](https://github.com/
 
 ### 6. Access Control Webhooks
 
-[Access Control Webhooks](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L226) enables to create custom rules for who is allowed to do what operations in the Control Service
+[Access Control Webhooks](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L226) enables to create more complex rules for who is allowed to do what operations in the Control Service (for cases where Oauth2 is not enough).
 
 **Prerequisites**: Webhook endpoint
 
