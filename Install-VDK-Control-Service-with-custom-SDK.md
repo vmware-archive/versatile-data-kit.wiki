@@ -4,7 +4,7 @@
   * [1. Git repository.](#1-git-repository)
   * [2. Python (PyPi) repository](#2-python--pypi--repository)
   * [3. Kubernetes](#3-kubernetes)
-- [Optional](#optional-integrations)
+- [Optional integrations](#optional-integrations)
 - [Install Versatile Data Kit with custom SDK](#install-versatile-data-kit-with-custom-sdk)
   * [1. Create custom VDK](#1-create-custom-vdk)
   * [2. Create SDK Docker image](#2-create-sdk-docker-image)
