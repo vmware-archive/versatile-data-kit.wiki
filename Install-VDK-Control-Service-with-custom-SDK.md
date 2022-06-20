@@ -1,10 +1,9 @@
 
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
-  * [1. Create a new GitHub repository.](#1-create-a-new-github-repository)
-  * [2. Generate Github Token.](#2-generate-github-token)
-  * [3. Setup test.pypi.org](#3-setup-testpypiorg)
-  * [4. Setup Kubernetes](#4-setup-kubernetes)
+  * [1. Git repository.](#1-git-repository)
+  * [2. Python (PyPi) repository](#2-python--pypi--repository)
+  * [3. Kubernetes](#3-kubernetes)
 - [Install Versatile Data Kit with custom SDK](#install-versatile-data-kit-with-custom-sdk)
   * [1. Create custom VDK](#1-create-custom-vdk)
   * [2. Create SDK Docker image](#2-create-sdk-docker-image)
@@ -26,12 +25,12 @@ This SDK will be used automatically by all Data Jobs being deployed to it. And a
 
 # Prerequisites
 
-## 1. Create a new GitHub repository. 
+## 1. Git repository. 
 
 This tutorial assumes Github will be used. Go to https://github.com/new and create a repository. 
 For this example, we have created "github.com/tozka/demo-vdk.git"
 
-## 2. Generate Github Token. 
+### 1.2. Generate Github Token. 
 
 You will need this Github Token later. Make sure to save it in a known place. 
 
@@ -39,9 +38,9 @@ Make sure you gave permissions for both repo and packages similar to:
 
 <img width="1205" alt="github-token" src="https://user-images.githubusercontent.com/2536458/172898412-4128d7ea-cf7f-40cd-8c31-fd484b6be46a.png">
 
-## 3. Setup test.pypi.org 
+## 2. Python (PyPi) repository
 
-This is where we will release (upload) our custom SDK. 
+This is where we will release (upload) our custom SDK. For POC purposes we will use https://test.pypi.org 
  
 - Create an account using https://test.pypi.org/account/register/
 - Go to https://test.pypi.org/manage/account/
@@ -49,9 +48,13 @@ This is where we will release (upload) our custom SDK.
 
 ![image](https://user-images.githubusercontent.com/2536458/172899639-42b8ca85-0f2d-4d76-9d8a-20d9aa9a137c.png)
 
-## 4. Setup Kubernetes 
+## 3. Kubernetes
 
-We will use [kind](https://kind.sigs.k8s.io/) in our example. 
+We need Kubernetes to install the Control Service. 
+
+In production, you may want to use some cloud provider like [GKE](https://cloud.google.com/kubernetes-engine), [TKG](https://tanzu.vmware.com/kubernetes-grid), [EKS](https://aws.amazon.com/eks/) or other 3 letter abbreviation ...
+
+In this example though, we will use [kind](https://kind.sigs.k8s.io/) and set up things locally. 
 
 - First, install [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation)
 - Create a demo cluster using: 
