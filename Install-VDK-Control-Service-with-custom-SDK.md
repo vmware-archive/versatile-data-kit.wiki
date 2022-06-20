@@ -67,7 +67,7 @@ kind create cluster --name demo
 
 VDK comes with some optional integrations with 3th party systems to provide more value that can be enabled with configuration only.
 
-Start [a new discussion](https://github.com/vmware/versatile-data-kit/discussions) or contact us on [slack](https://cloud-native.slack.com/archives/C033PSLKCPR) on how to integrate since the options are currently not clearly documented. 
+Those we will not be covered in this tutorial. Start [a new discussion](https://github.com/vmware/versatile-data-kit/discussions) or contact us on [slack](https://cloud-native.slack.com/archives/C033PSLKCPR) on how to integrate since the options are not as clearly documented as we'd like. 
 
 ### 1. External Logging
 
