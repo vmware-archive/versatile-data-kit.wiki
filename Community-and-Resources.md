@@ -11,7 +11,7 @@ Welcome to the Versatile Data Kit community page where you can find:
 * Events
 
 ### Next Community Meeting:
-22nd of June 11:00 (GMT+01:00) - [Open in Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGl1NnExZmo1cHI4bjJmcWdvcGFva2lpZTIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
+22nd of June 11:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGl1NnExZmo1cHI4bjJmcWdvcGFva2lpZTIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
 #### How to submit a link to this page
 
