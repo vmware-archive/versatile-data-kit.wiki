@@ -4,7 +4,7 @@
   * [1. Git repository.](#1-git-repository)
   * [2. Python (PyPi) repository](#2-python--pypi--repository)
   * [3. Kubernetes](#3-kubernetes)
-- [Optional integrations](#optional-integrations)
+  * [Optional integrations](#optional-integrations)
 - [Install Versatile Data Kit with custom SDK](#install-versatile-data-kit-with-custom-sdk)
   * [1. Create custom VDK](#1-create-custom-vdk)
   * [2. Create SDK Docker image](#2-create-sdk-docker-image)
@@ -63,7 +63,7 @@ In this example though, we will use [kind](https://kind.sigs.k8s.io/) and set up
 kind create cluster --name demo
 ```
 
-# Optional integrations
+## Optional integrations
 
 VDK comes with some optional integrations with 3th party systems to provide more value that can be enabled with configuration only.
 
