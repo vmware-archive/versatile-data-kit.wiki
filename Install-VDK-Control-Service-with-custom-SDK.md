@@ -57,7 +57,7 @@ This is where we will release (upload) our custom SDK. For POC purposes we will 
 
 ## 3. Kubernetes and Helm
 
-We need Kubernetes to install the Control Service. 
+We need Kubernetes to install the Control Service. And also [helm](https://helm.sh/docs/intro/install) to install it.
 
 In production, you may want to use some cloud provider like [GKE](https://cloud.google.com/kubernetes-engine), [TKG](https://tanzu.vmware.com/kubernetes-grid), [EKS](https://aws.amazon.com/eks/) or other 3 letter abbreviation ...
 
