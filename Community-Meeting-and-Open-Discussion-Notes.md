@@ -1,10 +1,22 @@
 ## 22nd of June 
 11:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGl1NnExZmo1cHI4bjJmcWdvcGFva2lpZTIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
+### Attendees: 
+- Agita Jaunzeme aka Agi (VDK Community Manager)
+-
 
-
-
-Let’s make next community meeting during US friendly time zone 
+### Agenda: 
+1. Welcome and team (Agi) <br>
+2. Intro to the project
+3. VDK community update (Agi):
+ - ODSC Europe conference, volunteering, speakers, 
+[Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
+[Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
+[Carl Osipov](https://twitter.com/Osipov)
+4. Airflow Provider Demo by Gabriel
+5. Discussion: 
+- Next meeting day 
+- Next meeting time (Let’s make next community meeting during US friendly time zone)
 
 ## May 25, 2022 - https://youtu.be/w0teqOw9qjc
 
