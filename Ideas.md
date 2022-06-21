@@ -4,4 +4,4 @@ Page with random cool ideas about improvements in VDK that are promising but we 
 
 # Ideas
 
-They are marked with idea tag: https://github.com/vmware/versatile-data-kit/labels/idea
+They are marked with label "idea" : https://github.com/vmware/versatile-data-kit/labels/idea
