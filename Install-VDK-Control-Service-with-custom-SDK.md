@@ -3,7 +3,7 @@
 - [Prerequisites](#prerequisites)
   * [1. Git and Docker repository.](#1-git-and-docker-repository)
   * [2. Python (PyPi) repository](#2-python--pypi--repository)
-  * [3. Kubernetes](#3-kubernetes)
+  * [3. Kubernetes and Helm](#3-kubernetes-and-Helm)
   * [Optional integrations](#optional-integrations)
 - [Install Versatile Data Kit with custom SDK](#install-versatile-data-kit-with-custom-sdk)
   * [1. Create custom VDK](#1-create-custom-vdk)
@@ -55,7 +55,7 @@ This is where we will release (upload) our custom SDK. For POC purposes we will 
 
 ![image](https://user-images.githubusercontent.com/2536458/172899639-42b8ca85-0f2d-4d76-9d8a-20d9aa9a137c.png)
 
-## 3. Kubernetes
+## 3. Kubernetes and Helm
 
 We need Kubernetes to install the Control Service. 
 
