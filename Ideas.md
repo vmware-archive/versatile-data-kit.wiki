@@ -15,4 +15,4 @@ Extensible (publish/subscribe) service where you can install plugins (python?) w
 And if it detects something it will trigger output plugin (e.g webhook being the simplest). 
 It should be based on async io paradigm or similar and scale to huge number of events.
 
-A lot of people now use lambda functions for that but what if you don't have AWS account or money or you are in closed enterprise environment. There does not seem to be some kind of sensor service 
+A lot of people now use lambda functions for that but what if you don't have AWS account or money or you are in closed enterprise environment. There does not seem to be some kind of lightweight sensor service 
