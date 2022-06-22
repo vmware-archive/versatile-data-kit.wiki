@@ -11,7 +11,7 @@
 3. Announcement of recent changes (Antoni)
 4. Airflow Provider Demo by Gabriel
 5. Discussion: 
-- VDK community update (Agi):
+VDK community update (Agi):
  - ODSC Europe conference, volunteering, speakers, 
 [Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
