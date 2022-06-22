@@ -13,7 +13,7 @@
 2. Intro to the project
 3. Announcement of recent changes (Antoni)
 4. Airflow Provider Demo by Gabriel
-5. Discussion: 
+5. Discussion: <br>
 VDK community update (Agi):
  - Community and Resources page
  - ODSC Europe conference, volunteering, speakers, 
