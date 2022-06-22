@@ -13,9 +13,9 @@
 [Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
 [Carl Osipov](https://twitter.com/Osipov)
-
-4. Airflow Provider Demo by Gabriel
-5. Discussion: 
+4. Announcement of recent changes (Antoni)
+5. Airflow Provider Demo by Gabriel
+6. Discussion: 
 - next meeting possibly someone will join to tell us their story of growing an OSS community [govmomi](https://github.com/vmware/govmomi) OR [rapids](https://github.com/rapidsai)
 - Next meeting day 
 - Next meeting time (Let’s make next community meeting during US friendly time zone)
