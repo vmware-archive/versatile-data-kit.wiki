@@ -6,15 +6,17 @@
 -
 
 ### Agenda: 
-1. Welcome and team (Agi) <br>
+1. Welcome and team (Agi)
 2. Intro to the project
 3. VDK community update (Agi):
  - ODSC Europe conference, volunteering, speakers, 
 [Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
 [Carl Osipov](https://twitter.com/Osipov)
+
 4. Airflow Provider Demo by Gabriel
 5. Discussion: 
+- next meeting possibly someone will join to tell us their story of growing an OSS community [govmomi](https://github.com/vmware/govmomi) OR [rapids](https://github.com/rapidsai)
 - Next meeting day 
 - Next meeting time (Let’s make next community meeting during US friendly time zone)
 
