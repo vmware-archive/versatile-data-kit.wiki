@@ -13,6 +13,7 @@
 [Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
 [Carl Osipov](https://twitter.com/Osipov)
+[Shawn](https://www.linkedin.com/in/shawn-kyzer-msit-mba-b5b8a4b/) [on Data Mesh](https://odsc.com/speakers/scaling-machine-learning-with-data-mesh/)
 4. Announcement of recent changes (Antoni)
 5. Airflow Provider Demo by Gabriel
 6. Discussion: 
