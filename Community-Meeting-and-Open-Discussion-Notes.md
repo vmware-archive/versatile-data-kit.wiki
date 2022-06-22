@@ -10,7 +10,7 @@
 
 ### Agenda: 
 1. Welcome and team (Agi)
-2. Intro to the project
+2. Intro to the project (Agi)
 3. Announcement of recent changes (Antoni)
 4. Airflow Provider Demo by Gabriel
 5. Discussion:
