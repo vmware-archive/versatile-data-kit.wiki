@@ -22,7 +22,7 @@
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
 [Carl Osipov](https://twitter.com/Osipov)
 [Shawn Kyzer](https://www.linkedin.com/in/shawn-kyzer-msit-mba-b5b8a4b/) [on Data Mesh](https://odsc.com/speakers/scaling-machine-learning-with-data-mesh/)
- - Invitation to be DataOps community lead for Techies of Baltics - devops.lv 
+ - Invitation to be DataOps community lead for Techies of Baltics - devops.lv also this guy from [CDK](https://github.com/aws/aws-cdk) [James Craig](https://www.linkedin.com/in/james-craig-789b94b3/)
 - next meeting possibly someone will join to tell us their story of growing an OSS community [govmomi](https://github.com/vmware/govmomi) OR [rapids](https://github.com/rapidsai)
 - Next meeting date 
 - Next meeting time (Let’s make next community meeting during US friendly time zone)
