@@ -15,6 +15,7 @@
 4. Airflow Provider Demo by Gabriel
 5. Discussion: 
 VDK community update (Agi):
+ - Community and Resources page
  - ODSC Europe conference, volunteering, speakers, 
 [Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
