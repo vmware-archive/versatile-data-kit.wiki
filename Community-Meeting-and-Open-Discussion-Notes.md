@@ -16,7 +16,7 @@
 [Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
 [Carl Osipov](https://twitter.com/Osipov)
-[Shawn](https://www.linkedin.com/in/shawn-kyzer-msit-mba-b5b8a4b/) [on Data Mesh](https://odsc.com/speakers/scaling-machine-learning-with-data-mesh/)
+[Shawn Kyzer](https://www.linkedin.com/in/shawn-kyzer-msit-mba-b5b8a4b/) [on Data Mesh](https://odsc.com/speakers/scaling-machine-learning-with-data-mesh/)
  - Invitation to be DataOps community lead for Techies of Baltics - devops.lv 
 - next meeting possibly someone will join to tell us their story of growing an OSS community [govmomi](https://github.com/vmware/govmomi) OR [rapids](https://github.com/rapidsai)
 - Next meeting date 
