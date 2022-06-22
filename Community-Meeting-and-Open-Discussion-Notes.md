@@ -8,17 +8,18 @@
 ### Agenda: 
 1. Welcome and team (Agi)
 2. Intro to the project
-3. VDK community update (Agi):
+3. Announcement of recent changes (Antoni)
+4. Airflow Provider Demo by Gabriel
+5. Discussion: 
+- VDK community update (Agi):
  - ODSC Europe conference, volunteering, speakers, 
 [Jacob Tomlinson](https://twitter.com/_JacobTomlinson)
 [Guglielmo Iozzia](https://twitter.com/GuglielmoIozzia)
 [Carl Osipov](https://twitter.com/Osipov)
 [Shawn](https://www.linkedin.com/in/shawn-kyzer-msit-mba-b5b8a4b/) [on Data Mesh](https://odsc.com/speakers/scaling-machine-learning-with-data-mesh/)
-4. Announcement of recent changes (Antoni)
-5. Airflow Provider Demo by Gabriel
-6. Discussion: 
+ - Invitation to be DataOps community lead for Techies of Baltics - devops.lv 
 - next meeting possibly someone will join to tell us their story of growing an OSS community [govmomi](https://github.com/vmware/govmomi) OR [rapids](https://github.com/rapidsai)
-- Next meeting day 
+- Next meeting date 
 - Next meeting time (Let’s make next community meeting during US friendly time zone)
 
 ## May 25, 2022 - https://youtu.be/w0teqOw9qjc
