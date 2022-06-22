@@ -3,7 +3,10 @@
 
 ### Attendees: 
 - Agita Jaunzeme aka Agi (VDK Community Manager)
--
+- Gabriel Georgiev
+- Antoni Ivanov
+- Dimira Petrova
+
 
 ### Agenda: 
 1. Welcome and team (Agi)
