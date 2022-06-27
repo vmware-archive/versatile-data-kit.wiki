@@ -1,4 +1,8 @@
-## 22nd of June 
+## 20th of July - 
+15:00 (GMT+01:00)[Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDlhdTJla2pmYW1vdHB2ZG4yOGxuZ3NkbzYgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
+
+
+## 22nd of June  - https://youtu.be/c3j1aOALjVU
 11:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGl1NnExZmo1cHI4bjJmcWdvcGFva2lpZTIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
 ### Attendees: 
