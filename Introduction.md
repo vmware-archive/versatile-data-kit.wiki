@@ -43,7 +43,9 @@ See [[Versatile Data Kit features|features]] for a list of features.
 
 # Operators Guide 
 
-[[Operators Guide]] is aimed at Versatile Data Kit operators that want to deploy Versatile Data Kit Control Service in a production setup.  
+Check details on how to deploy VDK backend (Control Service) in [this example here](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
+
+<!-- [[Operators Guide]] (not done yet) is aimed at Versatile Data Kit operators that want to deploy Versatile Data Kit Control Service in a production setup. -->
 
 # Dictionary 
 
