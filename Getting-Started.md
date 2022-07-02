@@ -34,9 +34,12 @@ In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK
 ```
 vdk create -n hello-world -t my-team
 ```
-This will create a data job locally with sample files that can be used to start quickly developing. See `vdk create --help` for details on what each argument does.
+This will create a data job locally. See `vdk create --help` for details on what each argument does.
 
 If you have Control Service installed it will also register/create it in the cloud. But let's leave this part for [later](https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution).
+
+You will see that the Data Job was created with some sample files with instructions. 
+Feel free to browse the sample files to learn more.
 
 ### Data Job files
 
@@ -46,8 +49,11 @@ If you have Control Service installed it will also register/create it in the clo
 > * **Python files (.py)** - called Python steps - are python scripts that define a run function that takes as an argument the job_input object.
 > * **config.ini** is needed in order to schedule a job.
 > * **requirements.txt** is needed when your Python steps use external python libraries.
+ 
+### Edit Data Job
 
-Below is the hello-world Data Job file structure:
+Now we will change the data job so that it prints "hello world" only. 
+The new file structure will be like this: 
 
 ```
 hello-world/
