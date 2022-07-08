@@ -6,6 +6,7 @@ User Documentation
 - [[Installation]]
 - [[User Guide]]
 - [[Examples]]
+- [[Dictionary]]
 
 Developer Guide
 - [[Dev Guide]]
