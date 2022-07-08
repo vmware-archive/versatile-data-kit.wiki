@@ -21,7 +21,8 @@ Deployment takes both the build/code and the deployment-specific properties, bui
 ### Data Job Attempt
 
 Single run of a Data Job. Data Job run is usually referred to when a Data Job is executed locally. A job may have multiple attempts (or runs) in a job execution. 
-See [Data Job Execution](#data-job-execution).
+See [Data Job Execution](#data-job-execution).<br>
+See [opid-executionid-attemptid diagram](#opid-executionid-attemptid)
 
 ### Data Job Execution  
 An instance of a running Data Job deployment is called an execution.
@@ -30,7 +31,8 @@ Data Job execution can run a Data Job one or more times. If a run (attempt) fail
 
 This is applicable only for executions in the "Cloud" (Kubernetes). Local executions always comprise of a single attempt.
 
-See [Data Job Attempt](#data-job-attempt).
+See [Data Job Attempt](#data-job-attempt).<br>
+See [opid-executionid-attemptid diagram](#opid-executionid-attemptid)
 
 ### Data Job Arguments
 A Data Job Execution or Data Job Run can accept any number of arguments when started. Those are unique for each execution/run. They are usually used when Execution is triggered manually by user or when user is developing locally.
