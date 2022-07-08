@@ -3,9 +3,9 @@
 User Documentation
 - [[Introduction]]
 - [[Getting Started]]
+- [[Examples]]
 - [[Installation]]
 - [[User Guide]]
-- [[Examples]]
 - [[Dictionary]]
 
 Developer Guide
