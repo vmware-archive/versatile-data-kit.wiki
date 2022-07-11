@@ -56,5 +56,6 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 |---------------------------------------------------------------------|--------------|----------|-------------|
 | [Marquez Community Meeting](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481442#MarquezCommunityMeetings&Calendar-May26,2022) | [Antoni Ivanov](https://github.com/tozka) | Online | 26-May-2022
 | [Close the Gap between Proof-of-Concept & Data Science Product Workshop](https://appliedmldays.org/events/amld-epfl-2022/workshops/close-the-gap-between-proof-of-concept-and-data-science-product) | [Dimira Petrova](https://github.com/dimirapetrova) | Lausanne, Switzerland | 26-March-2022
+| [DevOps for Data as a Service](https://www.socallinuxexpo.org/scale/19x/presentations/devops-data-service) | [Antoni Ivanov](https://github.com/tozka) | Los Angeles, USA | 30-July-2022
 
 
