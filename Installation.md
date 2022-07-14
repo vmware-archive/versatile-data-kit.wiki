@@ -87,6 +87,10 @@ Then run
 helm repo add vdk-gitlab https://gitlab.com/api/v4/projects/28814611/packages/helm/stable
 helm install my-release vdk-gitlab/pipelines-control-service 
 ```
+
+For full production installation, it's recommended to follow [this example](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
+
+
 Read more about the installation in the [Versatile Data Kit Control Service Chart Github repository](https://github.com/vmware/versatile-data-kit/tree/main/projects/control-service/projects/helm_charts/pipelines-control-service)
 
 See list of all released versions of the [helm chart here](https://gitlab.com/vmware-analytics/versatile-data-kit-helm-registry/-/packages)
