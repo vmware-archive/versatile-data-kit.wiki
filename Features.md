@@ -39,6 +39,8 @@ Users can use plugins to mock almost any part of the data job enabling easier de
 
 See more in [[hello world example|Getting Started]]
 
+For more also check CLI help after [installing the SDK](https://github.com/vmware/versatile-data-kit/wiki/Installation#install-sdk) using vdk --help` or `vdk <command-name> --help`
+
 #### Sending data for ingestion from different sources to different destinations
 
 It's easy to built plugins to send data to different destinations like Snowlfake, Reshift or ETL tools like Fivetran/Stitch.
