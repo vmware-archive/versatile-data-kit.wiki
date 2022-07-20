@@ -47,6 +47,8 @@ It's easy to built plugins to send data to different destinations like Snowlfake
 
 See more in [SDK IIngester](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90) and [SDK IIngesterPlugin](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/plugin/plugin_input.py#L164)
 
+See list of currently developed plugins in [plugins directory](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins)
+
 #### Transforming raw data into a dimensional model 
 
 Some common templates VDK provide or Slowly Changing Dimenstion type 1 and 2. 
