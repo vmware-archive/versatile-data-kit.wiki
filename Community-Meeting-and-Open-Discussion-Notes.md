@@ -1,5 +1,7 @@
-## Next meeting - 20th of July
+## Next meeting - 20th of July : How to contribute to opensource
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDlhdTJla2pmYW1vdHB2ZG4yOGxuZ3NkbzYgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
+[LinkedIn event](https://www.linkedin.com/events/vdkcommunity-opensourceandcontr6950459896622407680/comments/)
+
 
 
 ## 22nd of June  - https://youtu.be/c3j1aOALjVU
