@@ -30,9 +30,10 @@ Here are listed the minimum prerequisites needed to be able to install VDK Contr
 
 ## 1. Git and Docker repository. 
 
-This tutorial assumes Github will be used. Go to https://github.com/new and create a repository. 
-For this example, we have created "github.com/tozka/demo-vdk.git"
+This tutorial assumes Github will be used. Github provides both docker (container) and git repo. Any other docker and git repository would work.  
 
+Go to https://github.com/new and create a repository. 
+For this example, we have created "github.com/tozka/demo-vdk.git"
 
 
 ### 1.2. Generate Github Token. 
