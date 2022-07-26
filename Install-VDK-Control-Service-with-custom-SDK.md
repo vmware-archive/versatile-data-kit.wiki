@@ -28,6 +28,13 @@ This SDK will be used automatically by all Data Jobs being deployed to it. And a
 
 Here are listed the minimum prerequisites needed to be able to install VDK Control Service using custom SDK.
 
+* [1. Git and Docker repository.](#1-git-and-docker-repository)
+* [2. Python (PyPi) repository](#2-python--pypi--repository)
+* [3. Kubernetes and Helm](#3-kubernetes-and-Helm)
+* [Optional integrations](#optional-integrations)
+
+Before follows more details and one example of how they can be set up.
+
 ## 1. Git and Docker repository. 
 
 This tutorial assumes Github will be used. Github provides both docker (container) and git repo. Any other docker and git repository would work.  
