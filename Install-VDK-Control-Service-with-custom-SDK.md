@@ -223,6 +223,11 @@ docker push ghcr.io/tozka/my-org-vdk:1.0
 
 ## 3. Install Versatile Data Kit Control Service with Helm.
 
+Here it is time to put everything together. 
+
+<img width="444" alt="custom-sdk-process" src="https://user-images.githubusercontent.com/2536458/181062129-5d763545-54e0-4d23-8f9c-d413b2c73137.png"> 
+
+
 ### 1. Create and edit new file values.yaml
 
 Here we will use the GitHub token, account name, and repo created in step 2 of the Prerequisites. 
@@ -307,7 +312,11 @@ Note that this command does not return, and you will need to open a new terminal
 
 # Use 
 
-Then we'd create and deploy a job: 
+<img width="555" alt="custom-sdk-process" src="https://user-images.githubusercontent.com/2536458/181062570-b0b25ed6-6323-450a-9177-3b38ab1c6da1.png"> 
+
+
+Then let's see how data or analytics engineers would use it in our organization to create, develop and deploy jobs: 
+
 
 ## Install custom VDK 
 ```
@@ -335,7 +344,7 @@ Browse the files in the example directory
 ## Deploy the data job
 
 It's a single "click" (or CLI command). 
-Behind the scenes, VDK will package and install all dependencies, create docker images and container and finally schedule it (if configured) for execution. 
+Behind the scenes, VDK will package and install all dependencies, create docker images and container, release and version it, and finally schedule it (if configured) for execution. 
 
 ```
 vdk deploy --job-path example --reason "reason"
