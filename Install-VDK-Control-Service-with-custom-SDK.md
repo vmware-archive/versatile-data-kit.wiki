@@ -133,6 +133,8 @@ mkdir my-org-vdk
 cd my-org-vdk
 ```
 
+Note that you should change the `my-org-vdk` name to something appropriate to your organisation.
+
 ### 2. Create and edit setup.py 
 
 Open `setup.py` in your favorite IDE. 
@@ -160,6 +162,7 @@ setuptools.setup(
     ]
 )
 ```
+Note that you should change the package name to something appropriate to your organisation, and amend subsequent commands to refer to that name instead of `my-org-vdk`.
 
 ### 3. Upload our SDK distribution to a PiPy repository
 
@@ -170,9 +173,9 @@ In order for our python SDK to be installable and usable, we need to release it.
 python setup.py sdist --formats=gztar
 ```
 
-- Then we upload it to pypi.org. Fill out PIP_REPO_UPLOAD_USER_PASSWORD and PIP_REPO_UPLOAD_USER_NAME from step 3 of the Prerequisites section.
+- Then we upload it to pypi.org. Fill out PIP_REPO_UPLOAD_USER_PASSWORD and PIP_REPO_UPLOAD_USER_NAME from step 2 of the Prerequisites section.
 ```
-twine upload --repository-url https://test.pypi.org/legacy -u "$PIP_REPO_UPLOAD_USER_NAME" -p "$PIP_REPO_UPLOAD_USER_PASSWORD" dist/my-org-vdk-1.0.tar.gz
+twine upload --repository-url https://test.pypi.org/legacy/ -u "$PIP_REPO_UPLOAD_USER_NAME" -p "$PIP_REPO_UPLOAD_USER_PASSWORD" dist/my-org-vdk-1.0.tar.gz
 ```
 ## 2. Create SDK Docker image 
 
@@ -197,8 +200,18 @@ RUN pip install --extra-index-url https://test.pypi.org/simple my-org-vdk
 As you can see it's pretty basic. We just want to install VDK. 
 
 ### 2. Build and publish the Docker image
+First, we need to log in to the Github Container Registry. Export the following environment variable:
+```
+export CR_PAT=*Github Personal Access Token*
+```
+and replace `*Github Personal Access Token*` with the token you created earlier.
 
-Make sure to tag it both with the version of the SDK and with the tag "release" 
+Then, run the following command:
+```
+echo $CR_PAT | docker login ghcr.io -u USERNAME --password-stdin
+```
+
+Make sure to tag it both with the version of the SDK and with the tag "release".
 
 For example (replace with your own GitHub repo created in prerequisite):
 ```
@@ -214,9 +227,11 @@ docker push ghcr.io/tozka/my-org-vdk:1.0
 
 Here we will use the GitHub token, account name, and repo created in step 2 of the Prerequisites. 
 
-In my case those are
-- GITHUB_ACCOUNT_NAME = tozka
-- GITHUB_URL = github.com/tozka/demo-vdk.git
+We need to export the following variables:
+```
+export GITHUB_ACCOUNT_NAME=*your account name*
+export GITHUB_URL=*URL of the repo you created earlier*
+```
 
 The content of the values.yaml is:
 
@@ -287,14 +302,16 @@ In order to access the application from our browser we need to expose it using `
 ```
 kubectl port-forward service/my-vdk-runtime-svc 8092:8092
 ```
- 
+Note that this command does not return, and you will need to open a new terminal window to proceed.
+
+
 # Use 
 
 Then we'd create and deploy a job: 
 
 ## Install custom VDK 
 ```
-pip install --extra-index-url https://test.pypi.org/legacy my-org-vdk
+pip install --extra-index-url https://test.pypi.org/simple/ my-org-vdk
 ```
 
 ## Configure VDK to know about Control Service 
