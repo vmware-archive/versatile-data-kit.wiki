@@ -1,4 +1,3 @@
-:warning: In progress 
 
 <sub>(toc generated using https://ecotrust-canada.github.io/markdown-toc)</sub>
 - [CICD/Demo Installation of Versatile Data Kit](#cicd-demo-installation-of-versatile-data-kit)
