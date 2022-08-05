@@ -49,13 +49,12 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 ### Events
 
-
 [Back to top](#versatile-data-kit-community)
 
-| Event name and description                                          | Speaker      | Location | Date        |
-|---------------------------------------------------------------------|--------------|----------|-------------|
-| [Marquez Community Meeting](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481442#MarquezCommunityMeetings&Calendar-May26,2022) | [Antoni Ivanov](https://github.com/tozka) | Online | 26-May-2022
-| [Close the Gap between Proof-of-Concept & Data Science Product Workshop](https://appliedmldays.org/events/amld-epfl-2022/workshops/close-the-gap-between-proof-of-concept-and-data-science-product) | [Dimira Petrova](https://github.com/dimirapetrova) | Lausanne, Switzerland | 26-March-2022
-| [DevOps for Data as a Service](https://www.socallinuxexpo.org/scale/19x/presentations/devops-data-service) | [Antoni Ivanov](https://github.com/tozka) | Los Angeles, USA | 30-July-2022
+| Event name | Description (link to recording)               | Speaker      | Location | Date        |
+|-------------------------------|--------------------------------------|--------------|----------|-------------|
+| [Marquez Community Meeting](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481442#MarquezCommunityMeetings&Calendar-May26,2022) | [Integration between Marquez and VDK](https://youtu.be/SH1GhHa_9iE?t=1332) | [Antoni Ivanov](https://github.com/tozka) | Online | 26-May-2022
+| [AMLD](https://appliedmldays.org/) | [Close the Gap between Proof-of-Concept & Data Science Product Workshop](https://appliedmldays.org/events/amld-epfl-2022/workshops/close-the-gap-between-proof-of-concept-and-data-science-product) | [Dimira Petrova](https://github.com/dimirapetrova) | Lausanne, Switzerland | 26-March-2022
+| [SCaLE](https://www.socallinuxexpo.org/scale/19x/presentations/devops-data-service) | [DevOps for Data as a Service](https://www.youtube.com/watch?v=5q7m21tfBk8&t=8881s) | [Antoni Ivanov](https://github.com/tozka) | Los Angeles, USA | 30-July-2022
 
 
