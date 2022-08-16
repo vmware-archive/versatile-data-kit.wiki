@@ -37,6 +37,8 @@ Examples use cases solved with Versatile Data Kit:
 
 - [Install VDK Control Service with custom SDK](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
 
+- [Data anonymization ingestion plugin](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-and-anonymize-plugin)
+
 _The source code for the examples can be found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
 
 
