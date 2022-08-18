@@ -41,7 +41,6 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 | Blog/repo name and description                                          | Author       | Site     | Date        |
 |-------------------------------------------------------------------------|--------------|----------|-------------|
 | [Integrating Apache Airflow with Versatile Data Kit](https://medium.com/versatile-data-kit/integrating-apache-airflow-with-versatile-data-kit-41de65a354a2) | [Gabriel Georgiev](https://medium.com/@gabrielgeorgiev1998) | medium.com/versatile-data-kit | 15-July-2022 |
-
 | [How to Build a Web App with Data Ingested through Versatile Data Kit](https://towardsdatascience.com/how-to-build-a-web-app-with-data-ingested-through-versatile-data-kit-ddae43b5f62d) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 23-May-2022 |
 | [Efficient Data Troubleshooting](https://medium.com/versatile-data-kit/efficient-data-troubleshooting-a9655dc80b2c) | [Antoni Ivanov](https://github.com/tozka) | medium.com/versatile-data-kit | 12-April-2022 |
 | [Using Versatile Data Kit to Ingest and Process Data from REST API](https://medium.com/towards-data-science/using-versatile-data-kit-to-ingest-and-process-data-from-rest-api-6e3e0660b791) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 15-March-2022
