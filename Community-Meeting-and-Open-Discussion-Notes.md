@@ -1,8 +1,8 @@
 ## Next meeting - 24th of August: VDK Templates 
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NjRvajhwOWg3NHIzNGJiMmNjcmpnYjlrNjRzNjJiYjJjNHNtNGI5amNjc2o4ZDFwY2RobWFkaGg2cyB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
 ### Attendees: 
-- Agita Jaunzeme aka Agi (VDK Community Manager)
-- Michael Gasch
+- [Agita Jaunzeme](https://www.linkedin.com/in/agita/) aka Agi (VDK Community Manager)
+- [Momchil Zhivkov](https://www.linkedin.com/in/momchil-z-74a609126/)
 
 ### Agenda: 
 1. Welcome and team (Agi)
@@ -24,8 +24,8 @@ This presentation will demo:
 ## 20th of July: How to promote an opensource project https://youtu.be/wmdx7ngocr4
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDlhdTJla2pmYW1vdHB2ZG4yOGxuZ3NkbzYgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
 ### Attendees: 
-- Agita Jaunzeme aka Agi (VDK Community Manager)
-- Michael Gasch
+- [Agita Jaunzeme](https://www.linkedin.com/in/agita/) aka Agi (VDK Community Manager)
+- [Michael Gasch](https://www.linkedin.com/in/michael-gasch-10603298/)
 
 ### Agenda: 
 1. Welcome and team (Agi)
