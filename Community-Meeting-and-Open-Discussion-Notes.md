@@ -7,7 +7,7 @@
 ### Agenda: 
 1. Welcome and team (Agi)
 2. Intro to the project (Agi)
-3. Momchil Zhivkov about templates: 
+3. Momchil Zhivkov about templates: <br>
 Templates are reusable code in the context of data jobs. They are intended to solve a common use case among different users. 
 A template is executed through a data job. An example of a common use case is loading data into a data warehouse. 
 
