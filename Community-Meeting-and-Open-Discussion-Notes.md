@@ -1,10 +1,27 @@
-## Next meeting - 24th of August : VDK Templates 
+## Next meeting - 24th of August: VDK Templates 
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NjRvajhwOWg3NHIzNGJiMmNjcmpnYjlrNjRzNjJiYjJjNHNtNGI5amNjc2o4ZDFwY2RobWFkaGg2cyB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
 ### Attendees: 
 - Agita Jaunzeme aka Agi (VDK Community Manager)
 - Michael Gasch
 
-## 20th of July : How to promote an opensource project https://youtu.be/wmdx7ngocr4
+### Agenda: 
+1. Welcome and team (Agi)
+2. Intro to the project (Agi)
+3. Momchil Zhivkov about templates: 
+Templates are reusable code in the context of data jobs. They are intended to solve a common use case among different users. 
+A template is executed through a data job. An example of a common use case is loading data into a data warehouse. 
+
+This presentation will demo:
+-	what is a template
+-	how does it look
+-	the purpose of templates
+-	using and developing templates
+-	our already existing templates that can be reused
+
+4. Duygu about .csv export
+5. Open discussion 
+
+## 20th of July: How to promote an opensource project https://youtu.be/wmdx7ngocr4
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDlhdTJla2pmYW1vdHB2ZG4yOGxuZ3NkbzYgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
 ### Attendees: 
 - Agita Jaunzeme aka Agi (VDK Community Manager)
@@ -15,7 +32,7 @@
 2. Michael Gasch about how to promote an opensource project, tips, and questions
 
 
-## 22nd of June  : Airflow integration https://youtu.be/c3j1aOALjVU
+## 22nd of June: Airflow integration https://youtu.be/c3j1aOALjVU
 11:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGl1NnExZmo1cHI4bjJmcWdvcGFva2lpZTIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
 ### Attendees: 
