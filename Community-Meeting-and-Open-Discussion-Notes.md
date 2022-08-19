@@ -1,7 +1,18 @@
-## Next meeting - 20th of July : How to contribute to opensource
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDlhdTJla2pmYW1vdHB2ZG4yOGxuZ3NkbzYgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
-[LinkedIn event](https://www.linkedin.com/events/vdkcommunity-opensourceandcontr6950459896622407680/comments/)
+## Next meeting - 24th of August : VDk Templates 
+15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NjRvajhwOWg3NHIzNGJiMmNjcmpnYjlrNjRzNjJiYjJjNHNtNGI5amNjc2o4ZDFwY2RobWFkaGg2cyB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
+### Attendees: 
+- Agita Jaunzeme aka Agi (VDK Community Manager)
+- Michael Gasch
 
+## 20th of July : How to promote an opensource project https://youtu.be/wmdx7ngocr4
+15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDlhdTJla2pmYW1vdHB2ZG4yOGxuZ3NkbzYgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
+### Attendees: 
+- Agita Jaunzeme aka Agi (VDK Community Manager)
+- Michael Gasch
+
+### Agenda: 
+1. Welcome and team (Agi)
+2. Michael Gasch about how to promote an opensource project, tips, and questions
 
 
 ## 22nd of June  : Airflow integration https://youtu.be/c3j1aOALjVU
