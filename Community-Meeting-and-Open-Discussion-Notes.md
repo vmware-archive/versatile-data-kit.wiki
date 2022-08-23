@@ -19,7 +19,8 @@ This presentation will demo:
 -	using and developing templates
 -	our already existing templates that can be reused
 
-4. Duygu about .csv export
+4. Duygu about csv-export
+   A new feature was added to the already existing CSV plugin, which allows people to export the result of a SQL query to a CSV file.
 5. Open discussion 
 
 ## 20th of July: How to promote an opensource project https://youtu.be/wmdx7ngocr4
