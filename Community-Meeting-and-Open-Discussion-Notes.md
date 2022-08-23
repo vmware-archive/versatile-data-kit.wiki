@@ -21,7 +21,8 @@ This presentation will demo:
 
 4. Duygu about csv-export
    A new feature was added to the already existing CSV plugin, which allows people to export the result of a SQL query to a CSV file.
-5. Open discussion 
+5. VDK release [v0.6](https://github.com/vmware/versatile-data-kit/releases/tag/v0.6)
+6. Open discussion 
 
 ## 20th of July: How to promote an opensource project https://youtu.be/wmdx7ngocr4
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDlhdTJla2pmYW1vdHB2ZG4yOGxuZ3NkbzYgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
