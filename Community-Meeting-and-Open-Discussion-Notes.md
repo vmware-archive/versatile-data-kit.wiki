@@ -3,6 +3,7 @@
 ### Attendees: 
 - [Agita Jaunzeme](https://www.linkedin.com/in/agita/) aka Agi (VDK Community Manager)
 - [Momchil Zhivkov](https://www.linkedin.com/in/momchil-z-74a609126/)
+- [Duygu Hasan](https://bg.linkedin.com/in/duygu-hasan-2b58a5220)
 
 ### Agenda: 
 1. Welcome and team (Agi)
