@@ -4,6 +4,7 @@
 - [Agita Jaunzeme](https://www.linkedin.com/in/agita/) aka Agi (VDK Community Manager)
 - [Momchil Zhivkov](https://www.linkedin.com/in/momchil-z-74a609126/)
 - [Duygu Hasan](https://bg.linkedin.com/in/duygu-hasan-2b58a5220)
+- [Antoni Ivanov](https://www.linkedin.com/in/antoni-ivanov-919b772b/)
 
 ### Agenda: 
 1. Welcome and team (Agi)
@@ -19,9 +20,9 @@ This presentation will demo:
 -	using and developing templates
 -	our already existing templates that can be reused
 
-4. Duygu about csv-export
+4. Duygu - csv-export <br>
    A new feature was added to the already existing CSV plugin, which allows people to export the result of a SQL query to a CSV file.
-5. VDK release [v0.6](https://github.com/vmware/versatile-data-kit/releases/tag/v0.6)
+5. Toni - VDK release [v0.6](https://github.com/vmware/versatile-data-kit/releases/tag/v0.6)
 6. Open discussion 
 
 ## 20th of July: How to promote an opensource project https://youtu.be/wmdx7ngocr4
