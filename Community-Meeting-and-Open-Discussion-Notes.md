@@ -1,4 +1,6 @@
-## Next meeting - 24th of August: VDK Templates 
+## Next meeting - 
+
+## 24th of August: VDK Templates https://youtu.be/HIRt4bX4ddk
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NjRvajhwOWg3NHIzNGJiMmNjcmpnYjlrNjRzNjJiYjJjNHNtNGI5amNjc2o4ZDFwY2RobWFkaGg2cyB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com) <br>
 ### Attendees: 
 - [Agita Jaunzeme](https://www.linkedin.com/in/agita/) aka Agi (VDK Community Manager)
