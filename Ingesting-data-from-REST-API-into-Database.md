@@ -1,9 +1,9 @@
 ## Overview
 
-In this example we will use the Versatile Data Kit to develop a [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job)
-which [ingests](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90) data from a REST API to a SQLite database.
+In this example, we will use the Versatile Data Kit to develop a [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job)
+which [ingests](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L90) data from a REST API to an SQLite database.
 
-Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
+Before you continue, ensure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
 ## Code
 
@@ -13,7 +13,7 @@ You can follow along and run this example Data Job on your machine to get first-
 
 ## Database
 
-We will be using a temporary SQLite database, which will be created for us automatically.
+We will be using a temporary SQLite database, which will be created for us **automatically**.
 
 ## Configuration
 
@@ -30,9 +30,9 @@ export VDK_DB_DEFAULT_TYPE=SQLITE
 export VDK_INGEST_METHOD_DEFAULT=SQLITE
 ```
 
-**Note:** if you want to ingest data into another target (another database for example - Postgres, Trino), install the appropriate plugin using `pip install vdk-plugin-name` and change VDK_INGEST_METHOD_DEFAULT. See a list of plugins [here](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-DB-into-Database) 
+**Note:** if you want to ingest data into another target (another database, for example - Postgres, Trino), install the appropriate plugin using `pip install vdk-plugin-name` and change VDK_INGEST_METHOD_DEFAULT. See a list of plugins [here](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-DB-into-Database) 
 
-To see all possible configuration options use command `vdk config-help`
+To see all possible configuration options, use the command `vdk config-help`
 
 ## Data Job
 
@@ -44,13 +44,13 @@ ingest-from-rest-api-example-job/
 ├── 20_create_table.sql
 ├── 30_rest_ingest.py
 ```
-Note that the name of a Data Job is defined by the name of the directory its steps are contained in.
+Keep in mind that the Data Job name is the same as the directory that contains the steps of the job.
 
 The purpose of our Data Job `ingest-from-rest-api-example-job` is to make a GET request to a REST API, and then ingest the returned JSON
 to the target database.
 
-Our Data Job consists of two SQL steps and one Python step. Note that VDK allows us the mix Python and SQL steps in whatever order we would prefer.
-The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
+Our Data Job consists of two SQL steps and one Python step. Note that VDK enables us to combine Python and SQL steps in any preferred order.
+Since steps are executed in alphabetical order, it is a good practice to prefix the step titles with numbers. This makes the sequence of the steps clear to Versatile Data Kit and other users who may browse through the Data Job.
 
 <details>
 <summary>10_delete_table.sql</summary>
@@ -83,8 +83,8 @@ def run(job_input):
 </details>
 
 - The first step deletes the new table if it exists. This query only serves to make the Data Job repeatable;
-- The second step creates the table we will be inserting data into;
-- The third step requests the payload from the specified REST API, and the ingests it into the destination_table in the target database.
+- The second step creates the table that will be used to store the data;
+- The third step requests the payload from the specified REST API and ingests it into the destination_table in the target database.
 <details>
 <summary>Sample json</summary>
 <pre>
@@ -97,7 +97,7 @@ completed: false
 </pre>
 </details>
 
-To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
+To run the Data Job, we navigate to the parent directory of the Job and run the following command from a terminal:
 ```sh
 vdk run ingest-from-rest-api-example-job/
 ```
