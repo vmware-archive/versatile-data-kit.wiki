@@ -1,5 +1,5 @@
 
-VDK helps you with developing, testing and debugging [[Data Jobs|dictionary#data-job]] on your local PC/laptop.
+VDK helps you develop, test, and debug [[Data Jobs|dictionary#data-job]] on your local PC/laptop.
 
 The purpose of this page is to go over the anatomy of a Data Job and walk you through a simple Hello World example.
 
@@ -16,7 +16,7 @@ See the [[Installation page|installation#install-sdk]] for more details.
 
 ## Familiarize with vdk 
 
-VDK has a very good help. See list of all commands with: 
+VDK has very good help. See the list of all commands with: 
 ```bash
 vdk --help
 ```
@@ -27,7 +27,7 @@ vdk [command-name] --help
 ```
 
 ## Develop your first Data Job
-In this section we will run a simple [[Data Job|dictionary#data-job]] with [[VDK|dictionary#vdk]] and then we will see the results of that run.
+In this section, we will run a simple [[Data Job|dictionary#data-job]] with [[VDK|dictionary#vdk]], and then we'll see the results of the run.
 
 ### Create Data Job
 
@@ -36,23 +36,23 @@ vdk create -n hello-world -t my-team
 ```
 This will create a data job locally. See `vdk create --help` for details on what each argument does.
 
-If you have Control Service installed it will also register/create it in the cloud. But let's leave this part for [later](https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution).
+If you have Control Service installed, it will also register/create it in the cloud. But let's leave this part for [later](https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution).
 
 You will see that the Data Job was created with some sample files with instructions. 
 Feel free to browse the sample files to learn more.
 
 ### Data Job files
 
-> _Data Job directory can contain any files, however, there are some files that are treated in a specific way:_
+> _Data Job directory can contain any files, however, some files are treated in a specific way:_
 > 
 > * **SQL files (.sql)** - called SQL steps - are directly executed as queries against a database.
 > * **Python files (.py)** - called Python steps - are python scripts that define a run function that takes as an argument the job_input object.
-> * **config.ini** is needed in order to schedule a job.
+> * **config.ini** is needed to schedule a job.
 > * **requirements.txt** is needed when your Python steps use external python libraries.
  
 ### Edit Data Job
 
-Now we will change the data job so that it prints "hello world" only. 
+Now we will change the data job to print "hello world" only. 
 The new file structure will be like this: 
 
 ```
@@ -69,17 +69,17 @@ The name of the Data Job is defined by the name of the directory. In this case, 
 > _Why is the name of this Python step prefixed with 10?_
 > 
 > VDK supports having many Python and/or SQL steps in a single Data Job. Steps are executed in ascending alphabetical order based on file names.<br>
-> Prefixing file names with numbers, makes it easy to have meaningful names while maintaining steps execution order.
+> Prefixing file names with numbers makes it easy to have meaningful names while maintaining steps execution order.
 
-Delete the sample files created by previous step and create single file 10_hello_world.py with the following content: 
+Delete the sample files created by the previous step and create a single file, 10_hello_world.py, with the following content: 
 ```python
 def run(job_input):
     print("\n", "HELLO WORLD", "\n")
 ```
 
-A function named `run` is required in order for a python script to be recognized as a Data Job Python step.
+A function named `run` is required for a python script to be recognized as a Data Job Python step.
 
-VDK provides to every python step an object - job_input - that has methods for:
+VDK provides an object to every python step - job_input - that has methods for:
 
 - executing queries against a database;
 - ingesting data into a database;
@@ -97,8 +97,6 @@ vdk run <path to Data Job directory>
 ```
 
 3. Upon successful execution of a Data Job, you will see these logs in the console:
-
-
 
 <details>
 <summary><i>Hello World Job logs</i></summary>
@@ -146,9 +144,9 @@ HELLO WORLD
 </pre>
 </details>
 
-### What is next ? 
+### What's next? 
 
-You have created your first data job. You now know what a data job is. What is the structure of a data job and how to run a data job.
+You have created your first data job. You now know what a data job is. What is the structure of a data job, and how to run a data job.
 
 Now you can jump on more interesting examples like 
 * [Ingest data into a local database using REST API](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database)
