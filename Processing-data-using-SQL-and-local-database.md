@@ -1,14 +1,14 @@
 ## Overview
 
-In this example we will use the Versatile Data Kit to develop a processing [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). This job will read data from a local SQLite database, process it and write the result to the same database.
+In this example we will use the Versatile Data Kit to develop a processing [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). This job will read data from a local SQLite database, process it, and write the result to the same database.
 
-Before you continue, make sure you are familiar with the [[Getting Started|getting started]] section of the wiki.
+Before you continue, ensure you are familiar with the [[Getting Started|getting started]] section of the wiki.
 
 ## Code
 
 The relevant Data Job code is available [here](https://github.com/vmware/versatile-data-kit/tree/main/examples/sqlite-processing-example).
 
-You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs; alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
+You can follow along and run this example Data Job on your machine to get first-hand experience working with Data Jobs. Alternatively, you can use the available code as a template and extend it to make a Data Job that fits your use case more closely.
 
 ## Database
 
@@ -18,11 +18,11 @@ curl https://www.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip >> ch
 unzip chinook.zip
 rm -r chinook.zip
 ```
-You should now find a `chinook.db` file in the same directory that you downloaded the original zip file in.
+'chinook.db' should now be located in the same directory where the original zip file was downloaded.
 
-Alternatively, Windows users can download the zip file through the provided link, and extract it in a convenient location.
+Alternatively, Windows users can download the zip file through the provided link and extract it in a convenient location.
 
-**NB: After downloading and extracting the `chinook.db` file, place it in your local directory (the Data Job parent directory), as otherwise the sqlite3 module will create a new file named `chinook.db` and display an error stating that it cannot find the necessary table in it.**
+**NB: Place the "chinook.db" file in your local directory (the Data Job parent directory) after downloading and extracting it. If you don't, the sqlite3 module will generate a new file with the same name and display an error message saying that it cannot find the required table.**
 
 ## Configuration
 
@@ -33,7 +33,7 @@ pip install quickstart-vdk
 Note that Versatile Data Kit requires Python 3.7+.
 See the [[Installation page|installation#install-sdk]] for more details.
 
-Your instance of Versatile Data Kit is pre-configured to connect to a SQLite database. We must, however, declare the path of the database we just downloaded as an environment variable.
+Your instance of Versatile Data Kit is pre-configured to connect to an SQLite database. The path to the database we just downloaded must be declared as an environment variable.
 ```sh
 export VDK_SQLITE_FILE=chinook.db
 ```
@@ -48,11 +48,12 @@ sqlite-example-job/
 ├── 20_create_table.sql
 ├── 30_do_processing.sql
 ```
-Note that the name of a Data Job is defined by the name of the directory in which its steps are contained.
+Note that the Data Job name is the same as the directory that contains the steps of the job.
 
 The purpose of our Data Job `sqlite-example-job` is to extract the EmployeeId and names of employees who work with customers, and the number of customers they work with, and insert them into a newly-created table called `customer_count_per_employee`.
 
-Our Data Job consists of three SQL steps. The reason the step names are prefixed by numbers is that steps are executed in alphabetical order, so it is a good practice to prefix the steps with numbers, which makes their order clear both to Versatile Data Kit and to other users who might read through the Data Job.
+Our Data Job consists of three SQL steps. Since steps are executed in alphabetical order, it is a good practice to prefix the step titles with numbers. This makes the sequence of the steps clear to the Versatile Data Kit and other users who may browse through the Data Job.
+
 
 Click on each filename to expand the contents of the file.
 <details>
@@ -81,10 +82,10 @@ GROUP BY SupportRepId;
 
 Each SQL step is a separate query:
 - The first step deletes the new table if it exists. This query only serves to make the Data Job repeatable;
-- The second step creates the table we will be inserting data into;
+- The second step creates the table we will be inserting data;
 - The third step performs the described processing and inserts the new data into the `customer_count_per_employee` table.
 
-All three of these files must be located in the same `/sqlite-example-job/` directory.
+All three files must be located in the same `/sqlite-example-job/` directory.
 
 To run the Data Job, we navigate to the parent directory of the Job, and run the following command from a terminal:
 ```sh
