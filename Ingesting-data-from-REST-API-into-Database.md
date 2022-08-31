@@ -44,7 +44,7 @@ ingest-from-rest-api-example-job/
 ├── 20_create_table.sql
 ├── 30_rest_ingest.py
 ```
-Keep in mind that the Data Job name is the same as the directory that contains the steps of the job.
+Note that the Data Job name is the same as the directory that contains the steps of the job.
 
 The purpose of our Data Job `ingest-from-rest-api-example-job` is to make a GET request to a REST API, and then ingest the returned JSON
 to the target database.
