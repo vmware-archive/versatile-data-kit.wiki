@@ -11,7 +11,7 @@ Welcome to the Versatile Data Kit community page where you can find:
 * Events
 
 ### Next Community Meeting:
-22nd of June 11:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGl1NnExZmo1cHI4bjJmcWdvcGFva2lpZTIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
+28th of September 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NHZjcGNwbGJkMWZ1ZjhsZTBpZzBiaHM1ZXIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
 #### How to submit a link to this page
 
@@ -31,6 +31,7 @@ Or [Community Meeting YouTube Playlist](https://youtube.com/playlist?list=PL7TEE
 | [Data Transformation with Versatile Data Kit](https://www.youtube.com/watch?v=2F6_REtupgA) | [Gabriel Georgiev](https://github.com/gageorgiev) | 16-December-2021 |
 | [Data Ingestion with Versatile Data Kit](https://www.youtube.com/watch?v=JRV_5cxVQDU) | [Gabriel Georgiev](https://github.com/gageorgiev) | 09-December-2021 |
 | [Versatile Data Kit Introduction](https://www.youtube.com/watch?v=457S98K6i60) | [Dimira Petrova](https://github.com/dimirapetrova) | 02-December-2021 |
+| [Incremental Ingestion with Versatile Data Kit](https://youtu.be/0ZmDz23BLMY) | [Desislava Borrisova] | 14-Septembeer-2022 |
 
 For all youtube videos visit the [Versatile Data Kit channel](https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q)
 
