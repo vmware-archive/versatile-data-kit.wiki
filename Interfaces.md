@@ -20,7 +20,7 @@
 <!--  Generated using http://ecotrust-canada.github.io/markdown-toc
 -->
 
-Versatile Data Kit provides the following features to enable building data pipelines:
+Versatile Data Kit provides the following interfaces to enable building data pipelines:
 
 
 ### Data Jobs development Kit (VDK)
@@ -30,7 +30,7 @@ It comes with common functionality for data ingestion and processing like:
 
 #### Data Jobs
 
-Data Jobs are the central feature around which all others go around. It represents single unit of work - it can be a project (job can have many files) or a single SQL query. This is where the main business logic is being written. They provide ability to write SQL only transformation or complex python steps and run them both locally and in cloud.
+Data Jobs are the central interface around which all others go around. It represents single unit of work - it can be a project (job can have many files) or a single SQL query. This is where the main business logic is being written. They provide ability to write SQL only transformation or complex python steps and run them both locally and in cloud.
 
 #### CLI for running and developing data jobs 
 
