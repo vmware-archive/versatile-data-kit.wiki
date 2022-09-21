@@ -33,9 +33,9 @@ Check out more interesting [[examples]].
 
 See the [[Installation]] for more details.
 
-# Features
+# Interfaces
 
-See [[Versatile Data Kit features|features]] for a list of features.
+See [[Versatile Data Kit interfaces|interfaces]] for a list of interfaces.
  
 # User Guide 
 
