@@ -14,7 +14,8 @@
   * [GraphQL Jobs Query API](#graphql-jobs-query-api)
   * [Teams support](#teams-support)
   * [SSO support](#sso-support)
-  * [Access Control and auditing capabilities](#access-control-and-auditing-capabilities)
+  * [Access Control](#access-control)
+  * [Auditing](#auditing)
   * [Monitoring metrics](#monitoring-metrics)
 
 <!--  Generated using http://ecotrust-canada.github.io/markdown-toc
@@ -161,10 +162,15 @@ It support Oauth2 based authorization of all operations enabling easy to integra
 
 See more in [security section of Control Service Helm chart](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L280)
 
-#### Access Control and auditing capabilities
+#### Access Control
 
-Access Control Webhooks enable to create custom rules for who is allowed to do what operations in the Control Service
-One can also subscribe for webhooks for all operations executed by Control Service
+Access control can be configured using Oauth2-based on claim values. See more in the [helm chart configuration](https://github.com/vmware/versatile-data-kit/blob/c2565b4975818f2cf62f3dfb356feb7d229ad24d/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L395)
+
+For more complex use cases Access Control Webhooks enable the creation of custom rules for who is allowed to do what operations in the Control Service. See more in [Authorization webhook configuration](https://github.com/vmware/versatile-data-kit/blob/c2565b4975818f2cf62f3dfb356feb7d229ad24d/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L391)
+
+
+#### Auditing
+One can subscribe for webhooks for all operations executed by Control Service
 
 See more in [Webhooks configuration](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L226)
 
