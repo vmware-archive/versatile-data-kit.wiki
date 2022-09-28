@@ -37,15 +37,15 @@ I think the difference is felt in the readability of the message
 So, for this catchphrase it would be nice to come up with something that is #uniquevalue
 
 ### Ideas: 
-Building and Managing Data Pipelines with SQL or Python
-Data Pipelines covering full DataOps lifecycle 
+* Building and Managing Data Pipelines with SQL or Python
+* Data Pipelines covering full DataOps lifecycle 
+* Building and managing your data pipelines with python or SQL in the cloud (or Kubernetes)
 
 (because SQL or python is maybe not our unique value prop)
-Building and managing your data pipelines with python or SQL in the cloud (or Kubernetes)
 
 Questions: 
-Add cloud or Kubernetes 
-Data Pipelines OR DataOps pipelines 
+Add cloud or Kubernetes ?
+Data Pipelines OR DataOps pipelines ?
 
 
 ## 24th of August: VDK Templates https://youtu.be/HIRt4bX4ddk
