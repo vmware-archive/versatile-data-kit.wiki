@@ -43,9 +43,9 @@ So, for this catchphrase it would be nice to come up with something that is #uni
 
 (because SQL or python is maybe not our unique value prop)
 
-Questions: 
-Add cloud or Kubernetes ?
-Data Pipelines OR DataOps pipelines ?
+### Questions: 
+* Add cloud or Kubernetes ?
+* Data Pipelines OR DataOps pipelines ?
 
 
 ## 24th of August: VDK Templates https://youtu.be/HIRt4bX4ddk
