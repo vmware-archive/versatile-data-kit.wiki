@@ -47,6 +47,10 @@ So, for this catchphrase it would be nice to come up with something that is #uni
 * Add cloud or Kubernetes ?
 * Data Pipelines OR DataOps pipelines ?
 
+### Helpful questions:
+* What do you think is the unique value of VDK 
+* How would you google to find this framework? (if you don't know it exists)
+
 
 ## 24th of August: VDK Templates https://youtu.be/HIRt4bX4ddk
 
