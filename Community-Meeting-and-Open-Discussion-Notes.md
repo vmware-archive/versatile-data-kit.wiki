@@ -16,7 +16,7 @@ VDK catchphrase (also anchor text):
 2. clear
 3. short and sweet
 
-Examples: 
+### Examples: 
 
 A high-performance observability data pipeline.
 Declarative continuous deployment for Kubernetes.
@@ -36,7 +36,7 @@ Airbyte is an open-source EL(T) platform that helps you replicate your data in y
 I think the difference is felt in the readability of the message
 So, for this catchphrase it would be nice to come up with something that is # unique value
 
-Ideas: 
+### Ideas: 
 Building and Managing Data Pipelines with SQL or Python
 Data Pipelines covering full DataOps lifecycle 
 
