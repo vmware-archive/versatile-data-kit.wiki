@@ -39,7 +39,7 @@ So, for this catchphrase it would be nice to come up with something that is #uni
 ### Ideas: 
 * Building and Managing Data Pipelines with SQL or Python
 * Data Pipelines covering full DataOps lifecycle 
-* Building and managing your data pipelines with python or SQL in the cloud (or Kubernetes)
+* Building and managing your data pipelines with python or SQL on the cloud (or Kubernetes)
 
 (because SQL or python is maybe not our unique value prop)
 
