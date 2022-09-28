@@ -64,6 +64,8 @@ A bit more abstract and unclear ideas:
 
 "VDK I think rather  has a lot of possibilities in the “T” part - templates (kimball or generic), managed connection plugins enable quality, lineage (when implemented). And also in the abstracting DevOps part - though we need to do more around testing."
 
+Action items: create a form where we can rank the catchphrase 
+
 
 ## 24th of August: VDK Templates https://youtu.be/HIRt4bX4ddk
 
