@@ -1,6 +1,53 @@
 ## Next meeting - 28th of September: Creating First Data Job 
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NHZjcGNwbGJkMWZ1ZjhsZTBpZzBiaHM1ZXIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
+### Agenda: 
+1. Welcome and intro, if you are new to VDK I encourage you to say hi :) 
+2. Quick intro to the project (Agi)
+3. Release announcement (Antoni) 
+4. GitHub Star History example demo (Agi)
+5. Discussion topics: 
+ - Two PR reviewers 
+ - VDK catchphrase
+
+VDK catchphrase (also anchor text): 
+
+1. unique value
+2. clear
+3. short and sweet
+
+Examples: 
+
+A high-performance observability data pipeline.
+Declarative continuous deployment for Kubernetes.
+The easiest way to coordinate your dataflow
+A cloud-native Pipeline resource.
+Always know what to expect from your data.
+Data-Centric Pipelines and Data Versioning
+An orchestration platform for the development, production, and observation of data assets.
+Build powerful pipelines in any programming language.
+Build data pipelines, the easy way
+Machine Learning Pipelines for Kubeflow
+
+
+I have included data pipelines and other tools that have more than 2000 stars only Airbyte has a longer message:
+Airbyte is an open-source EL(T) platform that helps you replicate your data in your warehouses, lakes and databases.
+
+I think the difference is felt in the readability of the message
+So, for this catchphrase it would be nice to come up with something that is # unique value
+
+Ideas: 
+Building and Managing Data Pipelines with SQL or Python
+Data Pipelines covering full DataOps lifecycle 
+
+(because SQL or python is maybe not our unique value prop)
+Building and managing your data pipelines with python or SQL in the cloud (or Kubernetes)
+
+Questions: 
+Add cloud or Kubernetes 
+Data Pipelines OR DataOps pipelines 
+
+
 ## 24th of August: VDK Templates https://youtu.be/HIRt4bX4ddk
 
 ### Attendees: 
