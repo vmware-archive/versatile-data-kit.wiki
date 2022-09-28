@@ -51,6 +51,8 @@ So, for this catchphrase it would be nice to come up with something that is #uni
 * What do you think is the unique value of VDK 
 * How would you google to find this framework? (if you don't know it exists)
 
+"VDK I think rather  has a lot of possibilities in the “T” part - templates (kimball or generic), managed connection plugins enable quality, lineage (when implemented). And also in the abstracting DevOps part - though we need to do more around testing."
+
 
 ## 24th of August: VDK Templates https://youtu.be/HIRt4bX4ddk
 
