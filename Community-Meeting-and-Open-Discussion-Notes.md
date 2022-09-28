@@ -45,6 +45,7 @@ So, for this catchphrase it would be nice to come up with something that is #uni
 * Develop, run and manage your data pipelines on the cloud
 * Automate and abstract the Data and DevOps cycle
 * Automate and abstract the Data Journey and the DevOps cycle
+* Orchestrate 
 
 
 A bit more abstract and unclear ideas: 
