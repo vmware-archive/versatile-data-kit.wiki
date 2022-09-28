@@ -41,6 +41,7 @@ So, for this catchphrase it would be nice to come up with something that is #uni
 * Data Pipelines covering full DataOps lifecycle 
 * Building and managing your data pipelines with python or SQL on the cloud (or Kubernetes)
 * Build, run and manage your data jobs 
+* Build, run and manage your data pipelines 
 * Automate and abstract the Data and DevOps cycle
 * Automate and abstract the Data Journey and the DevOps cycle
 
