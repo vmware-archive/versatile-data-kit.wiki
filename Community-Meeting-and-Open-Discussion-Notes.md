@@ -18,23 +18,23 @@ VDK catchphrase (also anchor text):
 
 ### Examples: 
 
-A high-performance observability data pipeline.
-Declarative continuous deployment for Kubernetes.
-The easiest way to coordinate your dataflow
-A cloud-native Pipeline resource.
-Always know what to expect from your data.
-Data-Centric Pipelines and Data Versioning
-An orchestration platform for the development, production, and observation of data assets.
-Build powerful pipelines in any programming language.
-Build data pipelines, the easy way
-Machine Learning Pipelines for Kubeflow
+* A high-performance observability data pipeline.
+* Declarative continuous deployment for Kubernetes.
+* The easiest way to coordinate your dataflow
+* A cloud-native Pipeline resource.
+* Always know what to expect from your data.
+* Data-Centric Pipelines and Data Versioning
+* An orchestration platform for the development, production, and observation of data assets.
+* Build powerful pipelines in any programming language.
+* Build data pipelines, the easy way
+* Machine Learning Pipelines for Kubeflow
 
 
 I have included data pipelines and other tools that have more than 2000 stars only Airbyte has a longer message:
-Airbyte is an open-source EL(T) platform that helps you replicate your data in your warehouses, lakes and databases.
+* Airbyte is an open-source EL(T) platform that helps you replicate your data in your warehouses, lakes and databases.
 
 I think the difference is felt in the readability of the message
-So, for this catchphrase it would be nice to come up with something that is # unique value
+So, for this catchphrase it would be nice to come up with something that is #uniquevalue
 
 ### Ideas: 
 Building and Managing Data Pipelines with SQL or Python
