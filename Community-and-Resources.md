@@ -71,3 +71,14 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 | [OpenFest Sofia 2022](https://www.openfest.org/) | [Close the Gap between Proof-of-Concept & Data Science Product](https://www.openfest.org/2022/en/full-schedule/#lecture-689) | [Antoni Ivanov](https://github.com/tozka) | Sofia, Bulgaria | 15-October-2022 
 | [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) | Belgrade, Serbia | 14-November-2022
 
+### Upcoming Blogs
+
+[Back to top](#versatile-data-kit-community)
+
+| Title / Topic | Author | Platform | Date |
+|-------------------------------|--------------------------------------|--------------|----------|
+| VDK and Airflow Comparison | Gabriel Georgiev | meduim.com | 12-September-2022
+| How to write a custom Plugin with VDK | Angelica Lo Duca | towardsdatascience.com | 19-September-2022
+| VDK and DBT comparison | Desislava Borisova  | medium.com | 26-September-2022
+
+
