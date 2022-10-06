@@ -57,6 +57,7 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
+| [MLOps meetup](https://www.meetup.com/lisbon-mlops-community/events/287986735/) | Applying DevOps Practices in Data and ML Engineering | [Antoni Ivanov](https://github.com/tozka) | Online | 5-September-2022
 | [SCaLE](https://www.socallinuxexpo.org/scale/19x/presentations/devops-data-service) | [DevOps for Data as a Service](https://www.youtube.com/watch?v=5q7m21tfBk8&t=8881s) | [Antoni Ivanov](https://github.com/tozka) | Los Angeles, USA | 30-July-2022
 | [Marquez Community Meeting](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481442#MarquezCommunityMeetings&Calendar-May26,2022) | [Integration between Marquez and VDK](https://youtu.be/SH1GhHa_9iE?t=1332) | [Antoni Ivanov](https://github.com/tozka) | Online | 26-May-2022
 | [AMLD](https://appliedmldays.org/) | [Close the Gap between Proof-of-Concept & Data Science Product Workshop](https://appliedmldays.org/events/amld-epfl-2022/workshops/close-the-gap-between-proof-of-concept-and-data-science-product) | [Dimira Petrova](https://github.com/dimirapetrova) | Lausanne, Switzerland | 26-March-2022
@@ -67,7 +68,6 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| [MLOps meetup](https://www.meetup.com/lisbon-mlops-community/events/287986735/) | Applying DevOps Practices in Data and ML Engineering | [Antoni Ivanov](https://github.com/tozka) | Online | 5-September-2022
 | [OpenFest Sofia 2022](https://www.openfest.org/) | [Close the Gap between Proof-of-Concept & Data Science Product](https://www.openfest.org/2022/en/full-schedule/#lecture-689) | [Antoni Ivanov](https://github.com/tozka) | Sofia, Bulgaria | 15-October-2022 
 | [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) | Belgrade, Serbia | 14-November-2022
 
