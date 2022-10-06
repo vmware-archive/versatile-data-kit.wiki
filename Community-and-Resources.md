@@ -77,8 +77,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Title / Topic | Author | Platform | Date |
 |-------------------------------|--------------------------------------|--------------|----------|
-| VDK and Airflow Comparison | Gabriel Georgiev | meduim.com | 12-September-2022
-| How to write a custom Plugin with VDK | Angelica Lo Duca | towardsdatascience.com | 19-September-2022
-| VDK and DBT comparison | Desislava Borisova  | medium.com | 26-September-2022
+| VDK and Airflow Comparison | Gabriel Georgiev | medium.com | 
+| How to write a custom Plugin with VDK | Angelica Lo Duca | towardsdatascience.com | 
+| VDK and DBT comparison | Desislava Borisova  | medium.com | 
 
 
