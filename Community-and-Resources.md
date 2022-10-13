@@ -42,6 +42,7 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Blog/repo name and description                                          | Author       | Site     | Date        |
 |-------------------------------------------------------------------------|--------------|----------|-------------|
+| [How to Create a Data Formatting Plugin in VDK](https://towardsdatascience.com/how-to-create-a-data-formatting-plugin-in-vdk-dc5f1c7d206d) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com/versatile-data-kit | 13-September-2022 |
 | [Handling Missing Values in Versatile Data Kit](https://medium.com/towards-data-science/handling-missing-values-in-versatile-data-kit-bb4f2a907b9c) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com/versatile-data-kit | 31-August-2022 |
 | [Integrating Apache Airflow with Versatile Data Kit](https://medium.com/versatile-data-kit/integrating-apache-airflow-with-versatile-data-kit-41de65a354a2) | [Gabriel Georgiev](https://medium.com/@gabrielgeorgiev1998) | medium.com/versatile-data-kit | 15-July-2022 |
 | [How to Build a Web App with Data Ingested through Versatile Data Kit](https://towardsdatascience.com/how-to-build-a-web-app-with-data-ingested-through-versatile-data-kit-ddae43b5f62d) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 23-May-2022 |
@@ -78,7 +79,6 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 | Title / Topic | Author | Platform | Date |
 |-------------------------------|--------------------------------------|--------------|----------|
 | VDK and Airflow Comparison | Gabriel Georgiev | medium.com | 
-| How to write a custom Plugin with VDK | Angelica Lo Duca | towardsdatascience.com | 
 | VDK and DBT comparison | Desislava Borisova  | medium.com | 
 
 
