@@ -75,11 +75,11 @@ Make sure you follow [Error handling format](https://github.com/vmware/versatile
 
 ## README files
 
-Each VDK [project](https://github.com/vmware/versatile-data-kit/tree/main/projects) or [plugin](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins) has a README file that resides in its root folder and is named README.md.
+Each VDK [project](https://github.com/vmware/versatile-data-kit/tree/main/projects) or [plugin](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins) has a README file that resides in its root folder and is named README.md. Each independentally releasable sub-component (e.g plugin, job-builder, job-base image) must have a README file as well.
 
 A README file is written in [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
-A README file of a project or a plugin should contain (whichever applicable):
+A README file of a project or a plugin should contain (whichever is applicable):
 
 - what the project is about (e.g. its purpose);
 - how to install the project (e.g. how to install its dependencies);
