@@ -82,7 +82,7 @@ A README file is written in [Markdown](https://docs.github.com/en/get-started/wr
 A README file of a project or a plugin should contain (whichever is applicable):
 
 - what the project is about (e.g. its purpose);
-- how to install the project (e.g. how to install its dependencies);
+- how to install the project (e.g. how to install and configure its dependencies);
 - how to configure the project (e.g. where the configuration file resides, and what each configuration property means);
 - how to build the project (e.g. how to compile its source code);
 - how to use it (e.g. what command to execute and examples).
