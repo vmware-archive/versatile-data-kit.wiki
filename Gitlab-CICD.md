@@ -28,11 +28,16 @@ export AWS_ACCESS_KEY_ID=..
 export AWS_SECRET_ACCESS_KEY=..
 ```
 
+## API Gateway
+
+The API is deployed behind API Gateway at https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui.html 
+
+Configuration https://us-west-1.console.aws.amazon.com/apigateway/main/api-detail?api=iaclqhm5xk&integration=qbji9io&region=us-west-1&routes=taal8qu&stage=$default . Only limited people have access to make changes. Open a GitHub issue if you need something changed. 
+
 # Variables 
 
-The following variables are used by the CICD. 
+The CICD uses the following variables. 
 Those are injected as environment variables in Gitlab CI. Actual values can be seen in CICD -> Variables of the Gitlab project.
-
 
 ## Build and release related variables
 <sub>Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)</sub>
@@ -63,6 +68,6 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 | CICD_GIT_USER | User used to authenticate against CICD git | versatile-data-kit-dev |
 | CICD_GIT_PASSWORD | User password used to authenticate against cicd git |  |
 | VDK_API_TOKEN | OAuth2 (CSP) API token used to authenticate against Control Service API |  |
-| VDK_CONTROL_SERVICE_REST_API_URL | Control Service API URI deployed in demo/cicd environment | http://ac6502b637b6641b9bbb6ca95c2df190-1965366291.us-west-1.elb.amazonaws.com:8092  |
+| VDK_CONTROL_SERVICE_REST_API_URL | Control Service API URI deployed in demo/cicd environment | https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui.html#  |
 | CICD_VDK_TRINO_HOST | Trino database hostname deployed in our demo/cicd env ; use kubectl port-forward service/test-trino 8080:8080 to access locally | test-trino |
 | CICD_VDK_TRINO_PORT | Trino database port on which is deployed in our demo/cicd env | 8080 |
