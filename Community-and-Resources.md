@@ -42,6 +42,7 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Blog/repo name and description                                          | Author       | Site     | Date        |
 |-------------------------------------------------------------------------|--------------|----------|-------------|
+| [Versatile Data Kit data engineering framework for dbt users](https://medium.com/versatile-data-kit/versatile-data-kit-data-engineering-framework-for-dbt-users-46df614e7dcb) | [Desislava Borisova](https://www.linkedin.com/in/desislava-valkova/) | medium.com | 24-October-2022 |
 | [How to Create a Data Formatting Plugin in VDK](https://towardsdatascience.com/how-to-create-a-data-formatting-plugin-in-vdk-dc5f1c7d206d) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com/versatile-data-kit | 13-October-2022 |
 | [Handling Missing Values in Versatile Data Kit](https://medium.com/towards-data-science/handling-missing-values-in-versatile-data-kit-bb4f2a907b9c) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com/versatile-data-kit | 31-August-2022 |
 | [Integrating Apache Airflow with Versatile Data Kit](https://medium.com/versatile-data-kit/integrating-apache-airflow-with-versatile-data-kit-41de65a354a2) | [Gabriel Georgiev](https://medium.com/@gabrielgeorgiev1998) | medium.com/versatile-data-kit | 15-July-2022 |
@@ -58,6 +59,7 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
+| [OpenFest Sofia 2022](https://www.openfest.org/) | [Close the Gap between Proof-of-Concept & Data Science Product](https://www.openfest.org/2022/en/full-schedule/#lecture-689) | [Antoni Ivanov](https://github.com/tozka) | Sofia, Bulgaria | 15-October-2022 
 | [MLOps meetup](https://www.meetup.com/lisbon-mlops-community/events/287986735/) | Applying DevOps Practices in Data and ML Engineering | [Antoni Ivanov](https://github.com/tozka) | Online | 5-September-2022
 | [SCaLE](https://www.socallinuxexpo.org/scale/19x/presentations/devops-data-service) | [DevOps for Data as a Service](https://www.youtube.com/watch?v=5q7m21tfBk8&t=8881s) | [Antoni Ivanov](https://github.com/tozka) | Los Angeles, USA | 30-July-2022
 | [Marquez Community Meeting](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481442#MarquezCommunityMeetings&Calendar-May26,2022) | [Integration between Marquez and VDK](https://youtu.be/SH1GhHa_9iE?t=1332) | [Antoni Ivanov](https://github.com/tozka) | Online | 26-May-2022
@@ -69,7 +71,6 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| [OpenFest Sofia 2022](https://www.openfest.org/) | [Close the Gap between Proof-of-Concept & Data Science Product](https://www.openfest.org/2022/en/full-schedule/#lecture-689) | [Antoni Ivanov](https://github.com/tozka) | Sofia, Bulgaria | 15-October-2022 
 | [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) | Belgrade, Serbia | 14-November-2022
 
 ### Upcoming Blogs
@@ -79,6 +80,6 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 | Title / Topic | Author | Platform | Date |
 |-------------------------------|--------------------------------------|--------------|----------|
 | VDK and Airflow Comparison | Gabriel Georgiev | medium.com | 
-| VDK and DBT comparison | Desislava Borisova  | medium.com | 
+
 
 
