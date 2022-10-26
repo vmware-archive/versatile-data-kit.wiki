@@ -2,10 +2,10 @@
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjEwMjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 ### Agenda
 1. Welcome and intro - Agi
-2. Hackathon. We've applied for the Borathon, and we'll demo what we did there! - Antoni
-3. Demo of a new feature that allows skipping the remaining steps of a data job execution via the job input object - Momchil
-4. Our plan is to build connectors as a plugin that will provide connectivity to a DB or other data sources
-5. Release - Antoni
+2. Release - Antoni
+3. Hackathon. We've applied for the Borathon, and we'll demo what we did there! - Antoni
+4. Demo of a new feature that allows skipping the remaining steps of a data job execution via the job input object - Momchil
+5. Latest articles about VDK
 
 
 ## 28th of September: Creating First Data Job 
