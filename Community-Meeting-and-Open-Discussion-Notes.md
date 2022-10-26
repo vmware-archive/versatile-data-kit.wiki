@@ -1,4 +1,9 @@
 ## Next meeting - 26th of October
+### Agenda
+1. Hackathon. We've applied for the Borathon, and we'll demo what we did there!
+2. Demo of a new feature that allows skipping the remaining steps of a data job execution via the job input object.
+3. Our plan is to build connectors as a plugin that will provide connectivity to a DB or other data sources.
+4. Release.
 
 
 ## 28th of September: Creating First Data Job 
