@@ -3,9 +3,9 @@
 ### Agenda
 1. Welcome and intro - Agi
 2. Hackathon. We've applied for the Borathon, and we'll demo what we did there! - Gabriel
-3. Demo of a new feature that allows skipping the remaining steps of a data job execution via the job input object. - Momchil
-4. Our plan is to build connectors as a plugin that will provide connectivity to a DB or other data sources.
-5. Release. - Antoni
+3. Demo of a new feature that allows skipping the remaining steps of a data job execution via the job input object - Momchil
+4. Our plan is to build connectors as a plugin that will provide connectivity to a DB or other data sources
+5. Release - Antoni
 
 
 ## 28th of September: Creating First Data Job 
