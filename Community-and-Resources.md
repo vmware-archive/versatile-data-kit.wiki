@@ -72,6 +72,7 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
+| [DSC Europe 2022](https://datasciconference.com/) | Integrating with pep249  |  [Victor Mishovski](https://github.com/tozka) | Belgrade, Serbia | 15-November-2022 12.00
 | [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | Belgrade, Serbia | 18-November-2022 12:30
 
 ### Upcoming Blogs
