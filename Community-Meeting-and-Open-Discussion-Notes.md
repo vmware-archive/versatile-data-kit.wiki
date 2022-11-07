@@ -3,7 +3,7 @@
 
 
 ## 26th of October 
-https://youtu.be/PNVcxf6FDfY
+Watch recording - https://youtu.be/PNVcxf6FDfY
 ### Agenda
 1. Welcome and intro - Agi
 2. Release - Antoni
@@ -13,7 +13,7 @@ https://youtu.be/PNVcxf6FDfY
 
 
 ## 28th of September: Creating First Data Job 
-https://youtu.be/x7h3Mcy61R4
+Watch recording - https://youtu.be/x7h3Mcy61R4
 ### Agenda: 
 1. Welcome and intro, if you are new to VDK I encourage you to say hi :) 
 2. Quick intro to the project (Agi)
