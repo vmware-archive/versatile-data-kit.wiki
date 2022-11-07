@@ -2,8 +2,8 @@
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjExMzBUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
 
-## 26th of October
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjEwMjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
+## 26th of October 
+https://youtu.be/PNVcxf6FDfY
 ### Agenda
 1. Welcome and intro - Agi
 2. Release - Antoni
@@ -13,8 +13,7 @@
 
 
 ## 28th of September: Creating First Data Job 
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/event?action=TEMPLATE&tmeid=NHZjcGNwbGJkMWZ1ZjhsZTBpZzBiaHM1ZXIgdmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZw&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
-
+https://youtu.be/x7h3Mcy61R4
 ### Agenda: 
 1. Welcome and intro, if you are new to VDK I encourage you to say hi :) 
 2. Quick intro to the project (Agi)
