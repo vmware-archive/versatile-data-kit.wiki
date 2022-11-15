@@ -3,7 +3,7 @@
 - [SQL Processing Templates](#sql-processing-templates)
   * [Overwrite Strategy (Slowly changing dimension type 1)](#overwrite-strategy-slowly-changing-dimension-type-1)
   * [Versioned Strategy  (Slowly changing dimension type 2)](#versioned-strategy--slowly-changing-dimension-type-2)
-  * [Append Strategy (Periodic Snapshot Fact)](#append-strategy-periodic-snapshot-fact)
+  * [Append Strategy (Fact)](#append-strategy-periodic-snapshot-fact)
 - [What's next](#what-s-next)
 
 # Overview 
@@ -173,7 +173,7 @@ The net result is the sum of the following actions:
 
 For a full list of the required prerequisites and available template parameters, please consult the [scd2 template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/dimension/scd2).
 
-## Append Strategy (Periodic Snapshot Fact)
+## Append Strategy (Fact)
 
 The append strategy appends a snapshot of records observed between time t1 and t2 from the source table to the target table, truncating all present target table records observed after t1. Thi strategy can be used for updating [Periodic Snapshot Fact Tables](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/periodic-snapshot-fact-table/) or [transaction fact table](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/transaction-fact-table/) in data warehousing ETL jobs.
 
