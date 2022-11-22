@@ -1,6 +1,14 @@
 ## Next meeting - 30th of November
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjExMzBUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
+### Agenda
+1. Welcome - Agi
+2. Release - Antoni
+3. Newest industry DB adoption stats suggest that PostgreSQL gets quite some traction lately. We have recently introduced PostgreSQL embedded support so that for the control service it is a configurational option to choose the database type deployed by default (in case no external data source is set). It could now be either CockroachDB (by default), or PostgreSQL.
+4. We have just returned from Data Science Conference Europe 2022, and we’ll talk about our experience there. 
+
+
+
 
 ## 26th of October 
 Watch recording - https://youtu.be/PNVcxf6FDfY
