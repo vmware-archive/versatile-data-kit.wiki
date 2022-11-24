@@ -4,6 +4,7 @@
   * [Overwrite Strategy (Slowly changing dimension type 1)](#overwrite-strategy-slowly-changing-dimension-type-1)
   * [Versioned Strategy  (Slowly changing dimension type 2)](#versioned-strategy--slowly-changing-dimension-type-2)
   * [Append Strategy (Fact)](#append-strategy-fact)
+  * [Insert Strategy (Fact)](#insert-strategy-fact)
 - [What's next](#what-s-next)
 
 # Overview 
