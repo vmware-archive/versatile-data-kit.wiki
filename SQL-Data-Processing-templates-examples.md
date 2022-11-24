@@ -235,7 +235,24 @@ Upon execution, the target table will look as follows.
 
 For a full list of the required prerequisites and available template parameters, please consult the [snapshot template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/fact/periodic_snapshot).
 
- 
+## Insert Strategy (Fact)
+This template can be used to load raw data from Data Lake to target Table in Data Warehouse. In summary, it appends all records from the source table to the target table. Similar to all other SQL modeling templates there is also schema validation, table refresh and statistics are computed when necessary.
+
+Say there is SDDC-related 'Snapshot Periodic Fact Table' called 'fact_vmc_utilization_cpu_mem_every5min_daily' in 'history' schema. Updating it with the latest raw data from a Data Lake (from source view called 'vw_fact_vmc_utilization_cpu_mem_every5min_daily' in 'default' schema) is done in the following manner:
+```python
+def run(job_input):
+    # . . .
+    template_args = {
+        'source_schema': 'default',
+        'source_view': 'vw_fact_vmc_utilization_cpu_mem_every5min_daily',
+        'target_schema': 'history',
+        'target_table': 'fact_vmc_utilization_cpu_mem_every5min_daily'
+    }
+    job_input.execute_template('insert', template_args)
+    # . . .
+```
+
+For a full list of the required prerequisites and available template parameters, please consult the [insert template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-impala/src/vdk/plugin/impala/templates/load/fact/insert).
 
 
 # What's next
