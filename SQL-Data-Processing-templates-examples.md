@@ -255,6 +255,7 @@ def run(job_input):
 
 For a full list of the required prerequisites and available template parameters, please consult the [insert template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-impala/src/vdk/plugin/impala/templates/load/fact/insert).
 
+(note: currently this is supported only for Impala database)
 
 # What's next
 
