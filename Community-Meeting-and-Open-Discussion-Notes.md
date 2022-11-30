@@ -10,6 +10,7 @@
 Discussion: 
  - templates for community meetings
  - next community meeting x-mas/NY themed 
+ - 21st of Dec
 
 
 
