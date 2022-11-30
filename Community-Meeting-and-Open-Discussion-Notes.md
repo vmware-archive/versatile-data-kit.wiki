@@ -8,7 +8,7 @@
 4. We have just returned from Data Science Conference Europe 2022, and we’ll talk about our experience there - Vic, Antoni, Dimira
 
 Discussion: 
- - templates for community meetings
+ - templates for community meetings - do we need one? 
  - next community meeting x-mas/NY themed - 21st of Dec
  - YT live community meetings
 
