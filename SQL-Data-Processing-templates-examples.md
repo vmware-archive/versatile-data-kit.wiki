@@ -253,8 +253,10 @@ def run(job_input):
     # . . .
 ```
 
-The diagram below is inspired by [this blog](https://www.datacoral.com/blog/data-connectors-101/) and shows how the data from the source view is inserted into the target table, without checking for duplicate data.
-![Insert_template_diagram](https://user-images.githubusercontent.com/21333266/204575441-eafb10dc-d514-4f9d-9b74-763695c3afba.png)
+The diagram below shows how the data from the source view is inserted into the target table, without checking for duplicate data.
+<img width="836" alt="insert_template_2" src="https://user-images.githubusercontent.com/21333266/204796027-0e77631d-dc12-497d-b0c6-df09bbc51a0e.png">
+
+
 So you should be careful for ensuring no duplicate rows are introduced in the source view you are using.
 
 For a full list of the required prerequisites and available template parameters, please consult the [insert template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-impala/src/vdk/plugin/impala/templates/load/fact/insert).
