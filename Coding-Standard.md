@@ -49,9 +49,9 @@ The documentation must specify clearly:
 
 ### Development Status 
 
-Each python project (for example a vdk plugin) should be classified based on its development status. 
-In setup.py (or setup.cfg) define classifier "Development Status" as defined in https://pypi.org/classifiers.  
-The semantics of the "Development Status" classifier same as one defined in https://martin-thoma.com/software-development-stages 
+Each public python distribution (for example a vdk plugin) should be classified based on its development status. 
+* In setup.py (or setup.cfg) define classifier "Development Status" as defined in https://pypi.org/classifiers.  
+* The semantics of the "Development Status" classifier are same as one defined in https://martin-thoma.com/software-development-stages 
 
 ## CLI (Command Line interfaces)
 
