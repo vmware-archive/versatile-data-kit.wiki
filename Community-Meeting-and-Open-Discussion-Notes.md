@@ -1,5 +1,5 @@
 ## Next meeting - 11th of January
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjEyMjhUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
+15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjEyMjhUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
 Agenda: 
 -	VDK’s latest release
