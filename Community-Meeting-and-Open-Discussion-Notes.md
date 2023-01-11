@@ -6,7 +6,7 @@ Agenda:
 -	Introduction to Versatile Data Kit Control Service - Paul 
 -	Demo of the current installation process - Iva 
 -	Discussion on a proposal to implement the “Three Click Rule” to make the installation faster and easier for users. - Iva
--       Decide on date for next community meeting (prov 15th of feb) - Paul
+-       Decide on date for next community meeting (provisionally 15th of feb) - Paul
 
 
 
