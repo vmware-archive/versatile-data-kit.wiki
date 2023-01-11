@@ -3,7 +3,7 @@
 
 Agenda: 
 -	VDK’s latest release - Stanislov
--	Introduction to Versatile Data Kit Control Service - Iva 
+-	Introduction to Versatile Data Kit Control Service - Paul 
 -	Demo of the current installation process - Iva 
 -	Discussion on a proposal to implement the “Three Click Rule” to make the installation faster and easier for users. - Iva
 
