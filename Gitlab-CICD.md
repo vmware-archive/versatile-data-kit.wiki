@@ -51,6 +51,8 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 | VDK_DOCKER_REGISTRY_URI | The main container registry of Versatile Data Kit where build artifacts are uploaded. It's public and everyone can pull  | registry.hub.docker.com/versatiledatakit |
 | VDK_DOCKER_REGISTRY_USERNAME | User used to authenticate against VDK container registry in order to publish. |  |
 | VDK_DOCKER_REGISTRY_PASSWORD | Password of user used to authenticate against VDK container registry in order to publish. |  |
+| NPMJS_USERNAME | User used to authenticate against npmjs package registry in order to publish. |  |
+| NPMJS_PASSWORD | Password of user used to authenticate against npmjs package registry in order to publish. |  |
 
 ## CICD Demo installation variables 
 <sub>Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)</sub>
