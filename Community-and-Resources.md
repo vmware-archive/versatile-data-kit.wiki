@@ -11,7 +11,7 @@ Welcome to the Versatile Data Kit community page where you can find:
 * Events
 
 ### Next Community Meeting:
-21th of December
+22th of February
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjEyMjhUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
 #### How to submit a link to this page
@@ -29,6 +29,7 @@ Or [Community Meeting YouTube Playlist](https://youtube.com/playlist?list=PL7TEE
 
 | Title                                                              | Presenter       | Date      |
 | ------------------------------------------------------------------ | --------------- | --------- |
+| [Open-Source Spotlight - Versatile Data Kit - Gabriel Georgiev](https://youtu.be/beLo1BGcRpI) | [Gabriel Georgiev](https://github.com/gageorgiev) | 18-January-2023 |
 | [Incremental Ingestion with Versatile Data Kit](https://youtu.be/0ZmDz23BLMY) | [Desislava Borrisova](https://github.com/dvalkova) | 14-September-2022 |
 | [Data Transformation with Versatile Data Kit](https://www.youtube.com/watch?v=2F6_REtupgA) | [Gabriel Georgiev](https://github.com/gageorgiev) | 16-December-2021 |
 | [Data Ingestion with Versatile Data Kit](https://www.youtube.com/watch?v=JRV_5cxVQDU) | [Gabriel Georgiev](https://github.com/gageorgiev) | 09-December-2021 |
@@ -43,6 +44,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Blog/repo name and description                                          | Author       | Site     | Date        |
 |-------------------------------------------------------------------------|--------------|----------|-------------|
+| [Comparing Versatile Data Kit with Apache Airflow](https://medium.com/versatile-data-kit/comparing-versatile-data-kit-with-apache-airflow-db3a082f588b) | [Gabriel Georgiev](https://github.com/gageorgiev) | medium.com/versatile-data-kit | 25-January-2025 | 
+| [Data Engineering Tricks: How To Get Dirty Data Cleaned through VDK](https://medium.com/geekculture/data-engineering-tricks-how-to-get-dirty-data-cleaned-through-vdk-60eeeda11ba0) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com | 20-December-2022 | 
 | [Versatile Data Kit data engineering framework for dbt users](https://medium.com/versatile-data-kit/versatile-data-kit-data-engineering-framework-for-dbt-users-46df614e7dcb) | [Desislava Borisova](https://www.linkedin.com/in/desislava-valkova/) | medium.com | 24-October-2022 |
 | [How to Create a Data Formatting Plugin in VDK](https://towardsdatascience.com/how-to-create-a-data-formatting-plugin-in-vdk-dc5f1c7d206d) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com/versatile-data-kit | 13-October-2022 |
 | [Handling Missing Values in Versatile Data Kit](https://medium.com/towards-data-science/handling-missing-values-in-versatile-data-kit-bb4f2a907b9c) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com/versatile-data-kit | 31-August-2022 |
