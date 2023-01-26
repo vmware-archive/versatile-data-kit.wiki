@@ -1,20 +1,23 @@
 ## Next meeting - 22nd of February
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzAyMjJUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
-Meeting URL: https://VMware.zoom.us/j/97849037853?pwd=ZWozVkRUc3JxM09HUm9qQnF1Z2E1QT09 </br>
+Meeting URL: https://VMware.zoom.us/j/97849037853?pwd=ZWozVkRUc3JxM09HUm9qQnF1Z2E1QT09 <br>
 pwd: vdk 
 
-## Next meeting - 11th of January [Watch recording](https://youtu.be/dkqRgo8hoz4)
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMjEyMjhUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
+### Agenda: 
+1. Agenda for this meeting:
+2. VDK’s latest release
+3. FOSDEM experience and conclusions
+4. Spotlight for recent VDK contributors and their work!
 
-Agenda: 
--	VDK’s latest release - Stanislov
--	Introduction to Versatile Data Kit Control Service - Paul 
--	Demo of the current installation process - Iva 
--	Discussion on a proposal to implement the “Three Click Rule” to make the installation faster and easier for users. - Iva
--       Decide on date for next community meeting (provisionally 15th of feb) - Paul
+## 11th of January [Watch recording](https://youtu.be/dkqRgo8hoz4)
 
-
+### Agenda: 
+1. VDK’s latest release - Stanislav
+2. Introduction to Versatile Data Kit Control Service - Paul 
+3. Demo of the current installation process - Iva 
+4. Discussion on a proposal to implement the “Three Click Rule” to make the installation faster and easier for users. - Iva
+5. Decide on date for next community meeting (provisionally 15th of feb) - Paul
 
 ## 30th of November [Watch Recording](https://youtu.be/d_JEQZ9cif4)
 
@@ -32,8 +35,8 @@ Discussion:
 
 
 
-## 26th of October 
-Watch recording - https://youtu.be/PNVcxf6FDfY
+## 26th of October [Watch recording](https://youtu.be/PNVcxf6FDfY)
+
 ### Agenda
 1. Welcome and intro - Agi
 2. Release - Antoni
@@ -42,8 +45,8 @@ Watch recording - https://youtu.be/PNVcxf6FDfY
 5. Latest articles about VDK
 
 
-## 28th of September: Creating First Data Job 
-Watch recording - https://youtu.be/x7h3Mcy61R4
+## 28th of September: Creating First Data Job [Watch recording](https://youtu.be/x7h3Mcy61R4) 
+
 ### Agenda: 
 1. Welcome and intro, if you are new to VDK I encourage you to say hi :) 
 2. Quick intro to the project (Agi)
