@@ -174,7 +174,7 @@ cron scheduling format is described here: https://en.wikipedia.org/wiki/Cron.
 The cron expression is evaluated in UTC time.
 If it is time for a new job run and the previous job run hasn’t finished yet, the old execution is left to finish and the new execution is skipped
 
-####[contacts]
+#### [contacts]
 Semicolon-separated list of email addresses that will be notified with email message on a given condition.
 You can also provide email address linked to your Slack account in order to receive Slack messages.
 To generate Slack linked email address follow the steps here.
