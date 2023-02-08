@@ -16,6 +16,7 @@ This is s vdk plugin which helps us to run jobs that are Jupyter based.
 
 ### The work that is left:
 * Currently, we provide only python steps (the sql steps are introduced via job_input.execute_query). A new way of working with sql steps can be introduced. An option is using the magic %sql, but this solution is really error-prone and if it is implemented, it need to be tested really carefully. Many corner case scenarios as mixing one cell with both %sql and python code occur. 
+* What happens if we have .sql, .py and .ipynb files in one data job
 
 
 ## vdk-jupyterlab-extension 
