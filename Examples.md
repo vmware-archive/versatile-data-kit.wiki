@@ -21,7 +21,7 @@ Examples use cases solved with Versatile Data Kit:
 ## Data Job deployment and orchestration examples 
 - [[Scheduling a Data Job for automatic execution]]
 - [Workflow of Data Jobs using Airflow](https://github.com/vmware/versatile-data-kit/tree/main/examples/airflow-example)
-
+- [[Using Meta Jobs to manage jobs in a DAG]]
 <!-- - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)-->
 
 ## Scenarios 
