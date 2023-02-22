@@ -2,7 +2,6 @@
     + [Prerequisites](#prerequisites)
     + [Installation](#installation)
     + [Optional features](#optional-features)
-- [Install SDK Plugins](#install-sdk-plugins)
 
 - [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
   * [Install locally](#install-locally)
@@ -42,36 +41,19 @@ vdk --help
 ```
 Check out [[Getting Started]] to create your first Data Job and the [[Examples]] for the various things you can do with Versatile Data Kit.
 
-### Optional features 
+## Optional features (VDK Plugins)
 
-VDK comes with a number plugins that can be installed to change or extend its behavior. 
+VDK comes with a number of plugins that can be installed to change or extend its behavior. 
 ```bash
 pip install <vdk-plugin-name>
 ```
+Once the plugin is installed, vdk automatically finds it and activates it.
+Check the plugin documentation for options. Run `vdk config-help` for a list of all configuration settings of all plugins.
+
+
 You can find a list of plugins that we have already developed in [plugins directory](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins).
 
 See the [plugins README](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-plugins/README.md) for more info.
-
-# Install SDK Plugins
-
-Plugins make Versatile Data Kit truly _versatile_. Check more in [VDK Plugins documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins)
-
-**Prerequisites** 
-
-The only prerequisites is `vdk-core` (installed by default in quickstart-vdk) 
-
-**Installation** 
-
-You can find a list of plugins that we have already developed in [plugins directory](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-plugins).
-
-Installing a third-party plugin can be quickly done with pip:
-
-```bash
-pip install vdk-PLUGIN-NAME
-```
-
-Once the plugin is installed, vdk automatically finds it and activates it.
-Then check the plugin documentation for configuration or run `vdk config-help` for list of all configuration options
 
 
 # Install Versatile Data Kit Control Service
@@ -126,5 +108,3 @@ vdk --help
 # for example create a new job:
 vdk create -u <URI-YOU-GOT-FROM-helm-install-OUTPUT>
 ```
-
-
