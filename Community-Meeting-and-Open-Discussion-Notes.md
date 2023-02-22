@@ -4,11 +4,13 @@
 Meeting URL: https://VMware.zoom.us/j/97849037853?pwd=ZWozVkRUc3JxM09HUm9qQnF1Z2E1QT09 <br>
 pwd: vdk 
 
+(Spotlight for recent VDK contributors and their work!)
+
 ### Agenda: 
-1. Agenda for this meeting:
-2. VDK’s latest release
+1. VDK’s latest release
+2. VDK Jupyter integration
 3. FOSDEM experience and conclusions
-4. Spotlight for recent VDK contributors and their work!
+4. Next meeting date
 
 ## 11th of January [Watch recording](https://youtu.be/dkqRgo8hoz4)
 
