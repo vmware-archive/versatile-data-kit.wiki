@@ -4,7 +4,7 @@
 Meeting URL: https://VMware.zoom.us/j/97849037853?pwd=ZWozVkRUc3JxM09HUm9qQnF1Z2E1QT09 <br>
 pwd: vdk 
 
-(Spotlight for recent VDK contributors and their work!)
+Shoutout to the recent VDK contributors and their work!
 
 ### Agenda: 
 1. VDK’s latest release
