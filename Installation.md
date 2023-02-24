@@ -1,11 +1,11 @@
-- [Install SDK](#install-sdk)
+- [Install VDK (quickstart-vdk)](#install-vdk--quickstart-vdk-)
     + [Prerequisites](#prerequisites)
     + [Installation](#installation)
   * [Optional features (VDK Plugins)](#optional-features--vdk-plugins-)
-
 - [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
   * [Install locally](#install-locally)
   * [Install in Production](#install-in-production)
+
 
 
 <!-- <a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a> -->
