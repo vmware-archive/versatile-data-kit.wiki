@@ -1,7 +1,7 @@
 - [Install SDK](#install-sdk)
     + [Prerequisites](#prerequisites)
     + [Installation](#installation)
-    + [Optional features](#optional-features)
+  * [Optional features (VDK Plugins)](#optional-features--vdk-plugins-)
 
 - [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
   * [Install locally](#install-locally)
