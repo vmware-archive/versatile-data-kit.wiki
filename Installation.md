@@ -1,16 +1,14 @@
-- [Install VDK (quickstart-vdk)](#install-vdk--quickstart-vdk-)
+- [Install Quickstart VDK](#install-quickstart-vdk)
     + [Prerequisites](#prerequisites)
     + [Installation](#installation)
-  * [Optional features (VDK Plugins)](#optional-features--vdk-plugins-)
+  * [Install VDK Plugins](#install-vdk-plugins)
 - [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
   * [Install locally](#install-locally)
   * [Install in Production](#install-in-production)
 
-
-
 <!-- <a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a> -->
 
-# Install VDK (quickstart-vdk)
+# Install Quickstart VDK
 
 Versatile Data Kit SDK (VDK) is the go to tool for developing and running Data Jobs locally.
 
@@ -41,7 +39,7 @@ vdk --help
 ```
 Check out [[Getting Started]] to create your first Data Job and the [[Examples]] for the various things you can do with Versatile Data Kit.
 
-## Optional features (VDK Plugins)
+## Install VDK Plugins
 
 VDK comes with a number of plugins that can be installed to change or extend its behavior. 
 ```bash
