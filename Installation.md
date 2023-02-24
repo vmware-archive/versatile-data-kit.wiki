@@ -1,7 +1,7 @@
 - [Install Quickstart VDK](#install-quickstart-vdk)
     + [Prerequisites](#prerequisites)
     + [Installation](#installation)
-  * [Install VDK Plugins](#install-vdk-plugins)
+- [Install VDK Plugins](#install-vdk-plugins)
 - [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
   * [Install locally](#install-locally)
   * [Install in Production](#install-in-production)
@@ -39,7 +39,7 @@ vdk --help
 ```
 Check out [[Getting Started]] to create your first Data Job and the [[Examples]] for the various things you can do with Versatile Data Kit.
 
-## Install VDK Plugins
+# Install VDK Plugins
 
 VDK comes with a number of plugins that can be installed to change or extend its behavior. 
 ```bash
