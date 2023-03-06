@@ -38,7 +38,6 @@ This is a JupyterLab extension with both front-end and server side. In the front
     4. run the job before deployment by asking the user- with pop up which will send request to the run job handler (already done)
 
 * UI end-to-end tests should be implemented 
-* Change or document what data is session stored in JupyterLab front-end extension
 * for RUN operation the logs are currently not live - live logs should be implemented
 * introduce a new way of adding arguments to run method – currently works with JSON formatted strings 
 * server extension: create notebook job - register, add sample notebook job template; more tests for the handlers should be added 
