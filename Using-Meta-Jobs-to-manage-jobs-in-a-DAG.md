@@ -12,7 +12,7 @@ The Meta Job uses a separate job input object separate from the one usually used
 operations in VDK Data Jobs and must be imported.
 
 The graph for our Meta Job will look like this:
-![Meta Job graph](images/metajob-graph.png)
+<img width="836" alt="Meta Job graph" src="https://raw.githubusercontent.com/vmware/versatile-data-kit/main/examples/metajob-example/images/metajob-graph.png">
 
 Before you continue, make sure you are familiar with the
 [Getting Started](https://github.com/vmware/versatile-data-kit/wiki/Getting-Started) section of the wiki.
