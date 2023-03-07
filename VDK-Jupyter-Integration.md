@@ -9,7 +9,6 @@ Let's look at the 3 big components we are using for this integration:
 This is an ipython package which helps us to load the job_input variable into the Jupyter environment so our users can have direct access to it.
 ### The work that is left:
 * (Enhancement, not essential for the package to work) in JupyterLab extension implement a button that loads the ipython extension directly
-* Fix the load _job to return initialized job_input that has not been finalized (__exit__ is not called)
 * Introduce a way to finalise job manually using the extension
 * On stopping the kernal __exit__  (e.i. finalize job)
 * End-to-end tests - how the job_input variable is used, cell output, etc.
