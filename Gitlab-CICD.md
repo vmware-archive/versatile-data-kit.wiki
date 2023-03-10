@@ -51,7 +51,7 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 | VDK_DOCKER_REGISTRY_URI       | The main container registry of Versatile Data Kit where build artifacts are uploaded. It's public and everyone can pull | registry.hub.docker.com/versatiledatakit |
 | VDK_DOCKER_REGISTRY_USERNAME  | User used to authenticate against VDK container registry in order to publish.                                           |  |
 | VDK_DOCKER_REGISTRY_PASSWORD  | Password of user used to authenticate against VDK container registry in order to publish.                               |  |
-| NPM_REGISTRY                  | NPM package registry hostname.                                                                                          
+| NPM_REGISTRY                  | NPM package registry hostname.                                                                                          | registry.npmjs.org |
 | NPM_USERNAME                  | User used to authenticate against NPM registry.                                                     |  |
 | NPM_PASSWORD                  | Password of user used to authenticate against NPM registry.                                         |  |
 | NPM_TOKEN                     | Token generated for automation purposes in NPM registry in order to publish.                                            |  |
