@@ -42,17 +42,19 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 ## Build and release related variables
 <sub>Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)</sub>
 
-| Name | Description | (most likely) value |
-|---|---|---|
-| PIP_EXTRA_INDEX_URL | extra index used to download from pypi | https://pypi.org/simple |
-| PIP_REPO_UPLOAD_URL | PyPI URL where python packages are released/uploaded  | https://upload.pypi.org/legacy/ |
-| PIP_REPO_UPLOAD_USER_NAME | Upload PyPI URL user |  |
-| PIP_REPO_UPLOAD_USER_PASSWORD | Upload PyPI URL password |  |
-| VDK_DOCKER_REGISTRY_URI | The main container registry of Versatile Data Kit where build artifacts are uploaded. It's public and everyone can pull  | registry.hub.docker.com/versatiledatakit |
-| VDK_DOCKER_REGISTRY_USERNAME | User used to authenticate against VDK container registry in order to publish. |  |
-| VDK_DOCKER_REGISTRY_PASSWORD | Password of user used to authenticate against VDK container registry in order to publish. |  |
-| NPMJS_USERNAME | User used to authenticate against npmjs package registry in order to publish. |  |
-| NPMJS_PASSWORD | Password of user used to authenticate against npmjs package registry in order to publish. |  |
+| Name                          | Description                                                                                                             | (most likely) value |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------|---|
+| PIP_EXTRA_INDEX_URL           | extra index used to download from pypi                                                                                  | https://pypi.org/simple |
+| PIP_REPO_UPLOAD_URL           | PyPI URL where python packages are released/uploaded                                                                    | https://upload.pypi.org/legacy/ |
+| PIP_REPO_UPLOAD_USER_NAME     | Upload PyPI URL user                                                                                                    |  |
+| PIP_REPO_UPLOAD_USER_PASSWORD | Upload PyPI URL password                                                                                                |  |
+| VDK_DOCKER_REGISTRY_URI       | The main container registry of Versatile Data Kit where build artifacts are uploaded. It's public and everyone can pull | registry.hub.docker.com/versatiledatakit |
+| VDK_DOCKER_REGISTRY_USERNAME  | User used to authenticate against VDK container registry in order to publish.                                           |  |
+| VDK_DOCKER_REGISTRY_PASSWORD  | Password of user used to authenticate against VDK container registry in order to publish.                               |  |
+| NPM_REGISTRY                  | NPM package registry hostname.                                                                                          
+| NPM_USERNAME                  | User used to authenticate against NPM registry.                                                     |  |
+| NPM_PASSWORD                  | Password of user used to authenticate against NPM registry.                                         |  |
+| NPM_TOKEN                     | Token generated for automation purposes in NPM registry in order to publish.                                            |  |
 
 ## CICD Demo installation variables 
 <sub>Edited using https://www.tablesgenerator.com/markdown_tables# (use File -> Paste table data ...)</sub>
