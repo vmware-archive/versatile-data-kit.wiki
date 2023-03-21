@@ -1,7 +1,7 @@
 ## Next meeting - 29th of March
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzAzMjlUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
-Meeting URL: https://VMware.zoom.us/j/93335588094?pwd=Q1Z5OG1LSjVDdDVUWDNpNVYzV1BCQT09
+Meeting URL: https://VMware.zoom.us/j/93335588094?pwd=Q1Z5OG1LSjVDdDVUWDNpNVYzV1BCQT09 <br>
 Pass: vdk
 
 ### Agenda: 
