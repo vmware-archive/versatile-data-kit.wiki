@@ -1,8 +1,14 @@
 ## Next meeting - 29th of March
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzAyMjJUMTUwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
+15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzAzMjlUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
 Meeting URL: https://VMware.zoom.us/j/93335588094?pwd=Q1Z5OG1LSjVDdDVUWDNpNVYzV1BCQT09
 Pass: vdk
+
+### Agenda: 
+1. VDK’s latest release (Antoni)
+2. VDK UI demo (Dilyan)
+3. DAGs with VDK (Gabriel)
+
 
 ## 22nd of February Jupyter Integration - [Watch recording](https://youtu.be/skiD7tzAs88)
 
