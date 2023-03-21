@@ -3,7 +3,7 @@
     + [Installation](#installation)
 - [Install VDK Plugins](#install-vdk-plugins)
 - [Install Versatile Data Kit Control Service](#install-versatile-data-kit-control-service)
-  * [Install locally](#install-locally)
+  <!-- * [Install locally](#install-locally) -->
   * [Install in Production](#install-in-production)
 
 <!-- <a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a> -->
@@ -59,6 +59,7 @@ See the [plugins README](https://github.com/vmware/versatile-data-kit/blob/main/
 Versatile Data Kit includes Control Service server enabling deploying, managing and monitoring Data Jobs.
 You can see the [REST API Swagger documentation here](https://app.swaggerhub.com/apis-docs/tozka/taurus-data-pipelines/1.0)
 
+<!--
 ## Install locally  
 
 
@@ -74,6 +75,7 @@ Then run:
    vdk server --install 
 ```
 This will install Control Service on your local machine and configure local installation of VDK to use it. 
+-->
 
 ## Install in Production
 
