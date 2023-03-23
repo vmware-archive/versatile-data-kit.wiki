@@ -8,7 +8,7 @@ _This is a page in progress. Please mind that when going through it at this stag
 - easy to replicate
 
 
-### Writing style:
+## Writing style:
 1. Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
 2. You, the user: Use second person pronouns (do use: you, your; don't use: we, I, our, and so on)
 3. Keep it short: Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
@@ -18,21 +18,49 @@ _This is a page in progress. Please mind that when going through it at this stag
 > People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off different areas of the project.
 
 
-### Intro:
+## 1. Intro:
 1. Have focused goals: Before writing the content for your tutorial, establish a well-defined goal you want your users to accomplish. Craft your tutorial keeping this goal in mind.
 2. Add estimated time commitment: A new user should be able to experience success within 30 minutes. Roughly estimate how long users can expect to spend on the tutorial. Consider breaking it down into several tutorials if it's longer than 15-30 minutes.
 3. Be upfront: Clearly state any prerequisite resources or access that users might need to have set up to work through the tutorial uninterrupted.
 
 
 
-### Content: 
+## 2. Content: 
 1. Explain cause and effect: When asking users to carry out a step, explain the reasoning behind the action and the expected result.
 2. Tips appreciated: Where applicable, add tips (called out by "**Tip:**") to provide users with more intuitive solutions and best practices. You can put TIPs in the block quotes as I did in this tutorial.
 3. Format with caution: Text formatting (bold, italics, etc.) is distracting; use it only when necessary and to your advantage (for warnings, key learnings, etc.).
 4. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
 Refer to links: Where essential for context, include supplementary links ([link text](link URL)) so that users can do their research.
 
-### Summary:
+### Steps
+When creating a tutorial, headings are important in determining its structure. To set the correct title, step headings, and underlying instructions, use the following hierarchy:
+
+H1 (#) tags for the tutorial title. There should only be one H1 tag in a tutorial.<br>
+H2 (##) tags for a step title.<br>
+H3 (###) tags for a sub-step title.<br>
+Here is a sample Markdown file you can use to create a tutorial:
+```
+# First tutorial
+
+## First step
+
+Hello world
+
+### Part 1
+
+Part one instructions.
+
+### Part 2
+
+Part two instructions.
+
+## Conclusion
+
+Done!
+```
+
+
+## 3. Summary:
 1. Congratulations: Be sure to appreciate users taking the time to finish the tutorial.
 2. Wrap up: Summarize important lessons you'd like users to take away from the tutorial.
 3. What's next: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial.
