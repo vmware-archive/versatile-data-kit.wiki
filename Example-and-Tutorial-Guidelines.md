@@ -19,3 +19,8 @@ Takeaways:
 2. Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.
 3. People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off most of the different areas of the project.
 4. Add the next steps - direct a person to the next step of the learning path once they're finished with the tutorial
+
+To make your tutorial:
+- **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread. Use formatting. 
+- **easy to understand** - give a clear and concise introduction stating the problem you are solving and how the person will benefit by going through it. Use simple words and simple terms. 
+- **easy to replicate** - use images to support your tutorial, and write empathetically. 
