@@ -18,4 +18,4 @@ Takeaways:
 1. A new user should be able to experience success within thirty minutes - a tutorial shouldn't take more than 30 minutes to implement
 2. Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.
 3. People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off most of the different areas of the project.
-4. Add the next steps - direct a person to the next step of learning path after they're finished with the tutorial
+4. Add the next steps - direct a person to the next step of the learning path once they're finished with the tutorial
