@@ -1,13 +1,18 @@
-This page is here to support you with writing a good Tutorial page
+_This is a page in progress. Please mind that when going through it at this stage_
 
-_This is a page in progress, please mind that when going through it at this stage_
+This page is here to support you with writing a good Tutorial page.
 
-Resources for writing tutorials: 
-Tutorials: https://jacobian.org/2009/nov/10/what-to-write/#tutorials
-Google tutorials style guide: https://cloud.google.com/shell/docs/cloud-shell-tutorials/style-guide
-Tutorials, steps, headings, formatting: https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps
-Tutorials should: https://docs-guide.readthedocs.io/en/latest/tutorials/ 
-Outline for tutorial: https://www.freecodecamp.org/news/how-to-write-a-good-technical-tutorial/ State the Problem You Are Solving
+#### Requirements for a tutorial are: 
+- easy to read
+- easy to understand
+- easy to replicate
+
+Resources for writing tutorials: <br>
+1. Tutorials: https://jacobian.org/2009/nov/10/what-to-write/#tutorials
+2. Google tutorials style guide: https://cloud.google.com/shell/docs/cloud-shell-tutorials/style-guide
+3. Tutorials, steps, headings, formatting: https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps
+4. Tutorials should: https://docs-guide.readthedocs.io/en/latest/tutorials/ 
+5. Outline for a tutorial: https://www.freecodecamp.org/news/how-to-write-a-good-technical-tutorial/ State the Problem You Are Solving
 
 Takeaways: 
 1. A new user should be able to experience success within thirty minutes - a tutorial shouldn't take more than 30 minutes to implement
