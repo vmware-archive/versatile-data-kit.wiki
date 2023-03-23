@@ -1,11 +1,51 @@
 _This is a page in progress. Please mind that when going through it at this stage_
 
-This page is here to support you with writing a good Tutorial page.
+### This page is here to support you with writing a good Tutorial page.
 
 #### Requirements for a tutorial are: 
 - easy to read
 - easy to understand
 - easy to replicate
+
+
+### Writing style:
+Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
+You, the user: Use second person pronouns (do use: you, your; don't use: we, I, our, and so on)
+Keep it short: Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
+
+**TIPS**
+Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.
+People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off different areas of the project.
+
+
+### Intro:
+1. Have focused goals: Before writing the content for your tutorial, establish a well-defined goal you want your users to accomplish. Craft your tutorial keeping this goal in mind.
+2. Add estimated time commitment: A new user should be able to experience success within 30 minutes. Roughly estimate how long users can expect to spend on the tutorial. Consider breaking it down into several tutorials if it's longer than 15-30 minutes.
+3. Be upfront: Clearly state any prerequisite resources or access that users might need to have set up to work through the tutorial uninterrupted.
+
+
+
+Content: 
+1. Explain cause and effect: When asking users to carry out a step, explain the reasoning behind the action and the expected result.
+2. Tips appreciated: Where applicable, add tips (called out by "**Tip:**") to provide users with more intuitive solutions and best practices.
+3. Format with caution: Text formatting (bold, italics, etc.) is distracting; use it only when necessary and to your advantage (for warnings, key learnings, etc.).
+4. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
+Refer to links: Where essential for context, include supplementary links ([link text](link URL)) so that users can do their research.
+
+Summary:
+1. Congratulations: Be sure to appreciate users taking the time to finish the tutorial.
+2. Wrap up: Summarize important lessons you'd like users to take away from the tutorial.
+3. What's next: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial.
+
+**TIP**
+To make your tutorial:
+- **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread. Use formatting. 
+- **easy to understand** - give a clear and concise introduction stating the problem you are solving and how the person will benefit by going through it. Use simple words and simple terms. 
+- **easy to replicate** - use images to support your tutorial, and write empathetically. 
+
+
+
+
 
 Resources for writing tutorials: <br>
 1. Tutorials: https://jacobian.org/2009/nov/10/what-to-write/#tutorials
@@ -13,14 +53,3 @@ Resources for writing tutorials: <br>
 3. Tutorials, steps, headings, formatting: https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps
 4. Tutorials should: https://docs-guide.readthedocs.io/en/latest/tutorials/ 
 5. Outline for a tutorial: https://www.freecodecamp.org/news/how-to-write-a-good-technical-tutorial/ State the Problem You Are Solving
-
-Takeaways: 
-1. A new user should be able to experience success within thirty minutes - a tutorial shouldn't take more than 30 minutes to implement
-2. Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.
-3. People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off most of the different areas of the project.
-4. Add the next steps - direct a person to the next step of the learning path once they're finished with the tutorial
-
-To make your tutorial:
-- **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread. Use formatting. 
-- **easy to understand** - give a clear and concise introduction stating the problem you are solving and how the person will benefit by going through it. Use simple words and simple terms. 
-- **easy to replicate** - use images to support your tutorial, and write empathetically. 
