@@ -9,13 +9,13 @@ _This is a page in progress. Please mind that when going through it at this stag
 
 
 ### Writing style:
-Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
-You, the user: Use second person pronouns (do use: you, your; don't use: we, I, our, and so on)
-Keep it short: Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
+1. Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
+2. You, the user: Use second person pronouns (do use: you, your; don't use: we, I, our, and so on)
+3. Keep it short: Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
 
-**TIPS**
-Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.
-People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off different areas of the project.
+> **TIP**<br>
+> Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.<br>
+> People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off different areas of the project.
 
 
 ### Intro:
@@ -25,26 +25,23 @@ People use the tutorial to understand how the project will “feel” long-term.
 
 
 
-Content: 
+### Content: 
 1. Explain cause and effect: When asking users to carry out a step, explain the reasoning behind the action and the expected result.
-2. Tips appreciated: Where applicable, add tips (called out by "**Tip:**") to provide users with more intuitive solutions and best practices.
+2. Tips appreciated: Where applicable, add tips (called out by "**Tip:**") to provide users with more intuitive solutions and best practices. You can put TIPs in the block quotes as I did in this tutorial.
 3. Format with caution: Text formatting (bold, italics, etc.) is distracting; use it only when necessary and to your advantage (for warnings, key learnings, etc.).
 4. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
 Refer to links: Where essential for context, include supplementary links ([link text](link URL)) so that users can do their research.
 
-Summary:
+### Summary:
 1. Congratulations: Be sure to appreciate users taking the time to finish the tutorial.
 2. Wrap up: Summarize important lessons you'd like users to take away from the tutorial.
 3. What's next: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial.
 
-**TIP**
-To make your tutorial:
-- **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread. Use formatting. 
-- **easy to understand** - give a clear and concise introduction stating the problem you are solving and how the person will benefit by going through it. Use simple words and simple terms. 
-- **easy to replicate** - use images to support your tutorial, and write empathetically. 
-
-
-
+> **TIP**<br>
+> To make your tutorial:
+> - **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread.
+> - **easy to understand** - keep it clear and concise. Use simple words and simple terms.
+> - **easy to replicate** - use images to support your tutorial, and write empathetically.
 
 
 Resources for writing tutorials: <br>
