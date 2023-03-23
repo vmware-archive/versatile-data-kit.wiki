@@ -62,6 +62,11 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
+| [Conf42](https://www.conf42.com/) | [DevOps Best Practices for DataOps Mesh](https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh) | [Agita Jaunzeme](https://github.com/in/agita) | Online | 26-January-2023 |
+| [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | Belgrade, Serbia | 18-November-2022 12:30 CET |
+| [Data Science Summit](https://dssconf.pl/en/) | DevOps for Data as a Service  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | Online | 17-November-2022 |
+| [DSC Europe 2022](https://datasciconference.com/) | Practical Kimball Data Patterns  |  [Antoni Ivanov](https://github.com/tozka) | Belgrade, Serbia | 16-November-2022 16.30-19.30 CET |
+| [DSC Europe 2022](https://datasciconference.com/) | Integrating with pep249  |  Victor Mishovski | Belgrade, Serbia | 15-November-2022 12.00 CET |
 | [OpenFest Sofia 2022](https://www.openfest.org/) | [Close the Gap between Proof-of-Concept & Data Science Product](https://www.openfest.org/2022/en/full-schedule/#lecture-689) | [Antoni Ivanov](https://github.com/tozka) | Sofia, Bulgaria | 15-October-2022 
 | [MLOps meetup](https://www.meetup.com/lisbon-mlops-community/events/287986735/) | [Applying DevOps Practices in Data and ML Engineering](https://www.youtube.com/watch?v=TSh9KI8WAjI&ab_channel=MLOps.community) | [Antoni Ivanov](https://github.com/tozka) | Online | 5-September-2022
 | [SCaLE](https://www.socallinuxexpo.org/scale/19x/presentations/devops-data-service) | [DevOps for Data as a Service](https://www.youtube.com/watch?v=5q7m21tfBk8&t=8881s) | [Antoni Ivanov](https://github.com/tozka) | Los Angeles, USA | 30-July-2022
@@ -74,10 +79,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| [DSC Europe 2022](https://datasciconference.com/) | Integrating with pep249  |  Victor Mishovski | Belgrade, Serbia | 15-November-2022 12.00 CET
-| [DSC Europe 2022](https://datasciconference.com/) | Practical Kimball Data Patterns  |  [Antoni Ivanov](https://github.com/tozka) | Belgrade, Serbia | 16-November-2022 16.30-19.30 CET
-| [Data Science Summit](https://dssconf.pl/en/) | DevOps for Data as a Service  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | online | 17-November-2022
-| [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | Belgrade, Serbia | 18-November-2022 12:30 CET
+| [Data Ceili 2023](https://www.dataceili.io/) | DevOps best practices for DataOps Mesh | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 12.00 CET
+
 
 ### Upcoming Blogs
 
@@ -85,7 +88,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Title / Topic | Author | Platform | Date |
 |-------------------------------|--------------------------------------|--------------|----------|
-| VDK and Airflow Comparison | Gabriel Georgiev | medium.com | 
+| DAGs with VDK | Gabriel Georgiev | medium.com | 
+| VDK GUI | Iva Koleva/Dilyan Marinov | medium.com | 
 
 
 
