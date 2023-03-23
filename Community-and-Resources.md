@@ -79,7 +79,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| [Data Ceili 2023](https://www.dataceili.io/) | DevOps best practices for DataOps Mesh | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 12.00 CET
+| [Data Ceili 2023](https://www.dataceili.io/) | DevOps best practices for DataOps Mesh | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
+| [DSC Adria 23'](https://dscadria.com/index.html) |  Practical Kimball Patterns | Antoni Ivanov | Zagreb, Croatia | 18-May-2023 12:30
 
 
 ### Upcoming Blogs
