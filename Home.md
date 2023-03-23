@@ -6,6 +6,9 @@ If you want to see the user documentation go to:<br>
 If you are a developer of Versatile Data Kit:<br>
 :arrow_right: Go to [[Dev Guide]]
 
+If you are writing documentation for Versatile Data Kit:<br>
+:arrow_right: Go to [[Documentation Guide]]
+
 Our community meeting notes can be found here:<br>
 :arrow_right: Go to [[Community Meeting and Open Discussion Notes]]
 
