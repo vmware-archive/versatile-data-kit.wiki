@@ -63,10 +63,13 @@ Done!
 
 ### Code snippets
 
-It's always helpful to provide code snippets in your technical tutorials.
-This will let your readers know what you are doing and what you are trying to achieve with that piece of code.
-Also, break down the code into smaller parts, as it will be easier for you to explain (rather than explaining all the code at once.
-Code Snippets should not exceed 
+It's helpful to provide code snippets in your technical tutorials.<br>
+This will make sure your readers know what you are doing and what you are trying to achieve with that piece of code.<br>
+Also, break down the code into smaller parts, as it will be easier to explain (rather than explaining all the code at once).
+
+Code and terminal blocks should be small enough to read:
+1. Aim for 10 lines or less.
+2. Aim for 80 characters or less per line, to reduce horizontal scrolling.
 
 
 ## 3. Summary:
@@ -81,7 +84,10 @@ Code Snippets should not exceed
 > - **easy to replicate** - use images to support your tutorial, and write empathetically.
 
 
-Resources for writing tutorials: <br>
+## Next steps
+You can find a ready-to-use template for a tutorial [here]()
+
+Resources for further reading: <br>
 1. Tutorials: https://jacobian.org/2009/nov/10/what-to-write/#tutorials
 2. Google tutorials style guide: https://cloud.google.com/shell/docs/cloud-shell-tutorials/style-guide
 3. Tutorials, steps, headings, formatting: https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps
