@@ -62,7 +62,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| [Conf42](https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh) | [DevOps Best Practices for DataOps Mesh](https://youtu.be/vfnTNV1KeF0) | [Agita Jaunzeme](https://github.com/in/agita) | Online | 26-January-2023 |
+| [Conf42 DevOps 2023](https://www.conf42.com/) | [DataOps as a Service](https://www.youtube.com/watch?v=UjJ4ox9lLqo) | [Antoni Ivanov](https://github.com/tozka) |  Online | 26-January-2023 |
+| [Conf42 DevOps 2023](https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh) | [DevOps Best Practices for DataOps Mesh](https://youtu.be/vfnTNV1KeF0) | [Agita Jaunzeme](https://github.com/in/agita) | Online | 26-January-2023 |
 | [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | Belgrade, Serbia | 18-November-2022 12:30 CET |
 | [Data Science Summit](https://dssconf.pl/en/) | DevOps for Data as a Service  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | Online | 17-November-2022 |
 | [DSC Europe 2022](https://datasciconference.com/) | Practical Kimball Data Patterns  |  [Antoni Ivanov](https://github.com/tozka) | Belgrade, Serbia | 16-November-2022 16.30-19.30 CET |
