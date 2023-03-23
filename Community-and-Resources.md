@@ -11,14 +11,14 @@ Welcome to the Versatile Data Kit community page where you can find:
 * Events
 
 ### Next Community Meeting:
-22th of February
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/u/0?cid=dmluMjRrcTZ0MTZ1cjZ2YTVrc29oMm1hNXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+29th of March
+15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzAzMjlUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
 #### How to submit a link to this page
 
-It would be great to hear from you especially if you have any of the above and want to share it with the rest of the community. Edit the page if you can or submit a Github Issue.
+It would be great to hear from you, especially if you have any of the above and want to share it with the rest of the community. Edit the page if you can, or submit a GitHub Issue.
 
-### Community Meetings Recordings 
+### Community Meeting Recordings 
 
 Visit [Community Meeting and Open Discussion page](https://github.com/vmware/versatile-data-kit/wiki/Community-Meeting-and-Open-Discussion-Notes) <br>
 Or [Community Meeting YouTube Playlist](https://youtube.com/playlist?list=PL7TEE8NoRdVTTi1kxuG5iRN1Yt5EXAhi2) 
