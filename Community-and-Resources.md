@@ -81,7 +81,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
 | [Data Ceili 2023](https://www.dataceili.io/) | DevOps best practices for DataOps Mesh | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
 | [DSC Adria 23'](https://dscadria.com/index.html) |  Practical Kimball Patterns | Antoni Ivanov | Zagreb, Croatia | 18-May-2023 12:30
-
+| [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [DevOps best practices for DataOps Mesh](https://www.newstarsofdata.com/speakers/#) | Agita Jaunzeme | Online | 12-May-2023 10:30
+| [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [Preserving customer privacy using Differential Privacy and Versatile Data Kit.](https://www.newstarsofdata.com/speakers/#) | Paul Murphy | Online | 12-May-2023 12:00 |
 
 ### Upcoming Blogs
 
