@@ -15,7 +15,7 @@ _This is a page in progress. Please mind that when going through it at this stag
 4. Give people easy wins: The frustration is the biggest at the beginning. Therefore, it's essential to reduce friction in tutorials.
 5. Be step-by-step: "step one", "step two" sections in tutorials.
 
-> **TIP**<br>
+> **TIP**
 > Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.<br>
 > People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off different areas of the project.
 
@@ -26,13 +26,16 @@ _This is a page in progress. Please mind that when going through it at this stag
 3. Be upfront: Clearly state any prerequisite that users might need to have set up to work through the tutorial uninterrupted. You should tell the reader which tools, services, and resources you will use for the tutorial.
 
 
-
 ## 2. Content: 
 1. Explain cause and effect: When asking users to carry out a step, explain the reasoning behind the action and the expected result.
 2. Tips appreciated: Where applicable, add tips (called out by "**Tip:**") to provide users with more intuitive solutions and best practices. You can put TIPs in the block quotes as I did in this tutorial.
 3. Format with caution: Text formatting (bold, italics, etc.) is distracting; use it only when necessary and to your advantage (for warnings, key learnings, etc.).
 4. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
 Refer to links: Where essential for context, include supplementary links ([link text](link URL)) so that users can do their research.
+
+> **TIP**
+> Make your how-to guide easy to skim.
+> Many people skim instructions. This means that they quickly skip text that includes stories, data, or longer details. People who skim may pay more attention to introductions, summaries, or the first and last sentences of a chunk of text. Bolded, underlined, or highlighted text can also get their attention.
 
 ### Steps
 When creating a tutorial, headings are important in determining its structure. To set the correct title, step headings, and underlying instructions, use the following hierarchy:
@@ -77,7 +80,7 @@ Code and terminal blocks should be small enough to read:
 2. Wrap up: Summarize important lessons you'd like users to take away from the tutorial.
 3. What's next: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial.
 
-> **TIP**<br>
+> **TIP**
 > To make your tutorial:
 > - **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread.
 > - **easy to understand** - keep it clear and concise. Use simple words and simple terms.
