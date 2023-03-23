@@ -1,0 +1,1 @@
+This is a page for standards and guidelines for writing good documentation for Versatile Data Kit
