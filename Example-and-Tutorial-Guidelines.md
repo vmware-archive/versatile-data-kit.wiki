@@ -12,6 +12,8 @@ _This is a page in progress. Please mind that when going through it at this stag
 1. Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
 2. You, the user: Use second person pronouns (do use: you, your; don't use: we, I, our, and so on)
 3. Keep it short: Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
+4. Give people easy wins: The frustration is the biggest at the beginning. Therefore, it's essential to reduce friction in tutorials.
+5. Be step-by-step: "step one", "step two" sections in tutorials.
 
 > **TIP**<br>
 > Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.<br>
