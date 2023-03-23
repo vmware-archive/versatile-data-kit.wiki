@@ -10,8 +10,8 @@ _This is a page in progress. Please mind that when going through it at this stag
 
 ## Writing style:
 1. Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
-2. You, the user: Use second person pronouns (do use: you, your; don't use: we, I, our, and so on)
-3. Keep it short: Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
+2. You, the user: Use second-person pronouns (do use: you, your; don't use: we, I, our, and so on)
+3. Keep it short: Sometimes, you'll need to include just the necessary information instead of writing everything about it. Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
 4. Give people easy wins: The frustration is the biggest at the beginning. Therefore, it's essential to reduce friction in tutorials.
 5. Be step-by-step: "step one", "step two" sections in tutorials.
 
@@ -21,9 +21,9 @@ _This is a page in progress. Please mind that when going through it at this stag
 
 
 ## 1. Intro:
-1. Have focused goals: Before writing the content for your tutorial, establish a well-defined goal you want your users to accomplish. Craft your tutorial keeping this goal in mind.
+1. Have focused goals: The first thing a reader looks for in a tutorial is what the tutorial will solve or answer for them. That helps them determine if they're looking at the right article. Before writing the content for your tutorial, establish a well-defined goal you want your users to accomplish.  Tell them what problem you are solving, describe the purpose of the tutorial, what value it is providing, and how it will benefit them. Craft your tutorial, keeping this goal in mind.
 2. Add estimated time commitment: A new user should be able to experience success within 30 minutes. Roughly estimate how long users can expect to spend on the tutorial. Consider breaking it down into several tutorials if it's longer than 15-30 minutes.
-3. Be upfront: Clearly state any prerequisite resources or access that users might need to have set up to work through the tutorial uninterrupted.
+3. Be upfront: Clearly state any prerequisite that users might need to have set up to work through the tutorial uninterrupted. You should tell the reader which tools, services, and resources you will use for the tutorial.
 
 
 
@@ -60,6 +60,13 @@ Part two instructions.
 
 Done!
 ```
+
+### Code snippets
+
+It's always helpful to provide code snippets in your technical tutorials.
+This will let your readers know what you are doing and what you are trying to achieve with that piece of code.
+Also, break down the code into smaller parts, as it will be easier for you to explain (rather than explaining all the code at once.
+Code Snippets should not exceed 
 
 
 ## 3. Summary:
