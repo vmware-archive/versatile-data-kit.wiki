@@ -91,8 +91,9 @@ Code and terminal blocks should be small enough to read:
 You can find a ready-to-use template for a tutorial [here]()
 
 Resources for further reading: <br>
-1. Tutorials: https://jacobian.org/2009/nov/10/what-to-write/#tutorials
-2. Google tutorials style guide: https://cloud.google.com/shell/docs/cloud-shell-tutorials/style-guide
-3. Tutorials, steps, headings, formatting: https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps
-4. Tutorials should: https://docs-guide.readthedocs.io/en/latest/tutorials/ 
-5. Outline for a tutorial: https://www.freecodecamp.org/news/how-to-write-a-good-technical-tutorial/ State the Problem You Are Solving
+1. [Writing Great Documentation - What to write - Tutorials](https://jacobian.org/2009/nov/10/what-to-write/#tutorials) - Tutorial guide
+2. [Google Tutorial style guide](https://cloud.google.com/shell/docs/cloud-shell-tutorials/style-guide) - Best Practices
+3. [Google Cloud Documentation Guides - Steps](https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps) - Tutorials, steps, headings, formatting
+4. [Read the Docs Documentation Guide - Tutorials](https://docs-guide.readthedocs.io/en/latest/tutorials/) - Tutorials should
+5. [How to write a Good Technical Tutorial](https://www.freecodecamp.org/news/how-to-write-a-good-technical-tutorial/) - Outline for a technical tutorial
+6. [How to Create a Comprehensive How to Guide [+Examples]](https://blog.hubspot.com/marketing/how-to-guide) - Make it easy to skim
