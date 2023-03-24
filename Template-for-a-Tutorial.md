@@ -1,6 +1,6 @@
 _to use this template copy it and edit the sections (delete this instruction)_
 
-### Start with a goal - what will people learn (what problem are you solving? What value is this tutorial providing? How the will people benefit from the completion of your tutorial? Short and as straightforward as possible)
+### Start with a goal - what will people learn (what problem are you solving? How the will people benefit from the completion of your tutorial? Short and as straightforward as possible)
 
 Who is your audience?
 
