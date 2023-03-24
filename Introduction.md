@@ -3,7 +3,7 @@ Versatile Data Kit is a data engineering framework that enables data engineers t
 
 # What Problem Does Versatile Data Kit Solve?
 
-In short, we try to make life easier and more efficient for data engineers, data analysts, and data scientists.
+In short, we make life easier and more efficient for data engineers, analysts, and data scientists.
 
 The more data we have, the more we can automate business value. However, more data means more cost. To achieve a positive return of investment on data, we need a data system whose value grows faster than its cost. 
 
