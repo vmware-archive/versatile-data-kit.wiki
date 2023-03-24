@@ -83,7 +83,7 @@ Code and terminal blocks should be small enough to read:
 > **TIP**
 > to make your tutorial:
 > - **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread.
-> - **easy to understand** - keep it clear and concise. Use simple words and simple terms.
+> - **easy to understand** - keep it short and clear. Use simple words and simple terms.
 > - **easy to replicate** - use images to support your tutorial, and write empathetically.
 
 
