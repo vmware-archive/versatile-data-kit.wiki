@@ -1,4 +1,4 @@
-### Start with a goal - what will people learn (what problem are you solving? What value is this tutorial providing? How the people will benefit from the completion of your tutorial? (keep this part very short and as straightforward as possible - one sentence is optimal))
+### Start with a goal - what will people learn (what problem are you solving? What value is this tutorial providing? How the people will benefit from the completion of your tutorial? Short and as straightforward as possible)
 
 Who is your audience?
 
