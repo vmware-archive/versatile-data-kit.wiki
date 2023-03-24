@@ -81,7 +81,7 @@ Code and terminal blocks should be small enough to read:
 3. What's next: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial.
 
 > **TIP**
-> To make your tutorial:
+> to make your tutorial:
 > - **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use Grammarly to proofread.
 > - **easy to understand** - keep it clear and concise. Use simple words and simple terms.
 > - **easy to replicate** - use images to support your tutorial, and write empathetically.
