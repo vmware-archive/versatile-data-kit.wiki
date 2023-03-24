@@ -88,7 +88,7 @@ Code and terminal blocks should be small enough to read:
 
 
 ## Next steps
-You can find a ready-to-use template for a tutorial [here]()
+You can find a ready-to-use template for a tutorial [[Template-for-a-Tutorial]]
 
 Resources for further reading: <br>
 1. [Writing Great Documentation - What to write - Tutorials](https://jacobian.org/2009/nov/10/what-to-write/#tutorials) - Tutorial guide
