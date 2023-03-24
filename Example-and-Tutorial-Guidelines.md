@@ -96,4 +96,4 @@ Resources for further reading: <br>
 3. [Google Cloud Documentation Guides - Steps](https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps) - Tutorials, steps, headings, formatting
 4. [Read the Docs Documentation Guide - Tutorials](https://docs-guide.readthedocs.io/en/latest/tutorials/) - Tutorials should
 5. [How to write a Good Technical Tutorial](https://www.freecodecamp.org/news/how-to-write-a-good-technical-tutorial/) - Outline for a technical tutorial
-6. [How to Create a Comprehensive How to Guide [+Examples]](https://blog.hubspot.com/marketing/how-to-guide) - Make it easy to skim
+6. [How to Create a Comprehensive How to Guide [+Examples]](https://blog.hubspot.com/marketing/how-to-guide) - A comprehensive guide to How-to Guides. Highly recommended to read as I didn't manage to include most of what's written there. 
