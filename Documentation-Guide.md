@@ -4,4 +4,4 @@ This is a page for standards and guidelines for writing good documentation for V
 - [[Template for a Tutorial]]
 - Blog Post Guidelines
 - Overall Documentation Style
-- Gifs
+- [[How to create a GIF]]
