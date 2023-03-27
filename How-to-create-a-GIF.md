@@ -10,7 +10,7 @@
  > "**Tip**" here's a quick tutorial on Window capture (https://youtu.be/IsrHxGVKjHE?t=52)
  3. In the `Window` section select your terminal.
  4. Drag and make the terminal visible on the screen that will be recorded. You can zoom in, zoom out, move the window, etc. 
- 5. In `Settings -> Video`, I've set the resolution 1704x1266 (because it matches the output of --help command, which initially I wanted to show. It's not that necessary.
+ 5. In `Settings -> Video`, I've set the resolution 1704x1266 (because it matches the output of `vdk --help` command, which initially I wanted to show. It's not that necessary.
  6. Set `Settings -> Output`, to mp4.
  > **Tip:** if you want to use the same terminal colors they are - #6FE9FF and #24272E.
  7. Start recording. You can pause recording once you have a command recorded (I used to clear the screen before I start another command).
