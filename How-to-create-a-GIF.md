@@ -32,7 +32,7 @@
 1. Go to [mp4 to GIF converter](https://www.onlineconverter.com/mp4-to-gif)
 2. Upload your gif and Convert it.
 
-### Success
+### Great success!
 Congrats! You have your GIF ready! 
 
 If you want to add it to your documentation, upload it to the [/support/images](https://github.com/vmware/versatile-data-kit/tree/main/support/images)
