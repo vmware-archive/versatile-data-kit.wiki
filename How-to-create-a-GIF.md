@@ -18,7 +18,7 @@
 
 ### Edit your video 
 1. You can open any video editing software. I use a free editor - [HitFilm Express](https://fxhome.com/product/hitfilm).
-> **Tip:** if you're using another editor, just consider the size of your project (1704x1296) and the colors of the text all the other instructions are HitFilm Express-specific
+> **Tip:** if you're using another editor, just consider the size of your project (1700x1290) and the colors of the text all the other instructions are HitFilm Express-specific
 2. Create a project and set the size of the video to 1700x1290.
 3. Import the video you just made.
 4. Create a new Media source -> Plane -> Set the color to #24272E.
