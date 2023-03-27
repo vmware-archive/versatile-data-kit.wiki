@@ -11,8 +11,6 @@ Guidelines or prerequisites (what do they need to know?)
 ## First step
 When asking users to carry out a step, explain the reasoning behind the action and the expected result.
 
-Hello world
-
 ### Part 1
 
 Part one instructions.
