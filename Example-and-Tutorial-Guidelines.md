@@ -29,9 +29,8 @@ _This is a page in progress. Please mind that when going through it at this stag
 ## 2. Content: 
 1. Explain cause and effect: When asking users to carry out a step, explain the reasoning behind the action and the expected result.
 2. Tips appreciated: Where applicable, add tips (called out by "**Tip:**") to provide users with more intuitive solutions and best practices. You can put TIPs in the block quotes as I did in this tutorial.
-3. Format with caution: Text formatting (bold, italics, etc.) is distracting; use it only when necessary and to your advantage (for warnings, key learnings, etc.).
-4. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
-Refer to links: Where essential for context, include supplementary links ([link text](link URL)) so that users can do their research.
+3. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
+Refer to links: Where essential for context, include supplementary links `[link text](link URL)` so that users can do their research.
 
 > **Tip:**
 > Make your how-to guide easy to skim.
