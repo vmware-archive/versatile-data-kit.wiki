@@ -1,5 +1,3 @@
-_This is a page in progress. Please mind that when going through it at this stage_
-
 ### This page is here to support you with writing a good Tutorial page.
 
 #### Requirements for a tutorial are: 
