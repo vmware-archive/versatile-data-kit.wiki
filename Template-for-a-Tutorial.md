@@ -21,7 +21,7 @@ Part one instructions.
 
 Part two instructions.
 
-> **TIP** place your tip here
+> **Tip:** place your tip here
 
 ## Second Step
 Explain the reasoning and expected result. 
@@ -32,7 +32,7 @@ Instructions
 
 ## Wrap-up
 
-Congratulations on completing this tutorial! (Edit this part as you feel) 
+Congratulations on completing this tutorial! (Edit this part as you feel, with your free form congrats sentence) 
 
 ### Conclusion
 Summarize important lessons you'd like users to take away from the tutorial.
