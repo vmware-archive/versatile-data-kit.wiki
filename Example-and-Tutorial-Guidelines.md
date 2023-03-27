@@ -7,6 +7,7 @@ _This is a page in progress. Please mind that when going through it at this stag
 - easy to understand
 - easy to replicate
 
+![versatile-data-kit-documentation-guide](https://user-images.githubusercontent.com/11227374/228006505-d4f9747a-705d-468e-8be4-eacc5ab2e872.svg)
 
 ## Writing style:
 1. Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
