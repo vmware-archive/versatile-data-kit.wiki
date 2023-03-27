@@ -36,5 +36,5 @@
 Congrats! You have your GIF ready! 
 
 If you want to add it to your documentation, upload it to the [/support/images](https://github.com/vmware/versatile-data-kit/tree/main/support/images)
-And use the following way to embed your video in your documentation, you can adjust your size by changing the width: `<img alt="alt text here" src=" URL to your gif " width=70% height=auto />
+And use the following way to embed your video in your documentation, you can adjust your size by changing the width: `<img alt="alt text here" src=" URL to your gif " width=70% height=auto />`
 
