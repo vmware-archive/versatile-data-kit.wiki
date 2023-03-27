@@ -1,4 +1,4 @@
-_to use this template copy it and edit the sections (delete this instruction)_
+_to use this template, copy it and edit the sections_
 
 ### Start with a goal - what will people learn (what problem are you solving? How the will people benefit from the completion of your tutorial? Short and as straightforward as possible)
 
