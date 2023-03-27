@@ -24,7 +24,7 @@ Part two instructions.
 > **Tip:** place your tip here
 
 ## Second Step
-Explain the reasoning and expected result. 
+Explain the reasoning and expected result.
 
 ### Part 1
 
@@ -37,6 +37,6 @@ Congratulations on completing this tutorial! (Edit this part as you feel, with y
 ### Conclusion
 Summarize important lessons you'd like users to take away from the tutorial.
 
-### What's Next
+### What's Next?
 Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial.
 
