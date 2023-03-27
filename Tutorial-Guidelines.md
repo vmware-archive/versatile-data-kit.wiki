@@ -5,6 +5,7 @@
 - easy to understand
 - easy to replicate
 
+#### Here's the overview of the sections of this Guide
 ![versatile-data-kit-documentation-guide](https://user-images.githubusercontent.com/11227374/228006505-d4f9747a-705d-468e-8be4-eacc5ab2e872.svg)
 
 ## Writing style:
