@@ -15,7 +15,7 @@ _This is a page in progress. Please mind that when going through it at this stag
 4. Give people easy wins: The frustration is the biggest at the beginning. Therefore, it's essential to reduce friction in tutorials.
 5. Be step-by-step: "step one", "step two" sections in tutorials.
 
-> **TIP**
+> **Tip:**
 > Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.<br>
 > People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off different areas of the project.
 
@@ -33,7 +33,7 @@ _This is a page in progress. Please mind that when going through it at this stag
 4. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
 Refer to links: Where essential for context, include supplementary links ([link text](link URL)) so that users can do their research.
 
-> **TIP**
+> **Tip:**
 > Make your how-to guide easy to skim.
 > Many people skim instructions. This means that they quickly skip text that includes stories, data, or longer details. People who skim may pay more attention to introductions, summaries, or the first and last sentences of a chunk of text. Bolded, underlined, or highlighted text can also get their attention.
 
@@ -80,7 +80,7 @@ Code and terminal blocks should be small enough to read:
 2. Wrap up: Summarize important lessons you'd like users to take away from the tutorial.
 3. What's next: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial.
 
-> **TIP**
+> **Tip:**
 > to make your tutorial:
 > - **easy to read** - use the [Hemmingway App](https://hemingwayapp.com/) to improve the readability. Use [Grammarly](https://app.grammarly.com/) to proofread.
 > - **easy to understand** - keep it short and clear. Use simple words and simple terms.
@@ -90,7 +90,8 @@ Code and terminal blocks should be small enough to read:
 ## Next steps
 You can find a ready-to-use template for a tutorial [[Template-for-a-Tutorial]]
 
-Resources for further reading: <br>
+
+## Resources for further reading:
 1. [Writing Great Documentation - What to write - Tutorials](https://jacobian.org/2009/nov/10/what-to-write/#tutorials) - Tutorial guide
 2. [Google Tutorial style guide](https://cloud.google.com/shell/docs/cloud-shell-tutorials/style-guide) - Best Practices
 3. [Google Cloud Documentation Guides - Steps](https://cloud.google.com/shell/docs/cloud-shell-tutorials/tutorials#steps) - Tutorials, steps, headings, formatting
