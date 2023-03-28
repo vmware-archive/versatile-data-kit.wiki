@@ -1,6 +1,9 @@
-_To use this template with the formatting press the **Edit** button on the top right and copy the sections to a [New page](https://github.com/vmware/versatile-data-kit/wiki/_new). You can edit **all the steps below**. Please don't edit the template directly unless you want to improve it._
+_To use this template with the formatting press the **Edit** button on the top right and copy the sections to a [New page](https://github.com/vmware/versatile-data-kit/wiki/_new). You can edit **all the steps below**. Please only edit the template directly if you want to improve it._
 
-### [ Edit: Start with a goal - what will people learn (what problem are you solving? How the will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
+Here's how to use this template: 
+
+
+### [ Edit: Start with a goal - what will people learn (what problem are you solving? How will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
 
 [ If applicable: Who is your audience? ]
 
