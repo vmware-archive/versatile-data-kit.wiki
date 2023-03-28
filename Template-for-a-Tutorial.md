@@ -2,7 +2,6 @@ _To use this template with the formatting press the **Edit** button on the top r
 
 Here's how to use this template: 
 
-
 ### [ Edit: Start with a goal - what will people learn (what problem are you solving? How will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
 
 [ If applicable: Who is your audience? ]
