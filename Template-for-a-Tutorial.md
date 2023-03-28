@@ -28,7 +28,7 @@ _to use this template with the formatting press the **Edit** button on the top r
 
 [ Edit if applicable: instructions ] 
 
-## [ Edit: Wrap-up ] 
+## Wrap-up
 
 [ Edit: Congratulations on completing this tutorial! (Edit this part as you feel, with your free-form congrats sentence) ]
 
