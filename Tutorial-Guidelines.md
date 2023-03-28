@@ -24,13 +24,20 @@
 1. Have focused goals: The first thing a reader looks for in a tutorial is what the tutorial will solve or answer for them. That helps them determine if they're looking at the right article. Before writing the content for your tutorial, establish a well-defined goal you want your users to accomplish.  Tell them what problem you are solving, describe the purpose of the tutorial, what value it is providing, and how it will benefit them. Craft your tutorial, keeping this goal in mind.
 2. Add estimated time commitment: A new user should be able to experience success within 30 minutes. Roughly estimate how long users can expect to spend on the tutorial. Consider breaking it down into several tutorials if it's longer than 15-30 minutes.
 3. Be upfront: Clearly state any prerequisite that users might need to have set up to work through the tutorial uninterrupted. You should tell the reader which tools, services, and resources you will use for the tutorial.
+4. Use graphics: Add supporting images/GIFs and videos. If an image is worth a thousand words, then a video is worth a million. Back your steps by adding graphics. 
+
+> **Tip:** for graphics<br>
+> Supporting images: Screenshots and images can show the user what the tool or software looks like and where they need to click or type.<br>
+> GIFs: Show how to navigate through different screens or demonstrate how a process works. Follow the guide [[How to create a GIF]].<br>
+> Videos: Videos that visually demonstrate the steps and processes for the user.<br>
+> Diagrams and charts: For tutorials that require a visual representation of data, diagrams and charts can be used to help users understand the concepts better.<br>
+> Infographics: Infographics can be used to summarize the tutorial’s key points, making it easier for users to recall the steps they need to take. (like the in this tutorial)<br>
 
 
 ## 2. Content: 
 1. Explain cause and effect: When asking users to carry out a step, explain the reasoning behind the action and the expected result.
-2. Use graphics: Add supporting images/GIFs and videos. If an image is worth a thousand words, then a video is worth a million. Back your steps by adding graphics. 
-3. Tips appreciated: Where applicable, add tips (called out by `**Tip:**`) to provide users with more intuitive solutions and best practices. You can put Tips in the block quotes as I did in this tutorial.
-4. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
+2. Tips appreciated: Where applicable, add tips (called out by `**Tip:**`) to provide users with more intuitive solutions and best practices. You can put Tips in the block quotes as I did in this tutorial.
+3. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
 Refer to links: Where essential for context, include supplementary links `[link text](link URL)` so that users can do their research.
 
 > **Tip:**
