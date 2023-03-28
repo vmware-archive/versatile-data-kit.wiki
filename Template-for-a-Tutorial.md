@@ -1,4 +1,4 @@
-_to use this template with the formatting press the **Edit** button on the top right and copy the sections. You can edit **all the steps below**. Please don't edit the template directly unless you want to improve it_
+_to use this template with the formatting press the **Edit** button on the top right and copy the sections. You can edit **all the steps below**. Please don't edit the template directly unless you want to improve it_ [Create a New page](https://github.com/vmware/versatile-data-kit/wiki/_new)
 
 ### [ Edit: Start with a goal - what will people learn (what problem are you solving? How the will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
 
