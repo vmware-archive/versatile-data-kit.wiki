@@ -44,6 +44,7 @@ _To use this template with the formatting press the **Edit** button on the top r
 
 
 ## Checklist before publishing
+- [ ] I have read the [Versatile Data Kit Tutorial guidelines](https://github.com/vmware/versatile-data-kit/wiki/Tutorial-Guidelines).
 - [ ] Is the goal clear and can be found within the first 30 seconds of opening your tutorial?
 - [ ] Are the steps clear and actionable for accomplishing the task your reader needed help with?
 - [ ] Is it possible to complete your tutorial within 15-30 minutes?
