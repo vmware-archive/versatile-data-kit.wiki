@@ -11,12 +11,12 @@
 ## Writing style:
 1. Keep it light: Tutorials should be informative and helpful in tone but not overly formal.
 2. You, the user: Use second-person pronouns (do use: you, your; don't use: we, I, our, and so on)
-3. Keep it short: Sometimes, you'll need to include just the necessary information instead of writing everything about it. Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
+3. Keep it short: Sometimes, you must include only the necessary information instead of writing everything about it. Aim for no more than 5 steps and 3 code snippets per page. Paragraphs should ideally be 5 lines or fewer and should deal with a singular concept.
 4. Give people easy wins: The frustration is the biggest at the beginning. Therefore, it's essential to reduce friction in tutorials.
 5. Be step-by-step: "step one", "step two" sections in tutorials.
 
 > **Tip:**
-> Success needs to be the outcome of the tutorial. This means you need to playtest the tutorial under various circumstances/systems.<br>
+> Success needs to be the outcome of the tutorial. This means you must playtest the tutorial under various conditions/systems so that a user with no context can run and test it e2e.<br>
 > People use the tutorial to understand how the project will “feel” long-term. This means that it should be cross-sectional; a good tutorial should show off different areas of the project.
 
 
@@ -71,7 +71,7 @@ Also, break down the code into smaller parts, as it will be easier to explain (r
 
 Code and terminal blocks should be small enough to read:
 1. Aim for 10 lines or less.
-2. Aim for 80 characters or less per line, to reduce horizontal scrolling.
+2. Aim for 80 characters or less per line to reduce horizontal scrolling.
 
 
 ## 3. Summary:
