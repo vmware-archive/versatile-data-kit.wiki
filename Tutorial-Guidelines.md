@@ -28,7 +28,7 @@
 
 ## 2. Content: 
 1. Explain cause and effect: When asking users to carry out a step, explain the reasoning behind the action and the expected result.
-2. Tips appreciated: Where applicable, add tips (called out by "**Tip:**") to provide users with more intuitive solutions and best practices. You can put TIPs in the block quotes as I did in this tutorial.
+2. Tips appreciated: Where applicable, add tips (called out by `**Tip:**`) to provide users with more intuitive solutions and best practices. You can put Tips in the block quotes as I did in this tutorial.
 3. Consistent grammar: Use imperative tense when describing user actions and end sentences with a period.
 Refer to links: Where essential for context, include supplementary links `[link text](link URL)` so that users can do their research.
 
