@@ -1,7 +1,8 @@
 _To use this template with the formatting press the **Edit** button on the top right and copy the sections to a [New page](https://github.com/vmware/versatile-data-kit/wiki/_new). You can edit **all the steps below**. Please only edit the template directly if you want to improve it._
 
-Here's how to use this template: <br>
-<img alt="How to use the template GIF" src="https://user-images.githubusercontent.com/11227374/228278751-943b272a-b012-4671-927c-1f0dad28565a.gif" width=70% height=auto />
+#### How to use this template? <br>
+<br>
+<img alt="How to use the template GIF" src="https://user-images.githubusercontent.com/11227374/228278751-943b272a-b012-4671-927c-1f0dad28565a.gif" width=80% height=auto />
 
 ### [ Edit: Start with a goal - what will people learn (what problem are you solving? How will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
 
