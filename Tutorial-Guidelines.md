@@ -27,11 +27,11 @@
 4. Use graphics: Add supporting images/GIFs and videos. If an image is worth a thousand words, then a video is worth a million. Back your steps by adding graphics. 
 
 > **Tip:** for graphics<br>
-> Supporting images: Screenshots and images can show the user what the tool or software looks like and where they need to click or type.<br>
-> GIFs: Show how to navigate through different screens or demonstrate how a process works. Follow the guide [[How to create a GIF]].<br>
-> Videos: Videos that visually demonstrate the steps and processes for the user.<br>
-> Diagrams and charts: For tutorials that require a visual representation of data, diagrams and charts can be used to help users understand the concepts better.<br>
-> Infographics: Infographics can be used to summarize the tutorial’s key points, making it easier for users to recall the steps they need to take. (like the in this tutorial)<br>
+> - Supporting images: Screenshots and images can show the user what the tool or software looks like and where they need to click or type.<br>
+> - GIFs: Show how to navigate through different screens or demonstrate how a process works. Follow the guide [[How to create a GIF]].<br>
+> - Videos: Videos that visually demonstrate the steps and processes for the user.<br>
+> - Diagrams and charts: For tutorials that require a visual representation of data, diagrams and charts can be used to help users understand the concepts better.<br>
+> - Infographics: Infographics can be used to summarize the tutorial’s key points, making it easier for users to recall the steps they need to take. (like the in this tutorial)<br>
 
 
 ## 2. Content: 
