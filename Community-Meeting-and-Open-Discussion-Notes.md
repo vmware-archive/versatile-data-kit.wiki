@@ -9,6 +9,8 @@ Pass: vdk
 2. VDK UI demo (Dilyan)
 3. DAGs with VDK (Gabriel)
 
+Next meeting: 26th of April
+
 
 ## 22nd of February Jupyter Integration - [Watch recording](https://youtu.be/skiD7tzAs88)
 
