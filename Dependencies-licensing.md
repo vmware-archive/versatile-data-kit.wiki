@@ -31,3 +31,5 @@ e.g
 vim licenses.csv
 ```
 
+For a complete list of npm licence crawler options please see here: https://github.com/mwittig/npm-license-crawler
+
