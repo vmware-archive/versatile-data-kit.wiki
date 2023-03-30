@@ -15,3 +15,19 @@ To generate licenses report for dependencies, found per module in ```build/repor
 ./gradlew :pipelines_control_service:generateLicenseReport
 ./model/gradlew generateLicenseReport
 ```
+
+## Angular Frontend 
+
+From within `projects/frontend/data-pipelines` or `projects/frontend/shared-components`
+
+```
+npm i npm-license-crawler -g
+npm-license-crawler --csv licenses.csv
+```
+open the generated licenses.csv in your preferred editor. 
+
+e.g 
+```
+vim licenses.csv
+```
+
