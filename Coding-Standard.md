@@ -4,7 +4,7 @@
 - [Python](#python)
   * [Clarification on access modifiers in python](#clarification-on-access-modifiers-in-python)
   * [Public Python interfaces](#public-python-interfaces)
-  * [Development Status](#development-status)
+- [Development Status](#development-status)
 - [CLI (Command Line interfaces)](#cli-command-line-interfaces)
 - [Error handling](#error-handling)
 - [README files](#readme-files)
@@ -47,11 +47,13 @@ The documentation must specify clearly:
 * For each argument what are the preconditions 
 * Example usages 
 
-### Development Status 
+## Development Status 
 
 Each public python distribution (for example a vdk plugin) should be classified based on its development status. 
 * In setup.py (or setup.cfg) define classifier "Development Status" as defined in https://pypi.org/classifiers.  
 * The semantics of the "Development Status" classifier are same as one defined in https://martin-thoma.com/software-development-stages 
+
+We use the same semantics for the development status of nonpython releases as well. 
 
 ## CLI (Command Line interfaces)
 
