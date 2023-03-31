@@ -18,7 +18,8 @@ To generate licenses report for dependencies, found per module in ```build/repor
 
 ## Angular Frontend 
 
-Build the projects first (cicd/build.sh). From within `projects/frontend/data-pipelines` or `projects/frontend/shared-components` run
+Build the projects first (cicd/build.sh).<br> 
+From within `projects/frontend/data-pipelines` or `projects/frontend/shared-components` run
 
 ```
 npm i npm-license-crawler -g
