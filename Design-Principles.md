@@ -1,7 +1,7 @@
 # **Design Principles**
-- [User-centered design and development](#designprinciples-user-centereddesignand)
-- [“Don’t make me think” user experience](Don’tmakemethink#DesignPrinciples-)
-- [Make data central feature.](#designprinciples-makedatacentralfeature)
+- [User-centered design and development](#user-centered-design-and-development)
+- [“Don’t make me think” user experience](dont-make-me-think-user-experience)
+- [Make data central feature.](#make-data-central-feature)
 
 
 # **User-centered design and development**
