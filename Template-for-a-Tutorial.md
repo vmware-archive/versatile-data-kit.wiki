@@ -53,3 +53,4 @@ _To use this template with the formatting press the **Edit** button on the top r
 - [ ] Is it easy to read? [Hemingway](https://hemingwayapp.com/). [Quillbot](https://quillbot.com/) is good for fluency and paraphrasing.
 - [ ] Did you check and fix the accessibility issues? [WAVE](https://wave.webaim.org/)
 - [ ] Is there a Call to Action / Next Steps?
+- [ ] Test with a user if the tutorial is understandable - if applicable and if possible
