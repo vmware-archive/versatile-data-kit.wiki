@@ -99,10 +99,4 @@ The primary focus now is on enabling data engineers to develop data sets (data m
 And ensuring that the data sets being generated are of high quality, easily accessible, and well-documented. 
 The quick rise of tools like [Mage.ai](http://Mage.ai), [Airbyte](https://airbyte.com/blog/data-orchestration-trends), and [Dagster](https://docs.dagster.io/concepts/assets/software-defined-assets) highlights this trend.
 
-if VDK (Versatile Data Kit) wants to provide a compelling solution for data practitioners, it should see how to adapt to the industry trend and focus more on the data aspect.
-
-
-
-This page sends [SuperCollider telemetry](https://supercollider.vmware.com). Learn more about [this widget](file:////display/VAC/Telemetry+Macro).  Who saw this page besides the author?🔄
-
-
+if VDK (Versatile Data Kit) wants to provide a compelling solution for data practitioners, it should see how to adapt to the industry trend and focus more on the data aspect. 
