@@ -10,10 +10,12 @@
 - **Don’t implement anything that won’t be adopted immediately by at least 1 (preferably more) user(s).**
 
 User-centered design (UCD) is a design approach that focuses on the needs, preferences, and limitations of end-users at each stage of the development process. 
-The goal is to create products that are usable, efficient, and enjoyable for the people who will be using them.
+The goal is to create products and features that are usable, efficient, and enjoyable for the people who will be using them.
+And this can help if we understand the **real problems and pain points** of the users.
 
 Particularly important is users' involvement in each stage ensures that the final product meets their needs and expectations. 
 Let's make a breakdown and see how end users can be involved in each stage of the development cycle.
+
 ### **Planning and requirements gathering**
 - Conducting interviews, surveys, or questionnaires to understand user needs, preferences, and pain points.
 - Observing users (if possible in their natural environments is invaluable) to understand their context and how they interact with existing solutions and what challenges they face.
