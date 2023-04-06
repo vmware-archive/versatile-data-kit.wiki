@@ -24,10 +24,8 @@ What follows are some tips on how end users can be involved in each stage of the
 - Co-creation workshops: Invite end users to participate in brainstorming sessions, where we can collaborate to generate ideas.
 ### **Design**
 - Gathering feedback on mockups, wireframes, or early prototypes to ensure the design is aligned with user expectations and needs.
-
-·       Involving users in reviewing and providing feedback on user flow and interaction design concepts. This ensures that the software's interfaces, and interaction patterns are intuitive and user-friendly.
-
-·       Once the design has been further refined, involve users in testing high-fidelity prototypes (e.g., interactive or functional prototypes).
+- Involving users in reviewing and providing feedback on user flow and interaction design concepts. This ensures that the software's interfaces, and interaction patterns are intuitive and user-friendly.
+- Once the design has been further refined, involve users in testing high-fidelity prototypes (e.g., interactive or functional prototypes).
 ### **Development**
 - Engaging users in testing early versions of the product or some specific features, providing feedback on functionality, performance, and usability.
 - Collaborating with users to refine and iterate on the design (especially of user-facing interfaces). 
@@ -39,11 +37,11 @@ What follows are some tips on how end users can be involved in each stage of the
 - Encouraging users to report bugs, suggest improvements, or share their experiences with the product to inform future updates or enhancements
 
 
-
 By actively involving users throughout the design and development process, we can create products and services that are more likely to meet user needs, foster satisfaction, and ultimately succeed.
 
 
 # **“Don’t make me think” user experience**
+
 - **Make user experience clear, simple, and easy to use.**
 - **Users should be able to quickly and easily understand what the interface does and how to use it, without having to stop and think too much**
 - **Learn from Jony Ive, Steve Krug, Jakob Nielsen. Read "[Don't Make Me Think](https://www.goodreads.com/cs/book/show/18197267)" by Steve Krug**
