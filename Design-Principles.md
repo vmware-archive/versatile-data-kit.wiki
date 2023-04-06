@@ -15,7 +15,8 @@ The goal is to create products and features that are usable, efficient, and enjo
 To achieve this, we need to understand the **real problems and pain points** of the users.
 
 Particularly important is users' involvement in each stage ensures that the final product meets their needs and expectations. 
-Let's make a breakdown and see how end users can be involved in each stage of the development cycle.
+
+What follows are some tips on how end users can be involved in each stage of the development cycle.
 
 ### **Planning and requirements gathering**
 - Conducting interviews, surveys, or questionnaires to understand user needs, preferences, and pain points.
