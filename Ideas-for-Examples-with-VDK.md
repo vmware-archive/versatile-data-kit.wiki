@@ -4,13 +4,14 @@ _It provides a list of ideas to write VDK usage examples. The examples are taken
 
 | Idea                                                              | Link to an existing example      | Comments      | Asignee | 
 | ------------------------------------------------------------------| -------------------------------- | ------------- | ------- |
-| End-to-end data pipeline with VDK | [Airflow e2e GoodReads Example](https://awesomeopensource.com/project/san089/goodreads_etl_pipeline) | Comments | 
+| End-to-end data pipeline with VDK | [Airflow e2e GoodReads Example](https://awesomeopensource.com/project/san089/goodreads_etl_pipeline) | | 
 | Data Engineering project in 20 minutes | [Scrape Real-Estate Properties Witt Spark, Delta Lake, S3](https://www.sspaeti.com/blog/data-engineering-project-in-twenty-minutes/) | |
 | VDK tutorial for beginners - Full course - build your pipelines in 2h.. (or x time) | | Good for YT video playlist | |
+| Full DE lifecycle project with Architecture diagram  + tests + template | [Good source](https://www.startdataengineering.com) | Good blogs, well perceived on Reddit, amazing examples. The website is a great inspiration. We could ask him to write for us |
 | Collection and integration of data from numerous sources | [Streaming example](https://github.com/mspnp/azure-databricks-streaming-analytics) | Various Data Sources Like APIs, CSVs, Webpages, JSON, etc.  | |
-| Setting up your data infrastructure | | Inspired by a Reddit post by a blogger describing what people are asking for | |
+| Setting up your data infrastructure | | Inspired by a [Reddit post](https://www.reddit.com/r/dataengineering/comments/ygieh8/data_engineering_projects_with_template_airflow/) by a blogger describing what people are asking for | |
 | Developing Production pipelines with VDK | | Setting up Staging / Production | |
-| Data engineering project with free template: VDK + PostgreSQL (anything else) + AWS | [This is a perfect example of a good blogpost](https://www.startdataengineering.com/post/data-engineering-projects-with-free-template/) | Very well perceived in Reddit |
+| Data engineering project with free template: VDK + PostgreSQL (anything else) + AWS | [This is a perfect example of a good blogpost](https://www.startdataengineering.com/post/data-engineering-projects-with-free-template/) | |
 | Batch processing full data pipeline - AWS S3 data lake + VDK  | [Airflow and the data movie reviews](https://www.startdataengineering.com/post/data-engineering-project-for-beginners-batch-edition/) | | |
 | Near real-time data project. Cron is pulling it every 5 minutes. | [Bitcoin exchange data from CoinCap API](https://www.startdataengineering.com/post/data-engineering-project-to-impress-hiring-managers/) | | 
 | Data orchestration - ingestion, scheduling and setting dependencies - DAGs | | | 
@@ -36,6 +37,6 @@ _It provides a list of ideas to write VDK usage examples. The examples are taken
 | Movie recommendations with Azure using Spark SQL | [Example](https://www.projectpro.io/project-use-case/analyse-movie-ratings-data) | | |
 | Other ideas | [28 project ideas almost all are amazing](https://www.springboard.com/blog/data-analytics/data-analysis-projects/) |
 | NLP projects | [Ideas](https://www.springboard.com/blog/data-science/nlp-projects/) | idk if it makes sense to do with VDK, but it's an amazing source of inspiration for interesting projects | |
-
+| 
 
 
