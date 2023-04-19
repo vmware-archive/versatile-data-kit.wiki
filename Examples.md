@@ -22,6 +22,7 @@ Examples use cases solved with Versatile Data Kit:
 - [[Scheduling a Data Job for automatic execution]]
 - [Workflow of Data Jobs using Airflow](https://github.com/vmware/versatile-data-kit/tree/main/examples/airflow-example)
 - [[Using Meta Jobs to manage jobs in a DAG]]
+- [[Using DAGs to manage Data Jobs with arguments]]
 <!-- - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)-->
 
 ## Scenarios 
