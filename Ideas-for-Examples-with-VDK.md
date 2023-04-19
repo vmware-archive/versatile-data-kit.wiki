@@ -33,7 +33,7 @@ _It provides a list of ideas to write VDK usage examples. The examples are taken
 | YouTube video stats | [Dataset of a daily record of the top trending YouTube videos and inspiration for projects](https://www.kaggle.com/datasets/rsrishav/youtube-trending-video-dataset) | This dataset needs cleaning and it can be used for - Sentiment analysis - Categorizing YouTube videos based on their comments and statistics. - Analyzing what factors affect how popular a YouTube video will be - Statistical analysis over time | |
 | Stock sentiment—i.e. how people are feeling about a stock | [Example](https://medium.com/datadriveninvestor/use-github-actions-to-create-a-live-stock-sentiment-dashboard-online-580a08457650) | Project sounds really cool | |
 | Inflation tracking - calculation the inflation rate | [Example](https://github.com/uhussain/WebCrawlerForOnlineInflation) | |
-| Real estate price change | | Btw, now could be really interesting to track  | |
+| Real estate price change | | Now could be really interesting to track  | |
 | Movie recommendations with Azure using Spark SQL | [Example](https://www.projectpro.io/project-use-case/analyse-movie-ratings-data) | | |
 | Other ideas | [28 project ideas almost all are amazing](https://www.springboard.com/blog/data-analytics/data-analysis-projects/) |
 | NLP projects | [Ideas](https://www.springboard.com/blog/data-science/nlp-projects/) | idk if it makes sense to do with VDK, but it's an amazing source of inspiration for interesting projects | |
