@@ -12,7 +12,7 @@ Pass: vdk
 1. RADME updates and VDK intro (Agi)
 2. VDK’s latest release (Antoni)
 3. VDK UI demo (Paul)
-4. Next meeting topic. Date: 24th of May (Agi)
+4. Next meeting topic. Date: 31th of May (Agi)
 
 
 ## 22nd of February Jupyter Integration - [Watch recording](https://youtu.be/skiD7tzAs88)
