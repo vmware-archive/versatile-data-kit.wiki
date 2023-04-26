@@ -4,8 +4,8 @@
 Meeting URL: https://VMware.zoom.us/j/97596186544?pwd=RGR3eStkYzNYemVXRlJ3SVBWUUM1QT09 <br>
 Pass: vdk
 
-Community meetings are held to discuss the project and keep all members and people interested in the project up to date.
-Meetings are available to the public, open for general discussion, and are recorded.
+**Community meetings are held to discuss the project and keep all members and people interested in the project up to date.**
+**Meetings are available to the public, open for general discussion, and are recorded.**
 
 ### Agenda: 
 1. RADME updates and VDK intro (Agi)
