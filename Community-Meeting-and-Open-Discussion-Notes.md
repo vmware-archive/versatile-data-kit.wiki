@@ -5,9 +5,10 @@ Meeting URL: https://VMware.zoom.us/j/97596186544?pwd=RGR3eStkYzNYemVXRlJ3SVBWUU
 Pass: vdk
 
 ### Agenda: 
-1. VDK’s latest release (Antoni)
-2. VDK UI demo (Paul)
-3. Next meeting topic. Date: 24th of May (Agi)
+1. Readme improvements and VDK intro (Agi)
+2. VDK’s latest release (Antoni)
+3. VDK UI demo (Paul)
+4. Next meeting topic. Date: 24th of May (Agi)
 
 
 ## 22nd of February Jupyter Integration - [Watch recording](https://youtu.be/skiD7tzAs88)
