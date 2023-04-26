@@ -8,6 +8,7 @@ Pass: vdk
 **Meetings are available to the public, open for general discussion, and are recorded.**
 
 ### Agenda: 
+0. Intro to the agenda and people - what are you working on lately?
 1. RADME updates and VDK intro (Agi)
 2. VDK’s latest release (Antoni)
 3. VDK UI demo (Paul)
