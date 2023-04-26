@@ -93,5 +93,5 @@ A README file of a project or a plugin should contain (whichever is applicable):
 - how to install the project (e.g. how to install and configure its dependencies);
 - how to configure the project (e.g. where the configuration file resides, and what each configuration property means);
 - how to use it (e.g. what command to execute and examples).
-- how to build the project (e.g. how to compile its source code);
+- how to build (and test) the project (e.g. how to compile its source code); (note: needed only if there's no dedicated contributing file for the project or plugin)
  
