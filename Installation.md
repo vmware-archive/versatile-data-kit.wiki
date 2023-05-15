@@ -28,7 +28,7 @@ pip install quickstart-vdk
 ```
 This will install VDK with support for some common databases and job lifecycle management operations.
 
-In order to upgrade use: 
+To upgrade an already existing installation of quickstart-vdk, use: 
 ```bash
 pip install --upgrade --upgrade-strategy eager quickstart-vdk
 ```
@@ -59,9 +59,7 @@ See the [plugins README](https://github.com/vmware/versatile-data-kit/blob/main/
 Versatile Data Kit includes Control Service server enabling deploying, managing and monitoring Data Jobs.
 You can see the [REST API Swagger documentation here](https://app.swaggerhub.com/apis-docs/tozka/taurus-data-pipelines/1.0)
 
-<!--
 ## Install locally  
-
 
 **Prerequisites**
 
@@ -74,8 +72,7 @@ Then run:
 ```bash 
    vdk server --install 
 ```
-This will install Control Service on your local machine and configure local installation of VDK to use it. 
--->
+This will install Control Service on your local machine and configure local installation of VDK to use it.
 
 ## Install in Production
 
