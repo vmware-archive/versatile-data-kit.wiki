@@ -43,7 +43,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Blog/repo name and description                                          | Author       | Site     | Date        |
 |-------------------------------------------------------------------------|--------------|----------|-------------|
-| [Comparing Versatile Data Kit with Apache Airflow](https://medium.com/versatile-data-kit/comparing-versatile-data-kit-with-apache-airflow-db3a082f588b) | [Gabriel Georgiev](https://github.com/gageorgiev) | medium.com/versatile-data-kit | 25-January-2025 | 
+| [How to Keep Track of Data Versions Using Versatile Data Kit](https://towardsdatascience.com/how-to-keep-track-of-data-versions-using-versatile-data-kit-f1916f18737e) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 3-May-2023 | 
+| [Comparing Versatile Data Kit with Apache Airflow](https://medium.com/versatile-data-kit/comparing-versatile-data-kit-with-apache-airflow-db3a082f588b) | [Gabriel Georgiev](https://github.com/gageorgiev) | medium.com/versatile-data-kit | 25-January-2023 | 
 | [Data Engineering Tricks: How To Get Dirty Data Cleaned through VDK](https://medium.com/geekculture/data-engineering-tricks-how-to-get-dirty-data-cleaned-through-vdk-60eeeda11ba0) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com | 20-December-2022 | 
 | [Versatile Data Kit data engineering framework for dbt users](https://medium.com/versatile-data-kit/versatile-data-kit-data-engineering-framework-for-dbt-users-46df614e7dcb) | [Desislava Borisova](https://www.linkedin.com/in/desislava-valkova/) | medium.com | 24-October-2022 |
 | [How to Create a Data Formatting Plugin in VDK](https://towardsdatascience.com/how-to-create-a-data-formatting-plugin-in-vdk-dc5f1c7d206d) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com/versatile-data-kit | 13-October-2022 |
@@ -62,6 +63,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
+| [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [DevOps best practices for DataOps Mesh](https://youtu.be/5aeyjjSO2ac) | Agita Jaunzeme | Online | 12-May-2023 |
+| [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [Preserving customer privacy using Differential Privacy and Versatile Data Kit.](https://youtu.be/Z9zCtkbKOgU) | Paul Murphy | Online | 12-May-2023 |
 | [Conf42 DevOps 2023](https://www.conf42.com/) | [DataOps as a Service](https://www.youtube.com/watch?v=UjJ4ox9lLqo) | [Antoni Ivanov](https://github.com/tozka) |  Online | 26-January-2023 |
 | [Conf42 DevOps 2023](https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh) | [DevOps Best Practices for DataOps Mesh](https://youtu.be/vfnTNV1KeF0) | [Agita Jaunzeme](https://github.com/in/agita) | Online | 26-January-2023 |
 | [DSC Europe 2022](https://datasciconference.com/) | [DataOps as a Service](https://datasciconference.com/schedule/day-two.html#)  |  [Antoni Ivanov](https://github.com/tozka) and [Dimira Petrova](https://www.linkedin.com/in/dimira-petrova-6bb66458/) | Belgrade, Serbia | 18-November-2022 12:30 CET |
@@ -82,8 +85,7 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
 | [Data Ceili 2023](https://www.dataceili.io/) | DevOps best practices for DataOps Mesh | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
 | [DSC Adria 23'](https://dscadria.com/index.html) |  Practical Kimball Patterns | Antoni Ivanov | Zagreb, Croatia | 18-May-2023 12:30
-| [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [DevOps best practices for DataOps Mesh](https://www.newstarsofdata.com/speakers/#) | Agita Jaunzeme | Online | 12-May-2023 10:30
-| [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [Preserving customer privacy using Differential Privacy and Versatile Data Kit.](https://www.newstarsofdata.com/speakers/#) | Paul Murphy | Online | 12-May-2023 12:00 |
+
 
 ### Upcoming Blogs
 
