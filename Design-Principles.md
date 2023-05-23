@@ -69,9 +69,7 @@ What follows are some tips and techniques (these may be subject to revision in t
 ### **Intuitive Navigation**
 - Use **standard navigation patterns**, such as menus, tabs, or breadcrumbs
 - Maintain **consistency** in placement, style, and function across your interface
-
-·       **Make it easy to go back.** Implement clear and accessible back buttons or other navigation aids
-
+- **Make it easy to go back.** Implement clear and accessible back buttons or other navigation aids
 - Offer **visual cues when users complete actions**, like button changes or confirmation messages
 - Use clear, concise, and informative error messages to help users **understand what went wrong and how to resolve it**.
 - **Keep users informed** about ongoing processes (e.g., loading times) with progress indicators.
