@@ -44,7 +44,7 @@ By actively involving users throughout the design and development process, we ca
 
 - **Make user experience clear, simple, and easy to use.**
 - **Users should be able to quickly and easily understand what the interface does and how to use it, without having to stop and think too much**
-- **Learn from Jony Ive, Steve Krug, Jakob Nielsen. Read "[Don't Make Me Think](https://www.goodreads.com/cs/book/show/18197267)" by Steve Krug or "[The Design of Everyday Things](https://www.goodreads.com/en/book/show/840)" by Don Norman.**
+- **Learn from Jony Ive, Steve Krug, Jakob Nielsen. Read "[Don't Make Me Think](https://www.goodreads.com/cs/book/show/18197267)" by Steve Krug (and after that "[The Design of Everyday Things](https://www.goodreads.com/en/book/show/840)" by Don Norman.**)
 
 Creating a "Don't Make Me Think" user experience means putting the user first, prioritizing simplicity, and focusing on clear communication.
 We want to create interfaces that are not only visually appealing but also highly functional and accessible, allowing users to effortlessly interact with your product or service
