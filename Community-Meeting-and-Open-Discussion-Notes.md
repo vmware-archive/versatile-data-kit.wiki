@@ -1,11 +1,19 @@
-# 26th of April - VDK UI demo
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA0MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
+# 31st of May - Generative Data Packs and DevOps for Data
+15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA1MzFUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
 
-Meeting URL: https://VMware.zoom.us/j/97596186544?pwd=RGR3eStkYzNYemVXRlJ3SVBWUUM1QT09 <br>
+Meeting URL: https://vmware.zoom.us/j/92239917521?pwd=bHR6SUR3TkluL2d4bFJ0Tm84cjZYdz09 <br>
 Pass: vdk
 
 **Community meetings are held to discuss the project and keep all members and people interested in the project up to date.**
 **Meetings are available to the public, open for general discussion, and are recorded.**
+
+### Agenda: 
+1. Intro to the agenda and people - what are you working on lately?
+2. VDK’s latest release (Antoni)
+3. Generative Data Packs (Iva)
+4. DevOps for Data (Agi)
+
+# 26th of April - VDK UI demo [Watch Recording](https://youtu.be/lzdnyvoJ1mA)
 
 ### Agenda: 
 0. Intro to the agenda and people - what are you working on lately?
