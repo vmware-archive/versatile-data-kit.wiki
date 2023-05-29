@@ -4,6 +4,7 @@
 - [Python](#python)
   * [Clarification on access modifiers in python](#clarification-on-access-modifiers-in-python)
   * [Public Python interfaces](#public-python-interfaces)
+- [Helm Charts](#helm-charts)
 - [Development Status](#development-status)
 - [CLI (Command Line interfaces)](#cli-command-line-interfaces)
 - [Error handling](#error-handling)
@@ -46,6 +47,12 @@ The documentation must specify clearly:
 * What are the possible effects and side effects
 * For each argument what are the preconditions 
 * Example usages 
+
+## Helm Charts 
+
+Versatile Data Kit Helm Charts aim to be part of Bitnami Application Catalog. 
+We try to follow (where feasible) [best practices established by Bitnami](https://docs.bitnami.com/tutorials/series/best-practices-helm/)
+and reuse best practices, charts, and ideas from [bitnami charts repository](https://github.com/bitnami/charts)
 
 ## Development Status 
 
