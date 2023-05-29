@@ -13,7 +13,7 @@ Pass: vdk
 3. Generative Data Packs (Iva)
 4. DevOps for Data (Agi)
 
-# 26th of April - VDK UI demo [Watch Recording](https://youtu.be/lzdnyvoJ1mA)
+## 26th of April - VDK UI demo [Watch Recording](https://youtu.be/lzdnyvoJ1mA)
 
 ### Agenda: 
 0. Intro to the agenda and people - what are you working on lately?
