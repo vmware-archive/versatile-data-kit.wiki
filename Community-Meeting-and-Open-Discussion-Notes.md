@@ -8,7 +8,7 @@ Pass: vdk
 **Meetings are available to the public and are recorded.**<br>
 **Please don't hesitate to start a conversation**<br>
 
-Invitation to have your camera on
+Invitation to have your camera on.<br>
 Please, introduce yourself before you speak or ask questions etc. 
 
 ### Agenda: 
