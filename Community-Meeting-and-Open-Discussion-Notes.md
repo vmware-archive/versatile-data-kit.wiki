@@ -6,6 +6,10 @@ Pass: vdk
 
 **Community meetings are held to discuss the project and keep all members and people interested in the project up to date.**
 **Meetings are available to the public, open for general discussion, and are recorded.**
+**Please don't hesitate to start a conversation**
+
+Invitation to have your camera on
+Please, introduce yourself before you speak or ask questions etc. 
 
 ### Agenda: 
 1. Intro to the agenda and people - what are you working on lately?
