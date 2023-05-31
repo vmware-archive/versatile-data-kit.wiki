@@ -4,18 +4,19 @@
 Meeting URL: https://vmware.zoom.us/j/92239917521?pwd=bHR6SUR3TkluL2d4bFJ0Tm84cjZYdz09 <br>
 Pass: vdk
 
-**Community meetings are held to discuss the project and keep all members and people interested in the project up to date.**
-**Meetings are available to the public, open for general discussion, and are recorded.**
+**Community meetings are held to keep all people interested in the project up to date.**
+**Meetings are available to the public and are recorded.**
 **Please don't hesitate to start a conversation**
 
 Invitation to have your camera on
 Please, introduce yourself before you speak or ask questions etc. 
 
 ### Agenda: 
-1. Intro to the agenda and people - what are you working on lately?
-2. VDK’s latest release (Antoni)
-3. Generative Data Packs (Iva)
-4. DevOps for Data (Agi)
+1. VDK’s latest release (Antoni)
+2. Generative Data Packs (Iva)
+3. DevOps for Data (Agi)
+
+Next meeting: 28th of June (?)
 
 ## 26th of April - VDK UI demo [Watch Recording](https://youtu.be/lzdnyvoJ1mA)
 
