@@ -4,9 +4,9 @@
 Meeting URL: https://vmware.zoom.us/j/92239917521?pwd=bHR6SUR3TkluL2d4bFJ0Tm84cjZYdz09 <br>
 Pass: vdk
 
-**Community meetings are held to keep all people interested in the project up to date.**
-**Meetings are available to the public and are recorded.**
-**Please don't hesitate to start a conversation**
+**Community meetings are held to keep all people interested in the project up to date.**<br>
+**Meetings are available to the public and are recorded.**<br>
+**Please don't hesitate to start a conversation**<br>
 
 Invitation to have your camera on
 Please, introduce yourself before you speak or ask questions etc. 
