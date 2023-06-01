@@ -1,8 +1,5 @@
-# 31st of May - Generative Data Packs and DevOps for Data
+# Next meeting: 28th of June
 15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA1MzFUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com&scp=ALL)
-
-Meeting URL: https://vmware.zoom.us/j/92239917521?pwd=bHR6SUR3TkluL2d4bFJ0Tm84cjZYdz09 <br>
-Pass: vdk
 
 **Community meetings are held to keep all people interested in the project up to date.**<br>
 **Meetings are available to the public and are recorded.**<br>
@@ -11,12 +8,13 @@ Pass: vdk
 Invitation to have your camera on.<br>
 Please, introduce yourself before you speak or ask questions etc. 
 
+### 31st of May - Generative Data Packs and DevOps for Data
+
 ### Agenda: 
 1. VDK’s latest release (Antoni)
 2. Generative Data Packs (Iva)
 3. DevOps for Data (Agi)
 
-Next meeting: 28th of June (?)
 
 ## 26th of April - VDK UI demo [Watch Recording](https://youtu.be/lzdnyvoJ1mA)
 
