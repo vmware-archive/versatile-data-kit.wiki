@@ -8,7 +8,7 @@
 Invitation to have your camera on.<br>
 Please, introduce yourself before you speak or ask questions etc. 
 
-### 31st of May - Generative Data Packs and DevOps for Data
+## 31st of May - Generative Data Packs and DevOps for Data
 
 ### Agenda: 
 1. VDK’s latest release (Antoni)
