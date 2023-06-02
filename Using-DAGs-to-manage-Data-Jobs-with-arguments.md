@@ -56,7 +56,7 @@ pip install quickstart-vdk
 pip install vdk-dag
 ```
 Note that Versatile Data Kit requires Python 3.7+. See the
-[Installation page](https://github.com/vmware/versatile-data-kit/wiki/Installation#install-sdk) for more details.
+See the [main guide](https://github.com/vmware/versatile-data-kit/blob/main/README.md#getting-started) for getting started with quickstart-vdk for more details.
 Also, make sure to [install quickstart-vdk](https://github.com/vmware/versatile-data-kit/wiki/Installation#install-quickstart-vdk) in a separate Python virtual environment.
 
 This example also requires Trino DB installed.
