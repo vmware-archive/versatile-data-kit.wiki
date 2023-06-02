@@ -33,7 +33,7 @@ If you have not done so already, you can install Versatile Data Kit and the plug
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+. 
-See the [[Installation page|installation#install-sdk]] for more details.
+See the [main guide](https://github.com/vmware/versatile-data-kit/blob/main/README.md#getting-started) for getting started with quickstart-vdk for more details.
 
 Ingestion requires us to set environment variables for:
 - the type of database in which we will be ingesting;
