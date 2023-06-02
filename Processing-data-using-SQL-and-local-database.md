@@ -31,7 +31,7 @@ You can install Versatile Data Kit and the plugins required for this example by 
 pip install quickstart-vdk
 ```
 Note that Versatile Data Kit requires Python 3.7+.
-See the [[Installation page|installation#install-sdk]] for more details.
+See the [main guide](https://github.com/vmware/versatile-data-kit/blob/main/README.md#getting-started) for getting started with quickstart-vdk for more details.
 
 Your instance of Versatile Data Kit is pre-configured to connect to an SQLite database. The path to the database we just downloaded must be declared as an environment variable.
 ```sh
