@@ -86,6 +86,12 @@ Summarized those are:
 
 Errors should not explain our (the developer) problem. Explain their (the user, and sometimes the caller) problem, and provide info valuable for THEM to understand what actions to take.
 
+To ensure efficient communication and effective troubleshooting, all user-facing errors, warnings, and alerts must include clear information on: 
+- What the system was trying to do when the error occurred (avoiding overly technical language)
+- Why the error might have happened
+- The potential impact (consequences) on the user or system
+- And any recommended countermeasures that users can take to recover from the error or to prevent the error from recurring.
+
 Make sure you follow [Error handling format](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling) which aims to help write clearer and more consistent error messages.
 
 ## README files
