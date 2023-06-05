@@ -92,7 +92,7 @@ To ensure efficient communication and effective troubleshooting, all user-facing
 - The potential impact (consequences) on the user or system
 - And any recommended countermeasures that users can take to recover from the error or to prevent the error from recurring.
 
-Make sure you follow [Error handling format](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling) which aims to help write clearer and more consistent error messages.
+See also [Error handling format](https://github.com/vmware/versatile-data-kit/blob/main/projects/control-service/CONTRIBUTING.md#error-handling) which explains in more detail and proposes a format that aims to help write clearer and more consistent error messages.
 
 ## README files
 
