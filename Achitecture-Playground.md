@@ -39,8 +39,8 @@ It can be installed locally on user's machine to enable local development experi
 It follows plugin-oriented architecture where all functionality is built through plugins which enables reconstructing VDK SDK in any flavour depending on the organization's needs.  
 
 <p float="left">
-  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/7863b3db-6316-48cf-be74-fd756ec92609" width="400" /> 
-  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a08326e1-80c2-4325-85ec-bae52adb4be9" width="400" />
+  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/7863b3db-6316-48cf-be74-fd756ec92609" width="500" /> 
+  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a08326e1-80c2-4325-85ec-bae52adb4be9" width="500" />
 </p>
 
 
