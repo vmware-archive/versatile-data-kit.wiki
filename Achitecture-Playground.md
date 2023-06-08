@@ -15,14 +15,33 @@ Great recommendations and documentation practices for architecture:
 
 # Overview 
 
-// Explain the problem . This is not the technical goal. Customer problems are always Business Problems. Infrastructure architecture problems must also be cast as Business Problems.
+Versatile Data Kit allows anyone to implement automated batch data ingestion and data transformation: 
+* By ingestion we mean the process of collecting data from various sources and pushing into an analytical data store.
+* By transformation we mean the process of building curated datasets, which are ready to be easily consumed by the business for specific use cases 
 
+### Goals
+
+The main goal of the Versatile Data Kit is to enable efficient data engineering. 
  
+* VDK aims to provide a simpler, more flexible approach to the development of data that reduces the amount of boilerplate code that data engineers have to write.
+* VDK aims to establish and implement good software development and engineering practices, such as, testing, separation of concerns, loose coupling, versioning, code/config separation which make code and datasets more maintainable and testable
+* VDK aims to encourage best practices in data engineering, such as providing automated error handling, support for quality, and validation, and making it easy to reuse data modeling techniques.
+* VDK aims to enable users to choose to use only the specific functionalities or modules they need and nothing more. And developers can extend the framework with new functionalities as the data ecosystem evolves.
+
 # Architecture
 
-// System Context Diagram 
+Versatile Data Kit is conceptually composed of two parts: Control Service and Python-based SDK. 
 
+The Control Service provides all the horizontal components required to configure and run data jobs: the UI, and REST APIs for deployment, execution, properties and secrets. Also job scheduling, logging, alerting, monitoring etc.
 
+The VDK SDK consists of all user tools that assist in developing data jobs with a focus on data ingestion and data transformation. 
+It can be installed locally on user's machine to enable local development experience. 
+It follows plugin-oriented architecture where all functionality is built through plugins which enables reconstructing VDK SDK in any flavour depending on the organization's needs.  
+
+<p float="left">
+  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a08326e1-80c2-4325-85ec-bae52adb4be9" width="400" />
+  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/7863b3db-6316-48cf-be74-fd756ec92609" width="400" /> 
+</p>
 
 
 ## VDK SDK 
@@ -30,15 +49,5 @@ Great recommendations and documentation practices for architecture:
 
 ## VDK Control Service 
 
-At least one diagram, unless your Shepherd and you think it is not needed.
-The Big Picture can be a static view of the architecture
-It can be a network flow diagram. 
-Sometimes you might have both static view and a network flow.
-Words describing the Big Picture and how the Big Picture solves the Business Problem.
  
-Including Big Picture and text, your One-Pager is a maximum of two pages when exported to PDF via Confluence (click on "..." and select export to PDF). Roughly, one page for the diagrams, and one page for the text, but the 50/50 balance between diagram and text is not required. 
-
-As of May 24, 2019, comments on the One-Pager should be in the Confluence of the One-Pager. If anyone has added comments to the Jira item, move them to the Confluence One-Pager item, and delete the comments if possible from the One-Pager. Comments do not count against the two page limit.
-
-The 2-page limit, as measured by the result of using Confluence's built in Export to PDF capability is strictly enforced. One-Pagers exceeding the limit will be rejected, including a One-Pager that is a Fast-Track.
 
