@@ -30,7 +30,7 @@ The main goal of the Versatile Data Kit is to enable efficient data engineering.
 
 # Architecture
 
-Versatile Data Kit is conceptually composed of two parts: Control Service and Python-based SDK. 
+Versatile Data Kit is conceptually composed of two independently usable components: Control Service and Python-based SDK. 
 
 The Control Service provides all the horizontal components required to configure and run data jobs: the UI, and REST APIs for deployment, execution, properties and secrets. Also job scheduling, logging, alerting, monitoring etc.
 
