@@ -30,18 +30,22 @@ The main goal of the Versatile Data Kit is to enable efficient data engineering.
 
 # Architecture
 
-Versatile Data Kit is conceptually composed of two independently usable components: Control Service and Python-based SDK. 
+Versatile Data Kit is conceptually composed of two independently usable components: 
+- Control Service
+- Python-based SDK. 
+### 
 
-The Control Service provides all the horizontal components required to configure and run data jobs on any cloud: the UI, and REST APIs for deployment, execution, properties and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on Kubernetes for many of its functionalities.
+<img src="https://github.com/vmware/versatile-data-kit/assets/2536458/7863b3db-6316-48cf-be74-fd756ec92609" width="100%"   />
+<p >
+The Control Service provides all the horizontal components required to configure and run data jobs on any cloud: the UI, and REST APIs for deployment, execution, properties and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on Kubernetes for many of its functionalities.</p>
+
+<img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a08326e1-80c2-4325-85ec-bae52adb4be9" width="100%" />
 
 The VDK SDK consists of all user tools that assist in developing data jobs focusing on data ingestion and transformation. 
 It can be installed locally on the user's machine to enable a local development experience. 
 It follows plugin-oriented architecture where all functionality is built through plugins which enables reconstructing VDK SDK in any flavor depending on the organization's and users' needs.  
 
-<p float="left">
-  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/7863b3db-6316-48cf-be74-fd756ec92609" width="400" /> 
-  <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a08326e1-80c2-4325-85ec-bae52adb4be9" width="400" />
-</p>
+
 
 
 ## VDK SDK 
