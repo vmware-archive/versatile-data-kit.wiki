@@ -48,6 +48,8 @@ It follows plugin-oriented architecture where all functionality is built through
 
 ## VDK Control Service 
 
+![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/1fbc0304-53a8-4a25-ba0c-e9fd271bf0f6)
+
 Diving deeper into the VDK Control Service, the entry point from data practitioner's perspective is
 * VDK Frontend UI which is used for operating and monitoring of data jobs. 
 * [VDK Rest API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html#/) (through VDK Control CLI or Notebook UI) which is used to deploy and configure data jobs. 
