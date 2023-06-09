@@ -43,6 +43,15 @@ Diving deeper into the VDK Control Service, the entry point from data practition
 From operator's perspective: 
 * Operators use provided [helm chart](https://github.com/vmware/versatile-data-kit/wiki/Installation#install-versatile-data-kit-control-service) to install, and configure the Control Service deployment and the needed data infrastructure.
 
+#### Rest API
+
+[Control Service Rest API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html) reflects the usual Data Job Development lifecycle: 
+ - Create a new data job when starting on a new use case.
+ - Develop, run, and test the data job locally.
+ - Deploy the data job in a cloud runtime environment to run on a scheduled basis with monitoring and alerting in case of issues. 
+
+The Rest API is implemented in Java with Spring Boot framework to take advantage of Java's huge ecosystem of libraries. With a few lines of configuration, Spring Boot bootstraps a service with a complete toolchain included but not limited to advanced logging and metrics reporting, declarative persistence and full [REST API with Swagger UI](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html).
+
 #### VDK Frontend UI
 VDK Frontend UI is an Angular-based web application. It relies on VDK Rest API and especially for almost all read operations on the [Rest GraphQL Query API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html#/Data%20Jobs/jobsQuery) .
 
@@ -57,14 +66,6 @@ The deployment of a data job happens as a CronJob deployment in Kubernetes. Cron
 
 CockroachDB is used to store the data job metadata
 
-#### Rest API
-
-[Control Service Rest API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html) reflects the usual Data Job Development lifecycle: 
- - Create a new data job when starting on a new use case.
- - Develop, run, and test the data job locally.
- - Deploy the data job in a cloud runtime environment to run on a scheduled basis with monitoring and alerting in case of issues. 
-
-The Rest API is implemented in Java with Spring Boot framework to take advantage of Java's huge ecosystem of libraries. With a few lines of configuration, Spring Boot bootstraps a service with a complete toolchain included but not limited to advanced logging and metrics reporting, declarative persistence and full [REST API with Swagger UI](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html).
 
 ## VDK SDK 
 
