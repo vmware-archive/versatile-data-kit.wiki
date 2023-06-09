@@ -45,7 +45,7 @@ From operator's perspective:
 
 #### Rest API
 
-[Control Service Rest API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html) reflects the usual Data Job Development lifecycle: 
+[Control Service Rest API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html) reflects the usual Development lifecycle: 
  - Create a new data job when starting on a new use case.
  - Develop, run, and test the data job locally.
  - Deploy the data job in a cloud runtime environment to run on a scheduled basis with monitoring and alerting in case of issues. 
@@ -82,7 +82,7 @@ The core component of VDK which contains the Data Job framework and the Plugin F
 
 ##### Data Job Framework
 
-Data Job framework which gives the users the ability to access different data job development interfaces.
+Data Job framework which gives the users the ability to access different data development interfaces.
 
 Users create [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). Each data job can contain multiple [steps](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-step) executed in alphanumeric order by default (this can be customized). vdk run is used to run a full data job both locally and when deployed in the cloud. Users can install plugins like vdk-notebook that provide IDE for building jobs as well. 
 [Job Input](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py) provides different capabilities for ingesting data, transforming data with templates, accessing properties and secrets, etc. 
