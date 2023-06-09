@@ -48,19 +48,59 @@ It follows plugin-oriented architecture where all functionality is built through
 
 ## VDK Control Service 
 
-Diving deeper into the VDK Control Service, the entry point from data practitioner's perspective is the VDK Frontend UI. This is Angular-based web application which deals with data job operations. Each UI request is passed to a dedicated REST API which processes it further. 
-* For the build and release of data jobs, the REST API relies on the help of a Builder Job which interacts with Git to read the source code and with Container Registry (e.g. Docker) in order to store the data job image. 
-* The deployment of a data job happens through a CronJob deployment in Kubernetes that pulls the data job image from the Container Registry. The data jobs are run in Kubernetes and monitored in cloud runtime environment via Prometheus, which uses the Kubernetes APIs to read metrics. Moreover, a CockroachDB is used to store the data job metadata. 
-* If one wants to execute data jobs, the REST API turns to the VDK SDK to achieve this. 
+Diving deeper into the VDK Control Service, the entry point from data practitioner's perspective is
+* VDK Frontend UI which is used for operating and monitoring of data jobs. 
+* [VDK Rest API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html#/) (through VDK Control CLI or Notebook UI) which is used to deploy and configure data jobs. 
 
-Apart from the data practitioners, there are also Operator users that install, configure and operate the needed data infrastructure. 
+From operator's perspective: 
+* Operators use provided [helm chart](https://github.com/vmware/versatile-data-kit/wiki/Installation#install-versatile-data-kit-control-service) to install, and configure the Control Service deployment and the needed data infrastructure.
 
-![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/0579aab4-7534-46da-98a6-bea0a8c0f5c5)
+### VDK Frontend UI
+VDK Frontend UI is an Angular-based web application. It relies on VDK Rest API and especially for almost all read operations on the [Rest GraphQL Query API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html#/Data%20Jobs/jobsQuery) .
+
+### Builder Job
+Builder Jobs are used to build and release users' data jobs. Those are system jobs used during deployment to will install all dependencies and package user data job. Builder Jobs interacts with Git to read the source code and with Container Registry (e.g. Docker) in order to store the data job image. Operators can provide custom builder image with further capabilities (for example running system tests to verify data jobs , security features like checking for malicious code, etc.) 
+
+### Data Job 
+
+The deployment of a data job happens as a CronJob deployment in Kubernetes. CronJob pulls the data job image from the Container Registry upon each execution. The data jobs are run in Kubernetes and monitored in cloud runtime environment via Prometheus, which uses the Kubernetes APIs to read metrics. 
+
+### Database 
+
+CockroachDB is used to store the data job metadata
+
+### Rest API
+
+[Control Service Rest API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html) reflects the usual Data Job Development lifecycle: 
+ - Create a new data job when starting on a new use case.
+ - Develop, run, and test the data job locally.
+ - Deploy the data job in a cloud runtime environment to run on a scheduled basis with monitoring and alerting in case of issues. 
+
+The Rest API is implemented in Java with Spring Boot framework to take advantage of Java's huge ecosystem of libraries. With a few lines of configuration, Spring Boot bootstraps a service with a complete toolchain included but not limited to advanced logging and metrics reporting, declarative persistence and full [REST API with Swagger UI](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html).
 
 ## VDK SDK 
 
-From the point of view of a data practitioner, the VDK SDK provides the tools to perform ETL operations on data through SQL or Python data jobs. Using it, one can perform various ingestion and transformation tasks. The vdk-core package contains the Data Job framework which gives the users the ability to access different data job development interfaces such as vdk run which allows data jobs to be executed locally.
+Diving deeper into the VDK SDK, the entry point from data practitioner's perspective is
+ * VDK Data Job framework which provides tools and interfaces to perform ETL operations on data through SQL or Python.
 
-On the other hand, an Operator user would benefit from the ability to customize and extend VDK through plugins - work on the configuration and building of plugins. The vdk-core package also contains the Plugin framework which accounts for the VDK extensibility using plugins. Plugin hooks can be attached for DB managed connection (e.g. vdk-impala), vdk commands customization (e.g. vdk-control-cli), any phase of data job execution (e.g. vdk-notebook) or Data Job framework improvements (e.g. vdk-lineage).
+Operators and data practitioners can use VDK Plugin Framework to customize and extend VDK. 
+
+### vdk-core 
+
+The core component of VDK which contains the Data Job framework and the Plugin Framework
+
+#### Data Job Framework
+
+Data Job framework which gives the users the ability to access different data job development interfaces.
+
+Users create [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). Each data job can contain multiple [steps](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-step) executed in alphanumeric order by default (this can be customized). vdk run is used to run a full data job both locally and when deployed in the cloud. Users can install plugins like vdk-notebook that provide IDE for building jobs as well. 
+[Job Input](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py) provides different capabilities for ingesting data, transforming data with templates, accessing properties and secrets, etc. 
+
+#### Plugin framework 
+
+The plugin framework exposes many different types of hooks that can be attached for database-managed connection (e.g. ingest and query impala data in vdk-impala), vdk commands customization (e.g. vdk-control-cli), any phase of data job execution (e.g. add new steps in vdk-notebook plugin) or Data Job framework improvements (e.g. vdk-lineage).
+
+See more details in [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#plugins)
+
 ![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/32368d8f-c5c3-4bb2-b01d-a764a138959a)
 
