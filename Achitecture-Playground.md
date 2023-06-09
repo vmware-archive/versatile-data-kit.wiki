@@ -46,11 +46,21 @@ It can be installed locally on the user's machine to enable a local development 
 It follows plugin-oriented architecture where all functionality is built through plugins which enables reconstructing VDK SDK in any flavor depending on the organization's and users' needs.  
 <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a08326e1-80c2-4325-85ec-bae52adb4be9" width="100%" />
 
+## VDK Control Service 
+
+Diving deeper into the VDK Control Service, the entry point from data practitioner's perspective is the VDK Frontend UI. This is Angular-based web application which deals with data job operations. Each UI request is passed to a dedicated REST API which processes it further. 
+* For the build and release of data jobs, the REST API relies on the help of a Builder Job which interacts with Git to read the source code and with Container Registry (e.g. Docker) in order to store the data job image. 
+* The deployment of a data job happens through a CronJob deployment in Kubernetes that pulls the data job image from the Container Registry. The data jobs are run in Kubernetes and monitored in cloud runtime environment via Prometheus, which uses the Kubernetes APIs to read metrics. Moreover, a CockroachDB is used to store the data job metadata. 
+* If one wants to execute data jobs, the REST API turns to the VDK SDK to achieve this. 
+
+Apart from the data practitioners, there are also Operator users that install, configure and operate the needed data infrastructure. 
+
+![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/0579aab4-7534-46da-98a6-bea0a8c0f5c5)
 
 ## VDK SDK 
 
+From the point of view of a data practitioner, the VDK SDK provides the tools to perform ETL operations on data through SQL or Python data jobs. Using it, one can perform various ingestion and transformation tasks. The vdk-core package contains the Data Job framework which gives the users the ability to access different data job development interfaces such as vdk run which allows data jobs to be executed locally.
 
-## VDK Control Service 
-
- 
+On the other hand, an Operator user would benefit from the ability to customize and extend VDK through plugins - work on the configuration and building of plugins. The vdk-core package also contains the Plugin framework which accounts for the VDK extensibility using plugins. Plugin hooks can be attached for DB managed connection (e.g. vdk-impala), vdk commands customization (e.g. vdk-control-cli), any phase of data job execution (e.g. vdk-notebook) or Data Job framework improvements (e.g. vdk-lineage).
+![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/32368d8f-c5c3-4bb2-b01d-a764a138959a)
 
