@@ -56,7 +56,7 @@ The Rest API is implemented in Java with Spring Boot framework to take advantage
 VDK Frontend UI is an Angular-based web application. It relies on VDK Rest API and especially for almost all read operations on the [Rest GraphQL Query API](https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui/index.html#/Data%20Jobs/jobsQuery) .
 
 #### Builder Job
-Builder Jobs are used to build and release users' data jobs. Those are system jobs used during deployment to will install all dependencies and package user data job. Builder Jobs interacts with Git to read the source code and with Container Registry (e.g. Docker) in order to store the data job image. Operators can provide custom builder image with further capabilities (for example running system tests to verify data jobs , security features like checking for malicious code, etc.) 
+Builder Jobs are used to build and release users' data jobs. Those are system jobs used during deployment to install all dependencies and package the data job. Builder Jobs interacts with Git to read the source code and with Container Registry (e.g. Docker) in order to store the data job image. Operators can provide custom a builder image with further capabilities (for example running system tests to verify data jobs , security hardening like checking for malicious code, etc.) 
 
 #### Data Job 
 
