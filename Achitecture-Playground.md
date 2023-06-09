@@ -80,6 +80,8 @@ The Rest API is implemented in Java with Spring Boot framework to take advantage
 
 ## VDK SDK 
 
+![VDK SDK Component Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/32368d8f-c5c3-4bb2-b01d-a764a138959a)
+
 Diving deeper into the VDK SDK, the entry point from data practitioner's perspective is
  * VDK Data Job framework which provides tools and interfaces to perform ETL operations on data through SQL or Python.
 
@@ -102,5 +104,4 @@ The plugin framework exposes many different types of hooks that can be attached 
 
 See more details in [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#plugins)
 
-![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/32368d8f-c5c3-4bb2-b01d-a764a138959a)
 
