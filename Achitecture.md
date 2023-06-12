@@ -1,3 +1,11 @@
+
+TODO: 
+
+Specify to use your own logging and monitoring system and vdk control service 
+Provide details about authentication and authorization 
+
+
+
 # Overview 
 
 Versatile Data Kit allows anyone to implement automated batch data ingestion and data transformation covering the full DevOps Cycle: 
@@ -92,5 +100,4 @@ Users create [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dicti
 The plugin Framework exposes many different types of hooks that can be attached for database-managed connection (e.g. ingest and query impala data in vdk-impala), vdk commands customization (e.g. vdk-control-cli), any phase of data job execution (e.g. add new steps in vdk-notebook plugin) or Data Job Framework improvements (e.g. vdk-lineage).
 
 See more details in [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#plugins).
-
 
