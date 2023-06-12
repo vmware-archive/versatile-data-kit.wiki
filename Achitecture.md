@@ -34,7 +34,7 @@ It follows plugin-oriented architecture where all functionality is built through
 
 ## VDK Control Service
 
-![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/bdc07b4a-c2a2-4ede-bf6a-2678a50259dc) 
+![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/68cc91f7-9b2c-417b-80c1-e0a41d5a3b46)
 
 Diving deeper into the VDK Control Service, the entry point from data practitioner's perspective is
 * VDK Frontend UI which is used for operating and monitoring of data jobs. 
