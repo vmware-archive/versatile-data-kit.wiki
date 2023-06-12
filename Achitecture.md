@@ -1,9 +1,4 @@
 
-TODO: 
-
-- Specify to use your own logging and monitoring system and vdk control service 
-- Provide details about authentication and authorization 
-
 
 
 # Overview 
@@ -30,7 +25,7 @@ Versatile Data Kit is conceptually composed of two independently usable componen
 
  The Control Service provides all the horizontal components required to configure and run [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on any cloud: the UI, and REST APIs for deployment, execution, properties and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on Kubernetes ecosystem for many of its functionalities.
 
-![VDK Control Service System Context Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/c14c4f28-b853-4ad8-a88d-70fe32268f85)
+![VDK Control Service System Context Diagram](https://github.com/vmware/versatile-data-kit/assets/2536458/102d4f2d-6825-4a80-9a21-a0bd726bd3be)
  
 <br><br>
 
@@ -38,7 +33,7 @@ The VDK SDK consists of all user tools that assist in developing data jobs focus
 It can be installed locally on the user's machine to enable a local development experience. 
 It follows plugin-oriented architecture where all functionality is built through plugins which enables reconstructing VDK SDK in any flavor depending on the organization's and users' needs.  
 
-![VDK SDK System Context Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/42f9e9e4-6466-4ccb-9bda-3947f0b325f9)
+![VDK SDK System Context Diagram](https://github.com/vmware/versatile-data-kit/assets/2536458/a53b5b6d-c38f-4fad-bc0c-37f082ae3257)
 
 ## VDK Control Service
 
