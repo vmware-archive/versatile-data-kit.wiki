@@ -1,8 +1,8 @@
 
 TODO: 
 
-Specify to use your own logging and monitoring system and vdk control service 
-Provide details about authentication and authorization 
+- Specify to use your own logging and monitoring system and vdk control service 
+- Provide details about authentication and authorization 
 
 
 
