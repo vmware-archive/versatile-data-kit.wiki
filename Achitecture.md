@@ -21,7 +21,7 @@ The main goal of the Versatile Data Kit is to enable efficient data engineering.
 Versatile Data Kit is conceptually composed of two independently usable components: 
 - Control Service
 - Python-based SDK. 
-### 
+
 
  The Control Service provides all the horizontal components required to configure and run [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on any cloud: the UI, and REST APIs for deployment, execution, properties and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on Kubernetes ecosystem for many of its functionalities.
 
@@ -37,7 +37,7 @@ It follows plugin-oriented architecture where all functionality is built through
 
 ## VDK Control Service
 
-![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/68cc91f7-9b2c-417b-80c1-e0a41d5a3b46)
+![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/2536458/37c451f8-7af3-4b3e-ad04-cd79915e2081)
 
 Diving deeper into the VDK Control Service, the entry point from data practitioner's perspective is
 * VDK Frontend UI which is used for operating and monitoring of data jobs. 
@@ -72,7 +72,7 @@ CockroachDB is used to store the data job metadata.
 
 ## VDK SDK 
 
-![VDK SDK Component Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/168e0b49-d11c-4971-9710-c84521d81fee)
+![VDK SDK Component Diagram](https://github.com/vmware/versatile-data-kit/assets/2536458/fcf4529e-b48f-4038-8f38-713e88c1e846)
 
 Diving deeper into the VDK SDK, the entry point from data practitioner's perspective is
  * VDK Data Job Framework which provides tools and interfaces to perform ETL operations on data through SQL or Python.
