@@ -2,7 +2,7 @@
 
 Versatile Data Kit allows anyone to implement automated batch data ingestion and data transformation covering the full DevOps Cycle: 
 * By ingestion we mean the process of collecting data from various sources and pushing into an analytical data store.
-* By transformation we mean the process of building curated datasets, which are ready to be easily consumed by the business for specific use cases 
+* By transformation we mean the process of building curated datasets, which are ready to be easily consumed by the business for specific use cases. 
 
 ### Goals
 
@@ -21,20 +21,20 @@ Versatile Data Kit is conceptually composed of two independently usable componen
 ### 
 
  The Control Service provides all the horizontal components required to configure and run [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on any cloud: the UI, and REST APIs for deployment, execution, properties and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on Kubernetes ecosystem for many of its functionalities.
- 
-<img src="https://github.com/vmware/versatile-data-kit/assets/2536458/7863b3db-6316-48cf-be74-fd756ec92609" width="100%"   />
+
+![VDK Control Service System Context Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/c14c4f28-b853-4ad8-a88d-70fe32268f85)
  
 <br><br>
 
 The VDK SDK consists of all user tools that assist in developing data jobs focusing on data ingestion and transformation. 
 It can be installed locally on the user's machine to enable a local development experience. 
 It follows plugin-oriented architecture where all functionality is built through plugins which enables reconstructing VDK SDK in any flavor depending on the organization's and users' needs.  
-<img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a08326e1-80c2-4325-85ec-bae52adb4be9" width="100%" />
 
-## VDK Control Service 
+![VDK SDK System Context Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/42f9e9e4-6466-4ccb-9bda-3947f0b325f9)
 
-![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/6291dc14-adf3-4b5f-a063-0ed663c7e2e2)
+## VDK Control Service
 
+![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/bdc07b4a-c2a2-4ede-bf6a-2678a50259dc) 
 
 Diving deeper into the VDK Control Service, the entry point from data practitioner's perspective is
 * VDK Frontend UI which is used for operating and monitoring of data jobs. 
@@ -64,33 +64,33 @@ The deployment of a data job happens as a CronJob deployment in Kubernetes. Cron
 
 #### Database 
 
-CockroachDB is used to store the data job metadata
+CockroachDB is used to store the data job metadata.
 
 
 ## VDK SDK 
 
-![VDK SDK Component Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/32368d8f-c5c3-4bb2-b01d-a764a138959a)
+![VDK SDK Component Diagram](https://github.com/vmware/versatile-data-kit/assets/36246462/168e0b49-d11c-4971-9710-c84521d81fee)
 
 Diving deeper into the VDK SDK, the entry point from data practitioner's perspective is
- * VDK Data Job framework which provides tools and interfaces to perform ETL operations on data through SQL or Python.
+ * VDK Data Job Framework which provides tools and interfaces to perform ETL operations on data through SQL or Python.
 
 Operators and data practitioners can use VDK Plugin Framework to customize and extend VDK. 
 
 #### vdk-core 
 
-The core component of VDK which contains the Data Job framework and the Plugin Framework
+The core component of VDK which contains the Data Job Framework and the Plugin Framework.
 
 ##### Data Job Framework
 
-Data Job framework which gives the users the ability to access different data development interfaces.
+Data Job Framework which gives the users the ability to access different data development interfaces.
 
 Users create [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). Each data job can contain multiple [steps](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-step) executed in alphanumeric order by default (this can be customized). vdk run is used to run a full data job both locally and when deployed in the cloud. Users can install plugins like vdk-notebook that provide IDE for building jobs as well. 
 [Job Input](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py) provides different capabilities for ingesting data, transforming data with templates, accessing properties and secrets, etc. 
 
-##### Plugin framework 
+##### Plugin Framework 
 
-The plugin framework exposes many different types of hooks that can be attached for database-managed connection (e.g. ingest and query impala data in vdk-impala), vdk commands customization (e.g. vdk-control-cli), any phase of data job execution (e.g. add new steps in vdk-notebook plugin) or Data Job framework improvements (e.g. vdk-lineage).
+The plugin Framework exposes many different types of hooks that can be attached for database-managed connection (e.g. ingest and query impala data in vdk-impala), vdk commands customization (e.g. vdk-control-cli), any phase of data job execution (e.g. add new steps in vdk-notebook plugin) or Data Job Framework improvements (e.g. vdk-lineage).
 
-See more details in [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#plugins)
+See more details in [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#plugins).
 
 
