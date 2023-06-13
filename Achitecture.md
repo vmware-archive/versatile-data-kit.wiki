@@ -1,9 +1,7 @@
 
 
 
-# Overview 
- 
-### Goals
+# Goals
 
 The main goal of the Versatile Data Kit is to enable efficient data engineering. 
  
