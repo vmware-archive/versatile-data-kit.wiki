@@ -2,11 +2,7 @@
 
 
 # Overview 
-
-Versatile Data Kit allows anyone to implement automated batch data ingestion and data transformation covering the full DevOps Cycle: 
-* By ingestion we mean the process of collecting data from various sources and pushing into an analytical data store.
-* By transformation we mean the process of building curated datasets, which are ready to be easily consumed by the business for specific use cases. 
-
+ 
 ### Goals
 
 The main goal of the Versatile Data Kit is to enable efficient data engineering. 
