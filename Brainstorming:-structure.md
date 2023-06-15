@@ -1,8 +1,9 @@
-Documentaiton: 
+Types of Documentaiton: 
  - Concept documentation 
  - Tutorials/Examples
- - 
-Docs: 
+ - ...
+
+Example Docs: 
  - https://docs.dagster.io/
  - https://docs.airbyte.com/
  - https://docs.getdbt.com/docs/introduction
