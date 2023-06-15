@@ -1,4 +1,10 @@
 
+- [Goals](#goals)
+- [Architecture](#architecture)
+  * [VDK Control Service](#vdk-control-service)
+  * [VDK SDK](#vdk-sdk)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 # Goals
@@ -11,6 +17,8 @@ The main goal of the Versatile Data Kit is to enable efficient data engineering.
 * **Use only what you need - modular and extensible:** VDK aims to enable users to choose to use only the specific functionalities or modules they need and nothing more. And developers can extend the framework with new functionalities as the data ecosystem evolves.
 
 # Architecture
+
+## System Context Diagrams
 
 Versatile Data Kit is conceptually composed of two independently usable components: 
 - Control Service
@@ -29,7 +37,7 @@ It follows plugin-oriented architecture where all functionality is built through
 
 ![VDK SDK System Context Diagram](https://github.com/vmware/versatile-data-kit/assets/2536458/a53b5b6d-c38f-4fad-bc0c-37f082ae3257)
 
-## VDK Control Service
+## VDK Control Service Container Diagram
 
 ![VDK Control Service Container Diagram](https://github.com/vmware/versatile-data-kit/assets/2536458/5a0fe928-ed52-4095-9df9-06f1922621fe) 
 
@@ -65,7 +73,7 @@ The deployment of a data job happens as a CronJob deployment in Kubernetes. Cron
 CockroachDB is used to store the data job metadata.
 
 
-## VDK SDK 
+## VDK SDK Component Diagram
 
 ![VDK SDK Component Diagram](https://github.com/vmware/versatile-data-kit/assets/2536458/fcf4529e-b48f-4038-8f38-713e88c1e846)
 
