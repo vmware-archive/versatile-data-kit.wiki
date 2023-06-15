@@ -2,22 +2,38 @@ Documentaiton:
  - Concept documentation 
  - Tutorials/Examples
  - 
+Docs: 
+ - https://docs.dagster.io/
+ - https://docs.airbyte.com/
+ - https://docs.getdbt.com/docs/introduction
+ - https://docs.ray.io
+
 
 ---
 
-- Overview 
+
+<details>
+<summary><i>Overview</i></summary>
+
   - Introduction
   - Getting Started
   - Use cases
+
+</details>
+
+<details>
+<summary><i>Versatile Data Kit SDK</i></summary>
  
-- Versatile Data Kit SDK 
    - Overview
    - Getting Started 
    - Key Concepts
    - Data framework
    - Plugin framework 
+</details>
 
-- Versatile Data Kit Control Service
+<details>
+<summary><i>Versatile Data Kit Control Service</i></summary>
+
    - Overview
    - Getting Started 
    - Key Concepts
@@ -25,16 +41,23 @@ Documentaiton:
    - Executions
    - Properties and Secrets 
    - DevOps Plugins
+</details>
 
-- API Reference
+<details>
+<summary><i>API Reference</i></summary>
+
    - Control Service REST API
    - VDK SDK APIs
    - CLI Reference
+</details>
 
-- Resources
+<details>
+<summary><i>Resources</i></summary>
+
    - Troubleshooting
    - FAQ
    - Dictionary
    - Release Notes
+</details>
 
 
