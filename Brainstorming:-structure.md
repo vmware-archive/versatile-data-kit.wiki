@@ -12,10 +12,16 @@ Example Docs:
  - https://clarity.design/documentation
  - https://vmware.github.io/photon
 
+--- 
+Design practices and brainstorming approaches
+
+- Card sorting - https://www.nngroup.com/articles/card-sorting-definition/
+- Tree -testing - https://www.nngroup.com/articles/tree-testing/
 
 
 ---
-## Possible sitemap
+## A possible sitemap 
+ 
 
 <details>
 <summary><i>Overview</i></summary>
