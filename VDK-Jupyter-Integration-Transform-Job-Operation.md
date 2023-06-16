@@ -54,4 +54,41 @@ Adopting this strategy may give rise to several challenges, a few of which are l
 > * **_Static Methods Limitations:_** If you're using static methods as in the provided example, remember that they don't have access to any instance-specific data or methods. This limits what they can do if your original Python files were designed with a lot of function interdependencies.
 > * **_Dependency Inversion:_** If a second file uses functions from the first file, these functions would now be methods within the class of the first file. This could break the dependencies as methods within a class cannot be imported in the same way standalone functions can. You would need to instantiate the class or adjust the code structure to maintain access.
 
+Despite the challenges associated with this approach, it also presents numerous advantages, as outlined below:
+
+> * **_Unified Viewpoint:_** One of the biggest advantages is that all of your data job's code is in one place, which can make it easier to understand the job's overall flow and dependencies.
+> * **_Simplified Project Navigation:_** With everything in one place, it's easier to navigate through the project. You don't need to constantly switch between different files to understand the flow of data or logic.
+> * **_Consistency and Coherence:_** By integrating all files into one, you ensure consistency and coherence in the code, which can improve readability and maintainability. 
+> * **_Ease of Debugging:_** When everything is combined in one file, tracing and debugging become much easier as you can see the sequence of operations and where the data flows from and to.
+> * **_Context Preservation:_** All related information is kept together, preserving the context which might be lost when switching between different files.
+> * **_Quick Prototyping:_** When developing new features or testing ideas, having everything in one place allows for rapid prototyping and iteration.
+
 * **Multiple notebook approach**
+
+Now let's examine the second method, which involves utilizing multiple notebooks. The principal concept of this strategy is to keep the code in its original form, meaning each Python file would need to correspond to a separate notebook. As for the .sql files, they are flexible—they can share a notebook with a Python file or inhabit their own individual notebook. The entirety of a file's content would be situated within a single cell, which will carry a VDK tag.
+
+The output we can expect from the transformation operation would closely resemble the following representation:
+<img width="1727" alt="Screenshot 2023-06-16 at 17 15 27" src="https://github.com/vmware/versatile-data-kit/assets/87015481/57fc1e93-a52f-4ae1-97f7-e9c7d5346fe7">
+
+The code is from [life-expectancy example](https://github.com/vmware/versatile-data-kit/tree/main/examples/life-expectancy).
+
+Adopting this strategy may give rise to several challenges, a few of which are listed below:
+
+> * **_Code Organization:_** Having multiple notebooks can potentially lead to a less structured and organized codebase. It might become difficult to track and navigate between different notebooks, especially as the project grows larger.
+> * **_Maintaining Consistency:_** Ensuring consistency across multiple notebooks can be challenging. It requires careful coordination to keep track of changes made in one notebook and reflect those changes in related notebooks if necessary.
+> * _**Dependency Management:**_ If there are dependencies or shared functions between different Python files, managing these dependencies across multiple notebooks becomes complex (direct imports from notebook to notebook are not supported).
+> * _**Reusability and Modularity:**_ Splitting code into multiple notebooks may hinder code reusability and modularity. It becomes less straightforward to extract and reuse specific functions or modules from different notebooks(they need to be extracted into python files).
+> * **_Data Consistency:_** When working with multiple notebooks simultaneously, ensuring data consistency across the notebooks can be difficult. Each notebook operates in its own isolated context, making it challenging to synchronize and update shared data between notebooks.
+> * **_Interactivity Limitations:_** Interactive exploration and manipulation of data across notebooks may be impeded by the lack of shared state. Changes made in one notebook might not be reflected or immediately accessible in another notebook.
+> * **_Cumbersome Data Sharing:_** Sharing data between notebooks typically requires explicit data transfer mechanisms such as file-based storage, databases, or inter-notebook communication libraries. This can add complexity and overhead to the development process.
+> * **_Complex Dependencies:_** If the notebooks have interdependencies or rely on shared variables or functions, managing these dependencies without shared state becomes more intricate. Coordinating changes and ensuring consistency across notebooks can be challenging.
+> * _**Context Switching Overhead:**_ Constantly switching between notebooks to access or update specific data can introduce cognitive overhead and disrupt the workflow. This can slow down development and hinder productivity.
+> * _**Debugging Challenges:**_ Debugging issues that involve interactions between multiple notebooks can be more complex. Identifying and resolving errors that arise due to differences in state or inconsistent data can be time-consuming.
+
+Despite the challenges associated with this approach, it also presents numerous advantages, as outlined below:
+
+> * **_Simplified Code Transformation:_** By avoiding the creation of classes for each file, the process of transforming standalone Python files into notebooks becomes simpler and more straightforward. You can retain the original code structure without the need for extensive refactoring.
+> * **_Preservation of Original Code Structure:_** Each notebook can closely mirror the structure of the original Python file, preserving the logical organization and flow of the code. This maintains familiarity for developers and reduces the cognitive overhead of adapting to a new class-based structure.
+> * **_Minimal Code Modification:_** Without the requirement of converting code into classes, you can minimize the modifications made to the original code. This reduces the potential for introducing errors or unintended changes during the transformation process.
+> * **_Reduced Potential for Scoping Issues:_** By avoiding the encapsulation of code within classes, you minimize the risk of scoping conflicts that can arise when consolidating multiple files into a single class-based structure.
+> * **_Simplified Code Maintenance:_** The absence of classes for each file reduces the complexity of code maintenance. Developers can directly modify and update the code within the notebooks without the additional abstraction introduced by class methods.
