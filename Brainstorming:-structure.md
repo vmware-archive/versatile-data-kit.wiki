@@ -8,6 +8,10 @@ Example Docs:
  - https://docs.airbyte.com/
  - https://docs.getdbt.com/docs/introduction
  - https://docs.ray.io
+ - https://velero.io/docs
+ - https://clarity.design/documentation
+ - https://vmware.github.io/photon
+
 
 
 ---
