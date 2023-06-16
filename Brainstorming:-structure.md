@@ -68,6 +68,7 @@ Design practices and brainstorming approaches
 <summary><i>Resources</i></summary>
 
    - FAQ
+   - Community
    - Dictionary
    - Release Notes
 </details>
