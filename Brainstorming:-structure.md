@@ -40,6 +40,7 @@ Design practices and brainstorming approaches
    - Key Concepts
    - Data framework
    - Plugin framework 
+   - Troubleshooting
 </details>
 
 <details>
@@ -52,6 +53,7 @@ Design practices and brainstorming approaches
    - Executions
    - Properties and Secrets 
    - DevOps Plugins
+   - Troubleshooting
 </details>
 
 <details>
@@ -65,7 +67,6 @@ Design practices and brainstorming approaches
 <details>
 <summary><i>Resources</i></summary>
 
-   - Troubleshooting
    - FAQ
    - Dictionary
    - Release Notes
