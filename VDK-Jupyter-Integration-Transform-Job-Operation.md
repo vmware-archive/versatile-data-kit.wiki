@@ -96,3 +96,6 @@ Despite the challenges associated with this approach, it also presents numerous 
 > * **_Simplified Maintenance:_** The absence of classes for each file makes code maintenance less complex. Developers can directly modify and update the code within the notebooks without the additional complexity introduced by class methods.
 
 * **Comparison table**
+
+
+* **Decision**
