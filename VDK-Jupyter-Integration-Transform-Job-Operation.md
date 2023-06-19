@@ -47,12 +47,12 @@ The code is from [life-expectancy example](https://github.com/vmware/versatile-d
 
 Adopting this strategy may give rise to several challenges, a few of which are listed below:
 
-> * **_Loss of Context:_** If a Python file relies on global variables or state, this context could be lost when the code is refactored into a class. The class methods won't have access to these global variables unless they are passed as arguments or made into class variables.
-> *_** Conflicts with Other Classes or Modules:**_ When converting files to classes, you might inadvertently create classes with the same name as existing classes or modules in your project or Python's standard library, leading to naming conflicts.
-> * **_Increased Complexity:_** Classes can make the code more complex, especially for novice programmers. Some Python files are straightforward scripts that do not benefit from the object-oriented nature of classes.
-> * **_Incompatibility with Functional Code:_** If your original Python files were written in a functional programming style, translating them into a class may not be appropriate and could complicate matters.
-> * **_Static Methods Limitations:_** If you're using static methods as in the provided example, remember that they don't have access to any instance-specific data or methods. This limits what they can do if your original Python files were designed with a lot of function interdependencies.
-> * **_Dependency Inversion:_** If a second file uses functions from the first file, these functions would now be methods within the class of the first file. This could break the dependencies as methods within a class cannot be imported in the same way standalone functions can. You would need to instantiate the class or adjust the code structure to maintain access.
+> * **_Loss of Context:_** When transforming Python files into classes, there is a risk of losing the context provided by global variables or state. Class methods won't have access to these variables unless they are passed as arguments or converted into class variables.
+> * _**Conflicts with Other Classes or Modules:**_ Converting files into classes might unintentionally create classes with the same name as existing classes or modules in your project or Python's standard library. This can lead to naming conflicts and cause issues.
+> * _**Increased Complexity:**_ Introducing classes can make the code more complex, especially for beginners or less experienced programmers. Some Python files may be simple scripts that don't benefit from the object-oriented features provided by classes.
+> * _**Incompatibility with Functional Code:**_ If your original Python files follow a functional programming style, translating them into classes may not be suitable and can introduce unnecessary complications.
+> * _**Static Methods Limitations:**_ In the example provided, if you're using static methods, it's important to note that they don't have access to instance-specific data or methods. This limitation can restrict their functionality, especially if your original Python files heavily rely on interdependent functions.
+> * _**Dependency Inversion:**_ If one file uses functions from another file, those functions would now become methods within the class of the first file. This change can disrupt dependencies since methods within a class cannot be imported in the same way as standalone functions. You would need to instantiate the class or adjust the code structure to maintain access to those functions.
 
 Despite the challenges associated with this approach, it also presents numerous advantages, as outlined below:
 
