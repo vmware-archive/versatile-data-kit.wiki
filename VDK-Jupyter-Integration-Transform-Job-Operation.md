@@ -63,6 +63,8 @@ Despite the challenges associated with this approach, it also presents numerous 
 > * **_Context Preservation:_** All related information is kept together, preserving the context which might be lost when switching between different files.
 > * **_Quick Prototyping:_** When developing new features or testing ideas, having everything in one place allows for rapid prototyping and iteration.
 
+No tools were found that support converting file into a class.
+
 * **Multiple notebook approach**
 
 Now let's examine the second method, which involves utilizing multiple notebooks. The principal concept of this strategy is to keep the code in its original form, meaning each Python file would need to correspond to a separate notebook. As for the .sql files, they are flexible—they can share a notebook with a Python file or inhabit their own individual notebook. The entirety of a file's content would be situated within a single cell, which will carry a VDK tag.
