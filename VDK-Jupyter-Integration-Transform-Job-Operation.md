@@ -84,7 +84,7 @@ Adopting this strategy may give rise to several challenges, a few of which are l
 > * **_Limited Interactivity:_** Interactive exploration and manipulation of data across notebooks can be hindered by the lack of shared state. Changes made in one notebook may not be immediately visible or accessible in another notebook.
 > * **_Complex Data Sharing:_** Sharing data between notebooks often requires explicit data transfer methods like file storage, databases, or inter-notebook communication libraries. This adds complexity and overhead to the development process.
 > * **_Dealing with Complex Dependencies:_** If notebooks have interdependencies or rely on shared variables or functions, managing these dependencies without shared state becomes more intricate. Coordinating changes and ensuring consistency across notebooks can be challenging.
-> * **_Overhead from Context Switching:_** Constantly switching between notebooks to access or update specific data introduces cognitive overhead and disrupts the workflow. This can slow down development and hinder productivity.
+> * **_Overhead from Context Switching:_** Constantly switching between notebooks to access or update specific data disrupts the workflow.
 > * **_Challenges in Debugging:_** Debugging issues that involve interactions between multiple notebooks can be more complex. Identifying and resolving errors stemming from differences in state or inconsistent data can be time-consuming.
 
 Despite the challenges associated with this approach, it also presents numerous advantages, as outlined below:
