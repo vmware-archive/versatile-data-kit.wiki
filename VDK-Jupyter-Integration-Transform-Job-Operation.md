@@ -63,7 +63,7 @@ Despite the challenges associated with this approach, it also presents numerous 
 > * **_Context Preservation:_** All related information is kept together, preserving the context which might be lost when switching between different files.
 > * **_Quick Prototyping:_** When developing new features or testing ideas, having everything in one place allows for rapid prototyping and iteration.
 
-No tools were found that support converting file into a class.
+No tools were found that support converting files into a class instance, which means we need to support the operation by ourselves.
 
 * **Multiple notebook approach**
 
