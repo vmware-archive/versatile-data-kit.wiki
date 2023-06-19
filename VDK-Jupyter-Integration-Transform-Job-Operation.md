@@ -100,6 +100,21 @@ Despite the challenges associated with this approach, it also presents numerous 
 Below is a table outlining the disadvantages of the two approaches for comparison.
 The table compares the likelihood of each problem being present in the respective solutions on a scale of 1 to 3.
 
+| Problem                                                           | Single notebook solution | Multiple notebooks solution |
+|-------------------------------------------------------------------|--------------------------|-----------------------------|
+| Loss of Context                                                   | 3                        | 2                           |
+| Increased Complexity                                              | 2                        | 1                           |
+| Incompatibility with Functional Code                              | 3                        | 1                           |
+| Static Methods Limitations                                        | 3                        | 1                           |
+| Dependency Inversion(functions become class methods)              | 3                        | 1                           |
+| Code Organization                                                 | 1                        | 2                           |
+| Maintaining Consistency                                           | 1                        | 2                           |
+| Dependency Management(between files)                              | 1                        | 3                           |
+| Reusability and Modularity                                        | 1                        | 2                           |
+| Data Consistency                                                  | 1                        | 2                           |
+| Interactivity Limitations(lack of shared state between notebooks) | 1                        | 3                           |
+| Challenges in Debugging                                           | 1                        | 3                           |
+| Conflicts with Other Classes or Modules                           | 3                        | 1                           |
 
 
 * **Decision**
