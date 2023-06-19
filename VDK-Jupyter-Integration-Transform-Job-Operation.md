@@ -94,3 +94,5 @@ Despite the challenges associated with this approach, it also presents numerous 
 > * **_Minimal Changes:_** Without the need to convert code into classes, you can minimize modifications to the original code. This reduces the chances of introducing errors or unintended changes during the transformation process.
 > * **_Reduced Conflicts:_** By avoiding code encapsulation within classes, you decrease the risk of conflicts related to variable scope. 
 > * **_Simplified Maintenance:_** The absence of classes for each file makes code maintenance less complex. Developers can directly modify and update the code within the notebooks without the additional complexity introduced by class methods.
+
+* **Comparison table**
