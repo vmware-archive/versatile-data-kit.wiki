@@ -97,5 +97,9 @@ Despite the challenges associated with this approach, it also presents numerous 
 
 * **Comparison table**
 
+Below is a table outlining the disadvantages of the two approaches for comparison.
+The table compares the likelihood of each problem being present in the respective solutions on a scale of 1 to 3.
+
+
 
 * **Decision**
