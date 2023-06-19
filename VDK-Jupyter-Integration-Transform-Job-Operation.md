@@ -116,5 +116,7 @@ The table compares the likelihood of each problem being present in the respectiv
 | Challenges in Debugging                                           | 1                        | 3                           |
 | Conflicts with Other Classes or Modules                           | 3                        | 1                           |
 
+Single Notebook Solution Score: 24
+Multiple Notebook Solution Score: 24
 
 * **Decision**
