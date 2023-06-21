@@ -111,7 +111,6 @@ The table compares the likelihood of each problem being present in the respectiv
 | Maintaining Consistency                                           | 1                        | 2                           |
 | Dependency Management(between files)                              | 1                        | 3                           |
 | Reusability and Modularity                                        | 1                        | 2                           |
-| Data Consistency                                                  | 1                        | 2                           |
 | Interactivity Limitations(lack of shared state between notebooks) | 1                        | 3                           |
 | Challenges in Debugging                                           | 1                        | 3                           |
 | Conflicts with Other Classes or Modules                           | 3                        | 1                           |
