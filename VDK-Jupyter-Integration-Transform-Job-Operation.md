@@ -105,7 +105,6 @@ The table compares the likelihood of each problem being present in the respectiv
 | Loss of Context                                                   | 3                        | 2                           |
 | Increased Complexity                                              | 2                        | 1                           |
 | Incompatibility with Functional Code                              | 3                        | 1                           |
-| Static Methods Limitations                                        | 3                        | 1                           |
 | Dependency Inversion(functions become class methods)              | 3                        | 1                           |
 | Code Organization                                                 | 1                        | 2                           |
 | Maintaining Consistency                                           | 1                        | 2                           |
@@ -114,8 +113,8 @@ The table compares the likelihood of each problem being present in the respectiv
 | Challenges in Debugging                                           | 1                        | 3                           |
 | Conflicts with Other Classes or Modules                           | 3                        | 1                           |
 
-Single Notebook Solution Score: 22
+Single Notebook Solution Score: 19
 
-Multiple Notebook Solution Score: 20
+Multiple Notebook Solution Score: 19
 
 * **Decision**
