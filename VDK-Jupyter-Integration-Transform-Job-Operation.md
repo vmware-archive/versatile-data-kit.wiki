@@ -106,7 +106,7 @@ The table compares the likelihood of each problem being present in the respectiv
 | Increased Complexity                                              | 2                        | 1                           |
 | Incompatibility with Functional Code                              | 3                        | 1                           |
 | Dependency Inversion(functions become class methods)              | 3                        | 1                           |
-| Code Organization                                                 | 1                        | 2                           |
+| Code Organization, Maintaining Consistency                        | 1                        | 2                           |
 | Maintaining Consistency                                           | 1                        | 2                           |
 | Dependency Management(between files)                              | 1                        | 3                           |
 | Interactivity Limitations(lack of shared state between notebooks) | 1                        | 3                           |
