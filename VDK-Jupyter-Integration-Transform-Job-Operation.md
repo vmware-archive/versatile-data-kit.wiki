@@ -32,7 +32,7 @@ We have two possible routes for this transformation. The first approach involves
 
 Regardless of the chosen method, it's important to emphasize that the sequence of code execution remains consistent in both scenarios. The operational flow of the job will be preserved in its original order, ensuring continuity and consistency of results.
 
-* **Single notebook approach**
+* **Single notebook approach with classes**
 
 As previously discussed, one potential approach is to encapsulate each job step's code, which is originally contained in separate files, into a single comprehensive Jupyter notebook. The code from each individual file will be placed into a separate cell, maintaining the execution order from the original setup. Therefore, the cell corresponding to the first file to be executed will be positioned at the top of the notebook, while the cell associated with the last file will be located at the bottom. To facilitate tracking, all cells will be tagged with VDK.
 
@@ -64,6 +64,8 @@ Despite the challenges associated with this approach, it also presents numerous 
 > * **_Faster Prototyping:_** Having everything in one place facilitates quick prototyping and iteration. It allows for faster development of new features and testing of ideas since all the necessary code is readily accessible.
 
 No tools were found that support converting files into a class instance, which means we need to support the operation by ourselves.
+
+* **Single notebook approach without classes**
 
 * **Multiple notebook approach**
 
