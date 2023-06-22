@@ -102,20 +102,16 @@ Despite the challenges associated with this approach, it also presents numerous 
 Below is a table outlining the disadvantages of the two approaches for comparison.
 The table compares the likelihood of each problem being present in the respective solutions on a scale of 1 to 3.
 
-| Problem                                                           | Single notebook solution | Multiple notebooks solution |
-|-------------------------------------------------------------------|--------------------------|-----------------------------|
-| Loss of Context                                                   | 3                        | 2                           |
-| Increased Complexity                                              | 2                        | 1                           |
-| Incompatibility with Functional Code                              | 3                        | 1                           |
-| Dependency Inversion(functions become class methods)              | 3                        | 1                           |
-| Code Organization, Maintaining Consistency                        | 1                        | 2                           |
-| Dependency Management(between files)                              | 1                        | 3                           |
-| Interactivity Limitations(lack of shared state between notebooks) | 1                        | 3                           |
-| Challenges in Debugging                                           | 1                        | 3                           |
-| Conflicts with Other Classes or Modules                           | 3                        | 1                           |
-
-Single Notebook Solution Score: 18
-
-Multiple Notebook Solution Score: 17
+| Problem                                                           | Single notebook solution | Multiple notebooks solution | Single notebook solution without classes |
+|-------------------------------------------------------------------|--------------------------|-----------------------------|------------------------------------------|
+| Loss of Context - provided by global variables or state           | 3                        | 2                           | 1                                        
+| Increased Complexity(bause of classes)                            | 2                        | 1                           | 1                                        
+| Dependency Inversion(functions become class methods)              | 3                        | 1                           | 1                                        
+| Code Organization, Maintaining Consistency                        | 1                        | 2                           | 1                                        
+| Dependency Management(between files)                              | 1                        | 3                           | 1                                        
+| Interactivity Limitations(lack of shared state between notebooks) | 1                        | 3                           | 1                                        
+| Challenges in Debugging                                           | 1                        | 3                           | 2                                        
+| Conflicts with Other Classes or Modules                           | 3                        | 1                           | 1                                        
+| **Overall score**                                                     | 15                       | 16                          | 9                                        
 
 * **Decision**
