@@ -99,7 +99,7 @@ Despite the challenges associated with this approach, it also presents numerous 
 
 * **Comparison table**
 
-Below is a table outlining the disadvantages of the two approaches for comparison.
+Below is a table for comparison outlining the disadvantages of the different approaches.
 The table compares the likelihood of each problem being present in the respective solutions on a scale of 1 to 3.
 
 | Problem                                                           | Single notebook solution | Multiple notebooks solution | Single notebook solution without classes |
