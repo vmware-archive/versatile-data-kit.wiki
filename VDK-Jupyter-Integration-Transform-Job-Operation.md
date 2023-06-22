@@ -32,6 +32,8 @@ We have two possible routes for this transformation. The first approach involves
 
 Regardless of the chosen method, it's important to emphasize that the sequence of code execution remains consistent in both scenarios. The operational flow of the job will be preserved in its original order, ensuring continuity and consistency of results.
 
+The single notebook approach have two variants - one which refactors the python code and puts it into classes and the second does not involve code modifications.
+
 * **Single notebook approach with classes**
 
 As previously discussed, one potential approach is to encapsulate each job step's code, which is originally contained in separate files, into a single comprehensive Jupyter notebook. The code from each individual file will be placed into a separate cell, maintaining the execution order from the original setup. Therefore, the cell corresponding to the first file to be executed will be positioned at the top of the notebook, while the cell associated with the last file will be located at the bottom. To facilitate tracking, all cells will be tagged with VDK.
@@ -55,17 +57,30 @@ Adopting this strategy may give rise to several challenges, a few of which are l
 > * _**Dependency Inversion:**_ If one file uses functions from another file, those functions would now become methods within the class of the first file. This change can disrupt dependencies since methods within a class cannot be imported in the same way as standalone functions. You would need to instantiate the class or adjust the code structure to maintain access to those functions.
 
 Despite the challenges associated with this approach, it also presents numerous advantages, as outlined below:
-
+> * Improved Accessibility: Having all the code in one place can make it easier to understand the entire project, as all the elements are immediately accessible.
+> * Easier Debugging: With all the code in a single notebook, it can be simpler to trace and debug issues.
 > * **_Better Understanding of Code:_** One of the main advantages is that having all the code in one place provides a unified view of your data job. This makes it easier to grasp the overall flow and dependencies of the job.
 > * **_Easier Project Navigation:_** Having everything in a single location simplifies navigating through the project. You don't need to constantly switch between different files to understand how the data and logic are connected.
 > * **_Consistent and Clear Code:_** Integrating all files into one ensures consistency and coherence in the code. This improves readability and makes it easier to maintain the codebase over time.
-> * **_Simplified Debugging:_** When all the code is combined in one file, it becomes much easier to trace and debug issues. You can see the sequence of operations and easily follow the path of data flow.
 > * **_Preservation of Context:_** Keeping all related information together in one place helps preserve the context that might otherwise be lost when switching between different files. This allows for a better understanding of the code and its purpose.
 > * **_Faster Prototyping:_** Having everything in one place facilitates quick prototyping and iteration. It allows for faster development of new features and testing of ideas since all the necessary code is readily accessible.
 
 No tools were found that support converting files into a class instance, which means we need to support the operation by ourselves.
 
 * **Single notebook approach without classes**
+
+In the non-class approach, encapsulating code within classes to create distinct scopes will be omitted and everything else will remain the same.
+
+The output we can expect from the transformation operation would closely resemble the following representation:
+![Screenshot 2023-06-22 at 16 07 49](https://github.com/vmware/versatile-data-kit/assets/87015481/4e049cb4-82c8-4354-a7a8-f07233cd68f6)
+
+
+Challenges that may arise from merging Python files into a single notebook without using classes:
+
+> * **_Limited Modularity:_** Without using classes or separate files, the modularity of your code may decrease.
+> * **_Loss of Namespace Isolation:_** When different Python files are merged into a single notebook, it can lead to conflicts between variables or functions with the same name. This can cause unexpected behaviour in your code.
+
+Most of the pros of single notebook with classes (that are not specific for class implementation) are also pros for this approach but we will not be repeating them as it is relatively clear.
 
 * **Multiple notebook approach**
 
@@ -112,6 +127,7 @@ The table compares the likelihood of each problem being present in the respectiv
 | Interactivity Limitations(lack of shared state between notebooks) | 1                        | 3                           | 1                                        
 | Challenges in Debugging                                           | 1                        | 3                           | 2                                        
 | Conflicts with Other Classes or Modules                           | 3                        | 1                           | 1                                        
-| **Overall score**                                                     | 15                       | 16                          | 9                                        
+| Loss of Namespace Isolation                                       | 1                        | 1                           | 3                                        
+| **Overall score**                                                 | 16                       | 17                          | 12                                        
 
 * **Decision**
