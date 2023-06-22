@@ -1,7 +1,10 @@
 Welcome to the Versaile Data Kit wiki!
 
-If you want to see the user documentation go to:<br>
+To get started:<br>
 :arrow_right: Go to [[User Documentation|introduction]]
+
+More on what you can do with Versatile Data Kit:<br>
+:arrow_right: Go to [[User Guide]]
 
 If you are a developer of Versatile Data Kit:<br>
 :arrow_right: Go to [[Dev Guide]]
