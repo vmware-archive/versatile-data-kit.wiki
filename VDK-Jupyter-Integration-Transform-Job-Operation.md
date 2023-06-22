@@ -4,7 +4,7 @@ With the integration of VDK (Versatile Data Kit) and Jupyter, we're unveiling a 
 
 The advent of this new data job style catalyzes an interesting use case - transitioning from a traditional data job comprised solely of .py and .sql files (representing distinct job steps) to this fresh design which integrates notebooks.
 
-In this comprehensive document, we will walk you through two practical strategies to perform this transformative operation. We will provide an in-depth analysis of the pros and cons of each approach to determine the most suitable choice. Through this exploration, we aim to provide valuable insights and assist in optimally leveraging this new data job format for specific needs.
+In this comprehensive document, we will walk you through three practical strategies to perform this transformative operation. We will provide an in-depth analysis of the pros and cons of each approach to determine the most suitable choice. Through this exploration, we aim to provide valuable insights and assist in optimally leveraging this new data job format for specific needs.
 
 Make sure you are familiar with [VDK dictionary](https://github.com/vmware/versatile-data-kit/wiki/dictionary) and [VDK Jupyter Integration](https://github.com/vmware/versatile-data-kit/tree/main/specs/vep-994-jupyter-notebook-integration) before continuing reading.
 
