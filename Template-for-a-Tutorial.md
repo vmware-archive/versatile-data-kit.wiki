@@ -10,6 +10,7 @@ _To use this template with the formatting press the **Edit** button on the top r
 
 [ Edit: how much time will it take? to complete your tutorial]
 
+## Prerequisites
 [ If applicable: guidelines or prerequisites (what do they need to know prior to starting the tutorial?) ]
 
 ## [ Edit: First step ]
