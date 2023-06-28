@@ -8,7 +8,7 @@
 Invitation to have your camera on.<br>
 
 ### Agenda: 
-quuuiiiccckk intro
+quuuiiiccckk round of who is here
 1. VDK quick intro and latest release (Antoni)
 2. VDK team meeting/workshop (Agi)
 3. Dimensional modeling 101 - Practical Kimball data patterns (Antoni)
