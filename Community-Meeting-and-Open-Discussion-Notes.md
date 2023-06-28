@@ -6,7 +6,16 @@
 **Please don't hesitate to start a conversation**<br>
 
 Invitation to have your camera on.<br>
-Please, introduce yourself before you speak or ask questions etc. 
+
+### Agenda: 
+quuuiiiccckk intro
+1. VDK quick intro and latest release (Antoni)
+2. VDK team meeting/workshop (Agi)
+3. Dimensional modeling 101 - Practical Kimball data patterns (Antoni)
+
+Next meeting - 26th of July
+
+
 
 ## 31st of May - Generative Data Packs and DevOps for Data
 
