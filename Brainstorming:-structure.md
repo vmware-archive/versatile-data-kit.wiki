@@ -11,6 +11,7 @@ Example Docs:
  - https://velero.io/docs
  - https://clarity.design/documentation
  - https://vmware.github.io/photon
+ - https://docs.prefect.io
 
 --- 
 Design practices and brainstorming approaches
