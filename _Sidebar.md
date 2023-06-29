@@ -12,6 +12,7 @@ User Guide
 
 Community
 - [[Community Meetings]]
+- [[Resources]]
 
 Contacts
 - [Open an issue](https://github.com/vmware/versatile-data-kit/issues/new/choose)
