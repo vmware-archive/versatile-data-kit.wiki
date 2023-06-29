@@ -15,7 +15,7 @@ Welcome to the Versatile Data Kit community page where you can find:
 It would be great to hear from you, especially if you have any of the above and want to share it with the rest of the community. Edit the page if you can, or submit a GitHub Issue.
 
 ### Next Community Meeting
-[Info, links and dates here](https://github.com/vmware/versatile-data-kit/wiki/Community-Meeting-and-Open-Discussion-Notes)
+[[Info, links, and dates here|Community Meetings]]
 
 ### Community Meeting Recordings 
 
