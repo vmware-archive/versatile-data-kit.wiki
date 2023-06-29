@@ -2,9 +2,9 @@
 
 Get Started
 - [[Intro]]
+- [[Installation]]
 - [[Getting Started]]
 - [[Examples]]
-- [[Installation]]
 - [[Dictionary]]
 
 User Guide
