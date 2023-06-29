@@ -41,6 +41,7 @@ See our [introduction blog post](https://blogs.vmware.com/opensource/2021/10/07/
 
 :arrow_right: [[Terms Dictionary|dictionary]] contains definitions of all terms used in the documentation.
 
+<!--
 # Roadmap
 
-:arrow_right: See [Roadmap](roadmap) for our high level plans.
+:arrow_right: See [Roadmap](roadmap) for our high level plans. -->
