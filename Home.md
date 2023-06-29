@@ -6,9 +6,6 @@ To get started:<br>
 More on what you can do with Versatile Data Kit:<br>
 :arrow_right: Go to [[User Guide]]
 
-If you are writing documentation for Versatile Data Kit:<br>
-:arrow_right: Go to [[Documentation Guide]]
-
 Our community meeting notes can be found here:<br>
 :arrow_right: Go to [[Community Meetings]]
 
@@ -17,3 +14,6 @@ All the resources / tutorials / videos about VDK:<br>
 
 If you are a developer of Versatile Data Kit:<br>
 :arrow_right: Go to [[Dev Guide]]
+
+If you are writing documentation for Versatile Data Kit:<br>
+:arrow_right: Go to [[Documentation Guide]]
