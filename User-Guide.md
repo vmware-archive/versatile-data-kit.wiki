@@ -33,6 +33,7 @@ This user guide is primarily focused on Data Developers of Data Jobs.
 For Operators operating Control Service, see [[Operator Guide]]
 
 # Components
+![versatile-data-kit-components-non-transparent](https://github.com/vmware/versatile-data-kit/assets/11227374/a0c55c56-3bab-49b5-866b-70c63a661ff7)
 
 
 # Installation
