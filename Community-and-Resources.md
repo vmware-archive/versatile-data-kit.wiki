@@ -56,8 +56,10 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 | [Efficient Data Troubleshooting](https://medium.com/versatile-data-kit/efficient-data-troubleshooting-a9655dc80b2c) | [Antoni Ivanov](https://github.com/tozka) | medium.com/versatile-data-kit | 12-April-2022 |
 | [Using Versatile Data Kit to Ingest and Process Data from REST API](https://medium.com/towards-data-science/using-versatile-data-kit-to-ingest-and-process-data-from-rest-api-6e3e0660b791) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 15-March-2022
 | [From Raw Data to a Cleaned Database: A Deep Dive into Versatile Data Kit](https://towardsdatascience.com/from-raw-data-to-a-cleaned-database-a-deep-dive-into-versatile-data-kit-ab5fd992a02e) |  [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 11-Feburary-2022 |
+| [The Versatile Data Kit Mantra: Efficient Data Engineering](https://octo.vmware.com/the-versatile-data-kit-mantra-efficient-data-engineering) | [Rumen Barov](https://www.linkedin.com/in/pymeh/) | blogs.vmware.com | 23-November-2021 |
 | [An Overview of Versatile Data Kit](https://towardsdatascience.com/an-overview-of-versatile-data-kit-a812cfb26de7) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 17-November-2021 |
 | [Efficient Data Engineering with Versatile Data Kit](https://blogs.vmware.com/opensource/2021/10/07/versatile-data-kit/) | [Antoni Ivanov](https://github.com/tozka) | blogs.vmware.com | 7-October-2021 |
+
 
 ### Events
 
