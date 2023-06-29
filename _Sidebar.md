@@ -5,11 +5,10 @@ User Documentation
 - [[Getting Started]]
 - [[Examples]]
 - [[Installation]]
-- [[User Guide]]
 - [[Dictionary]]
 
-Developer Guide
-- [[Dev Guide]]
+User Guide
+- [[User Guide]]
 
 Contacts
 - [Open an issue](https://github.com/vmware/versatile-data-kit/issues/new/choose)
