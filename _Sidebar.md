@@ -1,7 +1,7 @@
 [**HOME**](Home)
 
 User Documentation
-- [[Introduction]]
+- [[Intro]]
 - [[Getting Started]]
 - [[Examples]]
 - [[Installation]]
