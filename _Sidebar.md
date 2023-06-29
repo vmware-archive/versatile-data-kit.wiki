@@ -1,6 +1,6 @@
 [**HOME**](Home)
 
-User Documentation
+Get Started
 - [[Intro]]
 - [[Getting Started]]
 - [[Examples]]
