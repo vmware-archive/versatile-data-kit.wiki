@@ -28,6 +28,7 @@ Or [Community Meeting YouTube Playlist](https://youtube.com/playlist?list=PL7TEE
 
 | Title                                                              | Presenter       | Date      |
 | ------------------------------------------------------------------ | --------------- | --------- |
+| [DAGs in Versatile Data Kit](https://youtu.be/PbRItF5J26s) | [Gabriel Georgiev](https://github.com/gageorgiev) | 22-May-2023 |
 | [VDK UI - Installation and Getting Started](https://youtu.be/DLRGCCGUp0U) | [Paul Murphy](https://www.linkedin.com/in/paul-murphy-0278a83a/) | 28-April-2023 |
 | [VDK Operations User Interface - Versatile Data Kit](https://www.youtube.com/watch?v=9BkAOSvXuUg&t=1s) | [Dilyan Marinov](https://www.linkedin.com/in/dilyan-marinov-42b72a143/) | 4-April-2023 |
 | [Open-Source Spotlight - Versatile Data Kit - Gabriel Georgiev](https://youtu.be/beLo1BGcRpI) | [Gabriel Georgiev](https://github.com/gageorgiev) | 18-January-2023 |
