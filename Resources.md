@@ -46,6 +46,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Blog/repo name and description                                          | Author       | Site     | Date        |
 |-------------------------------------------------------------------------|--------------|----------|-------------|
+| [Versatile Data Kit 1.0](https://medium.com/versatile-data-kit/versatile-data-kit-1-0-fe3043c1208b) | [Iva Koleva](https://medium.com/@ikoleva) | medium.com | 29-June-2023 |
+| [Orchestrating VDK Data Jobs in a directed acyclic graph using VDK DAGs](https://medium.com/versatile-data-kit/orchestrating-vdk-data-jobs-in-a-directed-acyclic-graph-using-vdk-dags-efce7b1e4ab5) | [Gabriel Georgiev](https://medium.com/@gabrielgeorgiev1998) | medium.com | 6-June-2023 |
 | [How to Keep Track of Data Versions Using Versatile Data Kit](https://towardsdatascience.com/how-to-keep-track-of-data-versions-using-versatile-data-kit-f1916f18737e) | [Angelica Lo Duca](https://alod83.medium.com/) | towardsdatascience.com | 3-May-2023 | 
 | [Comparing Versatile Data Kit with Apache Airflow](https://medium.com/versatile-data-kit/comparing-versatile-data-kit-with-apache-airflow-db3a082f588b) | [Gabriel Georgiev](https://github.com/gageorgiev) | medium.com/versatile-data-kit | 25-January-2023 | 
 | [Data Engineering Tricks: How To Get Dirty Data Cleaned through VDK](https://medium.com/geekculture/data-engineering-tricks-how-to-get-dirty-data-cleaned-through-vdk-60eeeda11ba0) | [Angelica Lo Duca](https://alod83.medium.com/) | medium.com | 20-December-2022 | 
