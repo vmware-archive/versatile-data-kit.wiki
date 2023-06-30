@@ -70,6 +70,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
+| [Data Ceili](https://www.dataceili.io/speakers-2023) | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
+| [DSC Adria 23](https://dscadria.com/schedule/day-two.html) | Antoni Ivanov | Zagreb, Croatia | 18-May-2023 |
 | [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [DevOps best practices for DataOps Mesh](https://youtu.be/5aeyjjSO2ac) | Agita Jaunzeme | Online | 12-May-2023 |
 | [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [Preserving customer privacy using Differential Privacy and Versatile Data Kit.](https://youtu.be/Z9zCtkbKOgU) | Paul Murphy | Online | 12-May-2023 |
 | [Conf42 DevOps 2023](https://www.conf42.com/) | [DataOps as a Service](https://www.youtube.com/watch?v=UjJ4ox9lLqo) | [Antoni Ivanov](https://github.com/tozka) |  Online | 26-January-2023 |
