@@ -25,7 +25,9 @@ or to revert
 
 2. Source Code Tracking 
 
- All source codes related to different types of jobs will be tracked and maintained in the VDK Git Repository. This repository serves as a single, centralized location for all job source codes.
+ All source codes related to different types of jobs will be tracked and maintained in the VDK Source Repository. 
+This repository serves as a single, centralized location for all types of job source codes. 
+It acts as a read-only catalog enabling root cause analysis, reproducibility and reuse.
 
 3. Automatic Ray client initilization and configuration 
 
