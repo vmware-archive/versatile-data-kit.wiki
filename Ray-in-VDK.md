@@ -1,7 +1,10 @@
+![ml-ray-diagram-vdk](https://github.com/vmware/versatile-data-kit/assets/2536458/7fec88f2-587c-4135-895f-08cf3941aa3f)
 
 # Motivation 
 
 Currently, data engineers and data scientists often work with a diverse range of job types, from SQL to Python, Spark, and Ray. These are often managed through distinct platforms or tools, leading to a lack of coherence in job management and increased overhead for users. By integrating the capability to run Ray jobs in VDK, it can function as a "single pane of glass" for managing and observing various types of jobs. A unified job management and version control system can significantly improve the efficiency of data engineers and scientists. With this proposal, VDK will provide a platform where users can manage diverse job types, keep track of their deployed code version, and have single unified UI for all type of jobs
+
+
 
 # Proposal 
 
