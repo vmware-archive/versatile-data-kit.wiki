@@ -59,4 +59,4 @@ class RunRayJob:
 
 4. VDK Operations UI Integration 
 
- The [VDK Operations UI](https://github.com/vmware/versatile-data-kit/tree/main/specs/vep-1507-vdk-operations-ui) is updated to provide monitoring for all types of jobs, including Ray jobs. It would be able to distinguish between types of Jobs. While the operations UI provides a general overview and monitoring capabilities, it can redirect users to more specialized UIs like Ray UI for more detailed insights. 
+ The [VDK Operations UI](https://github.com/vmware/versatile-data-kit/tree/main/specs/vep-1507-vdk-operations-ui) is updated to provide monitoring for all types of jobs, including Ray jobs. It would be able to distinguish between types of Jobs. While the operations UI provides a general overview and monitoring capabilities, it can redirect users to more specialized UIs like [Ray Dashboard UI](https://docs.ray.io/en/latest/ray-observability/getting-started.html) for more detailed insights. 
