@@ -1,4 +1,5 @@
-![ml-ray-diagram-vdk](https://github.com/vmware/versatile-data-kit/assets/2536458/7fec88f2-587c-4135-895f-08cf3941aa3f)
+
+![ml-ray-diagram-vdk](https://github.com/vmware/versatile-data-kit/assets/2536458/22ea00d2-7fb9-45a9-9136-fcbd5d9287a9)
 
 # Motivation 
 
