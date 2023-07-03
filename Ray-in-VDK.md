@@ -38,7 +38,7 @@ It acts as a read-only catalog enabling root cause analysis, reproducibility and
 
 3. Automatic Ray client initilization and configuration 
 
-Depending on the cluster where the data job run VDK can automatically initialize and shutdown remote ray connection: 
+Depending on the cluster where the data job run VDK can automatically initialize and shutdown remote ray connection with optimal settings and configuration: 
 
 ```
 # Sample implementation of vdk-ray plugin that automatically initilizes and shutdowns at the end of a job
