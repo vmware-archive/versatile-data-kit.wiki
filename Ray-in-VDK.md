@@ -20,6 +20,7 @@ See original diagram at [here](https://www.plantuml.com/plantuml/uml/XPB1IWCn48R
 
 
 1. Deployment & Versioning 
+
  Users deploy the jobs using vdk deploy. This command initiates the job deployment process, including versioning, thereby releasing the users' code.
 ```
  vdk deploy --name your-ray-job
