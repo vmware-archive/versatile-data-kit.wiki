@@ -21,7 +21,6 @@ See our [introduction blog post](https://blogs.vmware.com/opensource/2021/10/07/
 
 ## Getting started with VDK SDK
 
-> VDK SDK installation 
 > All getting started work in Google Collab (link) or any installation of VDK. But if you want to run examples locally, try out quickstart VDK
 >```
 >pip install quickstart-vdk
