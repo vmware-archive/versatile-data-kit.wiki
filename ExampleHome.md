@@ -15,7 +15,7 @@ Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
 
 See our [introduction blog post](https://blogs.vmware.com/opensource/2021/10/07/versatile-data-kit) 
 
-# Getting started
+# Quickstart
 
 All getting started work in Google Collab or any installation of VDK. If you have not installed VDK and want to run examples locally, try out quickstart VDK
 
@@ -33,6 +33,7 @@ vdk dev-studio --start
 ```
 to start a local notebook server and follow instructions there.
 
+## Getting started examples
 
 | [![image](https://github.com/vmware/versatile-data-kit/assets/2536458/69b8d1a9-1933-46c6-a906-5a1f2713b331)](https://github.com/vmware/versatile-data-kit/wiki/Examples#ingestion-examples) | [![image](https://github.com/vmware/versatile-data-kit/assets/2536458/e3230c71-36e3-4307-b0c0-e7cea82d7b8c)](https://github.com/vmware/versatile-data-kit/wiki/Processing-data-using-SQL-and-local-database) | [![image](https://github.com/vmware/versatile-data-kit/assets/2536458/5b45a608-0d7a-4c12-a48d-f588e671bda4)](https://github.com/vmware/versatile-data-kit/wiki/Processing-data-using-SQL-and-local-database) | [![image](https://github.com/vmware/versatile-data-kit/assets/2536458/e2661e7d-374c-4fb1-a975-a9fb17a9e7e1)](https://github.com/vmware/versatile-data-kit/blob/main/examples/incremental-ingest-from-db-example/README.md) | [![image](https://github.com/vmware/versatile-data-kit/assets/2536458/f70386b7-36aa-47c6-ab3e-5f8de79e2277)](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage) |
 |:--------------------------:|:-----------------------------:|:--------------------------:|:---------------------------:|:---------------------------:|
