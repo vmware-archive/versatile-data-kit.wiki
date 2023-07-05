@@ -92,9 +92,9 @@ These data consumers require easily accessible, high-quality data that can be in
 On the other hand, engineers have historically focused on modeling dependencies between jobs or tasks using orchestrator tools like Airflow, Luigi, and Prefect. 
 This approach has been more about managing, monitoring, and operating jobs, rather than creating and managing data sets.
 
-However, a recent trend in the industry is shifting towards a more data-centric approach. 
+However, a recent trend in the industry is shifting towards a more data-oriented approach. 
 This means that instead of concentrating on the jobs and tasks (processes), organizations are now emphasizing the data sets (end products) themselves.
-With this data-centric approach, jobs and tasks are still essential, but they are considered implementation details. 
+With this data-oriented approach, jobs and tasks are still essential, but they are considered implementation details. 
 This means that while they remain crucial in creating the data sets, they are no longer the main focus.
 The primary focus now is on enabling data engineers to develop data sets (data models or data assets) instead of jobs.
 And ensuring that the data sets being generated are of high quality, easily accessible, and well-documented. 
