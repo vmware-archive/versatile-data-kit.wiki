@@ -1,6 +1,6 @@
 [**HOME**](Home)
 
-Get Started
+Introduction
 - [[Getting Started]]
 - [[Installation]]
 - [[First Data Job]]
