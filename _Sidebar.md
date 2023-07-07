@@ -3,7 +3,7 @@
 Get Started
 - [[Intro]]
 - [[Installation]]
-- [[Getting Started]]
+- [[First Data Job]]
 - [[Examples]]
 - [[Dictionary]]
 
