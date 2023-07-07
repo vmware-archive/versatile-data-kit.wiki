@@ -16,7 +16,7 @@ See the [[Installation page|installation#install-sdk]] for more details.
 
 ## Familiarize with vdk 
 
-VDK has very good help. See the list of all commands with: 
+VDK has very good help. See the list of all commands with:
 ```bash
 vdk --help
 ```
@@ -43,12 +43,12 @@ Feel free to browse the sample files to learn more.
 
 ### Data Job files
 
-> _Data Job directory can contain any files, however, some files are treated in a specific way:_
+> _Data Job directory can contain any files. However, some files are treated in a specific way:_
 > 
 > * **SQL files (.sql)** - called SQL steps - are directly executed as queries against a database.
-> * **Python files (.py)** - called Python steps - are python scripts that define a run function that takes as an argument the job_input object.
+> * **Python files (.py)** - called Python steps - are Python scripts that define a run function that takes as an argument the job_input object.
 > * **config.ini** is needed to schedule a job.
-> * **requirements.txt** is needed when your Python steps use external python libraries.
+> * **requirements.txt** is needed when your Python steps use external Python libraries.
  
 ### Edit Data Job
 
@@ -62,7 +62,7 @@ hello-world/
 
 The name of the Data Job is defined by the name of the directory. In this case, we have named the Data Job: hello-world
 
-10_hello_world.py is a python step that will print "HELLO WORLD" to the console.
+10_hello_world.py is a Python step that will print "HELLO WORLD" to the console.
 
 ### Data Job Source 
 
@@ -77,9 +77,9 @@ def run(job_input):
     print("\n", "HELLO WORLD", "\n")
 ```
 
-A function named `run` is required for a python script to be recognized as a Data Job Python step.
+A function named `run` is required for a Python script to be recognized as a Data Job Python step.
 
-VDK provides an object to every python step - job_input - that has methods for:
+VDK provides an object to every Python step - job_input - that has methods for:
 
 - executing queries against a database;
 - ingesting data into a database;
@@ -88,7 +88,7 @@ VDK provides an object to every python step - job_input - that has methods for:
 
 ### Run Data Job Locally
 
-1. Make sure you have created the Data Job directory and that it contains the Python step from above. 
+1. Make sure you have created the Data Job directory containing the Python step from above. 
    
 2. Run the Data Job from a Terminal.
 
@@ -146,7 +146,7 @@ HELLO WORLD
 
 ### What's next? 
 
-You have created your first data job. You now know what a data job is. What is the structure of a data job, and how to run a data job.
+You have created your first data job. You now know what a data job is. What is the structure of a data job, and how to run a data job?
 
 Now you can jump on more interesting examples like 
 * [Ingest data into a local database using REST API](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database)
