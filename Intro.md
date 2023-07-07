@@ -18,8 +18,8 @@ See our [introduction blog post](https://blogs.vmware.com/opensource/2021/10/07/
 # Installation 
 ➡️ See the [[Installation]] for more details.
 
-# Get Stared
-➡️ See [[Getting Started]] if you are impatient to get started quickly.
+# Try it out
+➡️ Develop your [[First Data Job]] if you are impatient to start quickly.
 
 # Examples
  ➡️ Get your hands on interesting [[examples]].
