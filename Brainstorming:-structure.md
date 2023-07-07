@@ -1,4 +1,4 @@
-Types of Documentaiton: 
+Types of Documentation:
  - Concept documentation 
  - Tutorials/Examples
  - ...
