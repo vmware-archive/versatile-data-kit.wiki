@@ -15,7 +15,7 @@ Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
 * Track code and data modifications for quicker troubleshooting and version rollback.
 
 <details>
-<summary><i>:arrow_right: To Get Started</i></summary>
+<summary><i>:arrow_right: Introduction and Getting Started</i></summary>
 
   - [[Getting Started]]
   - [[Installation]]
