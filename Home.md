@@ -56,9 +56,3 @@ Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
 </ul>
 
 </details>
-
-If you are a developer of Versatile Data Kit:<br>
-:arrow_right: Go to [[Dev Guide]]
-
-If you are writing documentation for Versatile Data Kit:<br>
-:arrow_right: Go to [[Documentation Guide]]
