@@ -45,15 +45,17 @@ Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
 </details>
 
 <details>
-<summary><i>:arrow_right: Our community meeting notes can be found here: Go to [[Community Meetings]]</summary>
-- <a href="https://www.youtube.com/watch?v=VHJjrNyZjhg&list=PL7TEE8NoRdVTTi1kxuG5iRN1Yt5EXAhi2">Community meeting Youtube playlist</a>
+<summary><i>:arrow_right: Our Community Meetings and Resources / blogs / videos can be found here</summary>
+<ul>
+  <li>[[Community Meetings]]</li>  
+  <li>[[All Resources | Resources]]</li>
+  <li><a href="https://youtube.com/playlist?list=PL7TEE8NoRdVRjtzKNBoP60RO9NMDsPYsf">Introduction to Versatile Data Kit playlist</a></li>
+  <li><a href="https://www.youtube.com/watch?v=VHJjrNyZjhg&list=PL7TEE8NoRdVTTi1kxuG5iRN1Yt5EXAhi2">Community meeting playlist</a></li>
+  <li><a href="https://youtube.com/playlist?list=PL7TEE8NoRdVRYsxRYmzIc_8eYLgbUFBv0">Building ELT playlist</a></li>
+  <li><a href="https://youtube.com/playlist?list=PL7TEE8NoRdVTgPU8O_7j4Hvz9-_gaWdKb">Operations UI playlist</a></li>
+</ul>
+
 </details>
-
-Our community meeting notes can be found here:<br>
-:arrow_right: Go to [[Community Meetings]]
-
-All the resources / tutorials / videos about VDK:<br>
-:arrow_right: Go to [[Resources]]
 
 If you are a developer of Versatile Data Kit:<br>
 :arrow_right: Go to [[Dev Guide]]
