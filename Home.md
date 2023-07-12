@@ -16,7 +16,7 @@ Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
 
 
 <details>
-<summary><h1>:arrow_right: Introduction to VDK</h1></summary>
+<summary><h1>:arrow_right: Introduction</h1></summary>
 
   - [[Getting Started]]
   - [[Installation]]
@@ -27,7 +27,7 @@ Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
 </details>
 
 <details>
-<summary><h1>:arrow_right: Next steps - [[User Guide]]</h1></summary>
+<summary><h1>:arrow_right:User Guide</h1></summary>
 
 - [[Overview | User-Guide#overview]]
 - [[VDK Components | User-Guide#components]]
@@ -46,7 +46,7 @@ Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
 </details>
 
 <details>
-<summary><h1>:arrow_right: Community Meetings, resources, blogs, videos </h1></summary>
+<summary><h1>:arrow_right: Community</h1></summary>
 <ul>
   <li>[[Community Meetings]]</li>  
   <li>[[All Resources | Resources]]</li>
