@@ -81,7 +81,7 @@ What follows are some tips and techniques (these may be subject to revision in t
 ·       Regularly **iterate and refine** your design based on user feedback
 
 ·       To obtain valuable and representative feedback recruit a **diverse group** **of participants**
-# **Make data central feature. Expose data-aware tools. **
+# **Data-aware features.**
 - **Treat data (datasets) as a product**
 - **The focus for data users is using and managing data, not managing jobs or pipelines.**
 - **Expose data-oriented and data-aware interfaces (and not task oriented)**
