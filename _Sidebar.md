@@ -30,6 +30,7 @@ User Guide
 Community
 - [[Community Meetings]]
 - [[Resources]]
+- [Youtube playlists](https://www.youtube.com/@versatiledatakit8891/playlists)
 
 Contacts
 - [Open an issue](https://github.com/vmware/versatile-data-kit/issues/new/choose)
