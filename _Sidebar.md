@@ -25,6 +25,8 @@ User Guide
 - [[Resiliency | User-Guide#resiliency]]
 - [[Data Jobs Development Workflow | User-Guide#data-jobs-development-workflow]]
 
+</details>
+
 Community
 - [[Community Meetings]]
 - [[Resources]]
