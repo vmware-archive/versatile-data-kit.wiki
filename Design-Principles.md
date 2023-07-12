@@ -81,10 +81,10 @@ What follows are some tips and techniques (these may be subject to revision in t
 ·       Regularly **iterate and refine** your design based on user feedback
 
 ·       To obtain valuable and representative feedback recruit a **diverse group** **of participants**
-# **Make data central feature.**
+# **Make data central feature. Expose data-aware tools. **
 - **Treat data (datasets) as a product**
 - **The focus for data users is using and managing data, not managing jobs or pipelines.**
-- **Expose data-oriented interfaces (and not task oriented)**
+- **Expose data-oriented and data-aware interfaces (and not task oriented)**
 
 Data consumers, such as data analysts, product managers, or downstream ML/data engineers, prioritize datasets and data assets as they form the basis of their analyses and decision-making processes. 
 These data consumers require easily accessible, high-quality data that can be integrated into their workflows and used in their analysis without too much overhead.
