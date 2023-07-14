@@ -15,7 +15,7 @@ quuuiiiccckk round of who is here
 3. Roadmap (Stanley)
 
 
-## 28th of June
+## 28th of June - Practical Kimball Patterns - Dimensional modeling 101 [Watch Recording](https://youtu.be/IwvY4BfNeFk)
 
 ### Agenda: 
 quuuiiiccckk round of who is here
@@ -27,7 +27,7 @@ YouTube channel: https://www.youtube.com/@versatiledatakit8891 <br>
 Join the next meeting - 26th of July
 
 
-## 31st of May - Generative Data Packs and DevOps for Data
+## 31st of May - Generative Data Packs and DevOps for Data [Watch Recording](https://youtu.be/zjlhr-D0KLg)
 
 ### Agenda: 
 1. VDK’s latest release (Antoni)
