@@ -1,15 +1,21 @@
-Next meeting: 26th of July 16:00 CET
+# Next meeting: 26th of July 16:00 CET
 
 <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
-
-# Next meeting: 28th of June
-15:00 (GMT+01:00) - [Add to Google calendar](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA2MjhUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com)
 
 **Community meetings are held to keep all people interested in the project up to date.**<br>
 **Meetings are available to the public and are recorded.**<br>
 **Please don't hesitate to start a conversation**<br>
 
 Invitation to have your camera on.<br>
+
+### Agenda
+quuuiiiccckk round of who is here
+1. Latest release (Antoni)
+2. Huggingface + VDK to train and use LLMs (Paul)
+3. Roadmap (Stanley)
+
+
+## 28th of June
 
 ### Agenda: 
 quuuiiiccckk round of who is here
