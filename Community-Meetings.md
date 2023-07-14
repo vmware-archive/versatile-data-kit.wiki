@@ -9,7 +9,7 @@ ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?actio
 Invitation to have your camera on.<br>
 
 ### Agenda
-quuuiiiccckk round of who is here
+quick round of who is here
 1. Latest release (Antoni)
 2. Huggingface + VDK to train and use LLMs (Paul)
 3. Roadmap (Stanley)
@@ -18,7 +18,6 @@ quuuiiiccckk round of who is here
 ## 28th of June - Practical Kimball Patterns - Dimensional modeling 101 [Watch Recording](https://youtu.be/IwvY4BfNeFk)
 
 ### Agenda: 
-quuuiiiccckk round of who is here
 1. VDK quick intro and latest release (Antoni)
 2. VDK team meeting/workshop (Agi)
 3. Dimensional modeling 101 - Practical Kimball data patterns (Antoni)
