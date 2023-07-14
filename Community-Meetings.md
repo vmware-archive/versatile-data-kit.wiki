@@ -23,9 +23,6 @@ quuuiiiccckk round of who is here
 2. VDK team meeting/workshop (Agi)
 3. Dimensional modeling 101 - Practical Kimball data patterns (Antoni)
 
-YouTube channel: https://www.youtube.com/@versatiledatakit8891 <br>
-Join the next meeting - 26th of July
-
 
 ## 31st of May - Generative Data Packs and DevOps for Data [Watch Recording](https://youtu.be/zjlhr-D0KLg)
 
