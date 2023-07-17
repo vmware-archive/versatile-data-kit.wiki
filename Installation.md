@@ -58,7 +58,7 @@ See the [plugins README](https://github.com/vmware/versatile-data-kit/blob/main/
 # Install Versatile Data Kit Control Service
 
 Versatile Data Kit includes Control Service server enabling deploying, managing and monitoring Data Jobs.
-You can see the [REST API Swagger documentation here](https://app.swaggerhub.com/apis-docs/tozka/taurus-data-pipelines/1.0)
+You can see the [REST API Swagger documentation here](https://app.swaggerhub.com/apis-docs/tozka/taurus-data-pipelines )
 
 ## Install locally  
 
