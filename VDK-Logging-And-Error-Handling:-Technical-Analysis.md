@@ -17,8 +17,11 @@ There is only one logging formatter and it's used in all environments.
 ```
 
 [Line 110](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/config/log_config.py#L110)
+
 [Line 148](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/config/log_config.py#L148)
+
 [Line 160](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/config/log_config.py#L160)
+
 # Error Handling
 
 # Problem definition
