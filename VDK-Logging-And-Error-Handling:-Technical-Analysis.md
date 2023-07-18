@@ -96,6 +96,10 @@ https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk
     - someone using vdk in a production environment might want advanced treatment of new lines
     - someone using dags may or may not care about parent jobs
 
+- dags - we currently have no mechanism of distinguishing which job the error came from if it was part of a DAG
+
+`TODO: Provide examples`
+
 - error handling - currently, the burden of providing accurate information on who is accountable for fixing errors and how to fix them is delegated to the caller. This causes two problems: 1. The initial error message in the logs is far removed from the actual error 2. It's hard to find the actual root cause in the logs using the stack trace. Ideally, we would like to have error messages similar to npm, where the root cause is specified immediately and a detailed stack trace is available somewhere else.
 
 `TODO: Provide examples`
