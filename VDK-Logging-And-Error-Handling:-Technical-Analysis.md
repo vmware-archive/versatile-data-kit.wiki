@@ -82,8 +82,6 @@ Then the error is pushed to the resolvable context and the method decides what t
 
 TODO: Expand resolvable context description, sync with @tozka
 
-The resolvable context
-
 # Potential Areas of Improvement
 
 # Next Steps
