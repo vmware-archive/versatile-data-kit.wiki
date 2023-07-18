@@ -43,6 +43,16 @@ Each error has a corresponding accountable
     - platform run (in case the data job runs on platfrom infrastructure), is handled by the PLATFORM;
     - local run (in case the data job runs on local end user infrastructure), is handled by the USER.
 
+Errors that are reported by VDK in the logs follow the format outlined in the `Resolvable` class.
+
+https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L80
+
+- resolvable_by: Indicates the resolvable type.
+- resolvable_by_actual: Who is actually responsible for resolving it
+- error_message: the error message
+- exception: the exception related to the error
+- resolved: indicate if the error is resolved (for example error may be handled in user code and they are considred resolved). It should be use for informative purposes. It may be None/empty (for example if error originates from a new thread spawned by a job step)
+
 # Problem definition
 
 # Next Steps
