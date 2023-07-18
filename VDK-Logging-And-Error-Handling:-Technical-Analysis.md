@@ -102,6 +102,8 @@ https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk
 
 - error handling - currently, the burden of providing accurate information on who is accountable for fixing errors and how to fix them is delegated to the caller. This causes two problems: 1. The initial error message in the logs is far removed from the actual error 2. It's hard to find the actual root cause in the logs using the stack trace. Ideally, we would like to have error messages similar to npm, where the root cause is specified immediately and a detailed stack trace is available somewhere else.
 
+https://lucasfcosta.com/2022/06/01/ux-patterns-cli-tools.html
+
 `TODO: Provide examples`
 
 - multi-threading and the resolver context
