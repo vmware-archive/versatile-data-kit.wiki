@@ -1,5 +1,8 @@
 # Goals
 
+- Create a high-level overview of existing code
+- Identify potential areas of improvement for VDK logging and error handling
+
 # Logging
 
 Logging configuration is implemented as a plugin. The plugin hooks into the `vdk_configure` and `initialize_job` methods. The `vdk_configure` hook configures the host, port, enabled flag and socket type for SYSLOG. The `initialize_job` hook fetches all the relevant job data and passes it to the `configure_loggers` method.
