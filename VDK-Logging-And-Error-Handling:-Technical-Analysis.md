@@ -78,9 +78,11 @@ They build the error message, which has the following format.
     )
 ```
 
-Then the error is pushed to the resolvable context and the method decides what to do with the underlying exception, e.g. throw a new one, re-throw or do nothing.
+Then the error is pushed to the resolvable context and the method decides what to do with the underlying exception, e.g. throw a new one, re-throw or do nothing. The resolvable context is used to determine who is accountable for fixing the error. 
 
-## Resolvable Context
+TODO: Expand resolvable context description, sync with @tozka
+
+The resolvable context
 
 # Potential Areas of Improvement
 
