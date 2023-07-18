@@ -8,7 +8,7 @@ Logging configuration is implemented as a plugin. The plugin hooks into the `vdk
 
 `configure_logs` deals with more SYSLOG configuration and configures logging for different environments, e.g. CLOUD vs. LOCAL.
 
-There is only one logging formatter and it's used in all environments.
+There is only one logging formatter which is hardcoded. It's used in all environments.
 
 ```
     DETAILED_FORMAT = (
