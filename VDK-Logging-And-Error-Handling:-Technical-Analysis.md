@@ -43,7 +43,7 @@ Each error has a corresponding accountable
     - platform run (in case the data job runs on platfrom infrastructure), is handled by the PLATFORM;
     - local run (in case the data job runs on local end user infrastructure), is handled by the USER.
 
-Errors that are reported by VDK in the logs follow the format outlined in the `Resolvable` class.
+Errors that are caught are wrapped in the `Resolvable` class. It describes who is responsible for handling the error and how it should be handled.
 
 https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L80
 
@@ -52,6 +52,33 @@ https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk
 - error_message: the error message
 - exception: the exception related to the error
 - resolved: indicate if the error is resolved (for example error may be handled in user code and they are considred resolved). It should be use for informative purposes. It may be None/empty (for example if error originates from a new thread spawned by a job step)
+
+Note: A lot of the logic in `errors.py` that is not mentioned in this document has to do with determining who is accountable for resolving errors and ways to resolve them. This is helpful when logging and propagating errors to other components of the system, e.g. plugins, templates, user code.
+
+Errors are reported by the following functions
+
+[log_exception](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L319)
+[log_and_throw](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L352)
+[log_and_rethrow](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L398)
+
+They share similar behaviour when it comes to logging.
+
+They build the error message, which has the following format.
+
+```
+    error_message = __build_message_for_end_user(
+        to_be_fixed_by,
+        resolvable_by_actual,
+        what_happened,
+        why_it_happened,
+        consequences,
+        countermeasures,
+    )
+```
+
+Then the error is pushed to the resolvable context and the method decides what to do with the underlying exception, e.g. throw a new one, re-throw or do nothing.
+
+## Resolvable Context
 
 # Potential Areas of Improvement
 
