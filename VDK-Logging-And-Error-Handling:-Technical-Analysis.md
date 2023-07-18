@@ -58,7 +58,9 @@ Note: A lot of the logic in `errors.py` that is not mentioned in this document h
 Errors are reported by the following functions
 
 [log_exception](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L319)
+
 [log_and_throw](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L352)
+
 [log_and_rethrow](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L398)
 
 They share similar behaviour when it comes to logging.
