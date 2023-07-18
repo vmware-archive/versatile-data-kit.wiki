@@ -53,6 +53,6 @@ https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk
 - exception: the exception related to the error
 - resolved: indicate if the error is resolved (for example error may be handled in user code and they are considred resolved). It should be use for informative purposes. It may be None/empty (for example if error originates from a new thread spawned by a job step)
 
-# Problem definition
+# Potential Areas of Improvement
 
 # Next Steps
