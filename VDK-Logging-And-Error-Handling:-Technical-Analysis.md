@@ -88,3 +88,7 @@ TODO: Expand resolvable context description, sync with @tozka
 # Potential Areas of Improvement
 
 # Next Steps
+
+1. Analyze existing customer data
+2. Check for other areas of improvement based on data
+3. Prioritize identified areas of improvement based on data.
