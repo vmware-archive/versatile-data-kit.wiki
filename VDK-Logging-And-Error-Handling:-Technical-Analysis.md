@@ -83,13 +83,26 @@ They build the error message, which has the following format.
 
 Then the error is pushed to the resolvable context and the method decides what to do with the underlying exception, e.g. throw a new one, re-throw or do nothing. The resolvable context is used to determine who is accountable for fixing the error. 
 
-TODO: Expand resolvable context description, sync with @tozka
+`TODO: Expand resolvable context description, sync with @tozka`
 
 Several error types are also defined. These types are re-used in plugins and user code.
 
 https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L160
 
 # Potential Areas of Improvement
+
+- log formatting - we should provide users the ability to choose between several different log formatters. We could also let users specify their own. This is important due to the fact that we're using VDK in different ways on different environments.
+ - someone using vdk locally might not care about attempt ids
+ - someone using vdk in a production environment might want advanced treatment of new lines
+ - someone using dags may or may not care about parent jobs
+
+- error handling - currently, the burden of providing accurate information on who is accountable for fixing errors and how to fix them is delegated to the caller. This causes two problems: 1. The initial error message in the logs is far removed from the actual error 2. It's hard to find the actual root cause in the logs using the stack trace. Ideally, we would like to have error messages similar to npm, where the root cause is specified immediately and a detailed stack trace is available somewhere else.
+
+`TODO: Provide examples`
+
+- multi-threading and the resolver context
+
+`TODO: Sync with @tozka about this`
 
 # Next Steps
 
