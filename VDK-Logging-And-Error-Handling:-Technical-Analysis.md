@@ -85,6 +85,10 @@ Then the error is pushed to the resolvable context and the method decides what t
 
 TODO: Expand resolvable context description, sync with @tozka
 
+Several error types are also defined. These types are re-used in plugins and user code.
+
+https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L160
+
 # Potential Areas of Improvement
 
 # Next Steps
