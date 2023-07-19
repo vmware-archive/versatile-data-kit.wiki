@@ -81,7 +81,7 @@ They build the error message, which has the following format.
 
 Then the error is pushed to the resolvable context and the method decides what to do with the underlying exception, e.g. throw a new one, re-throw or do nothing. The resolvable context is used to determine who is accountable for fixing the error. 
 
-The [get_blamee_overall](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L268) function determines who is accountable for fixing the error using the resolver context. It is called in the [termination messages plugin](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/termination_message/writer.py#L33) and the [notifications plugin](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/notification/notification.py#L120).
+The [get_blamee_overall](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/core/errors.py#L268) function determines who is accountable for fixing the error using the resolver context. It is called in the [termination messages plugin](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/termination_message/writer.py#L33) and the [notifications plugin](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/notification/notification.py#L120). Both of these plugin hook into the `vdk_exit` method.
 
 Several error types are also defined. These types are re-used in plugins and user code.
 
