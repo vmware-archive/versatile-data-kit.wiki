@@ -18,11 +18,14 @@ Examples use cases solved with Versatile Data Kit:
 - [[Processing data using SQL and local database]]
 - [Processing data using Kimball warehousing templates and a Big Data database (Presto/Trino)](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples)
 
-## Data Job deployment and orchestration examples 
+## Deployment examples 
 - [[Scheduling a Data Job for automatic execution]]
-- [Workflow of Data Jobs using Airflow](https://github.com/vmware/versatile-data-kit/tree/main/examples/airflow-example)
+- [Deploying using different python versions](https://github.com/vmware/versatile-data-kit/tree/main/examples/supported-python-versions-example/multiple-python-version-usage)
+
+## Orchestration examples
 - [[Using VDK DAGs to manage jobs]]
 - [[Using DAGs to manage Data Jobs with arguments]]
+- [Workflow of Data Jobs using Airflow](https://github.com/vmware/versatile-data-kit/tree/main/examples/airflow-example)
 <!-- - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)-->
 
 ## Scenarios 
@@ -39,6 +42,8 @@ Examples use cases solved with Versatile Data Kit:
 - [Install VDK Control Service with custom SDK](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
 
 - [Data anonymization ingestion plugin](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-and-anonymize-plugin)
+
+- [Supported Python Versions - Control Service Setup](https://github.com/vmware/versatile-data-kit/tree/main/examples/supported-python-versions-example/control-service-setup)
 
 _The source code for the examples can be found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
 
