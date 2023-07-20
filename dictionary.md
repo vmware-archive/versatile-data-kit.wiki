@@ -8,7 +8,9 @@ Data processing unit that allows data engineers to implement automated pull inge
 A single unit of work for a Data Job. Which data job scripts or files are considered steps and executed by vdk is customizable.  
 
 By default (in `vdk-core`) there are 2 types of steps: SQL steps (SQL files) and Python steps (Python files implementing `run(job_input)` method).<br>
-By default (in `vdk-core`) steps are executed in an alphanumerical order of their file names. Plugins can provide different types of steps or change execution order.
+By default (in `vdk-core`) steps are executed in an alphanumerical order of their file names. 
+
+Plugins can provide different types of steps or change execution order.
 
 When installed `vdk-notebook` plugin provides support for running VDK productionized notebook files as Job steps.
 
