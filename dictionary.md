@@ -15,7 +15,7 @@ Plugins can provide different types of steps or change execution order.
 When installed `vdk-notebook` plugin provides support for running VDK productionized notebook files and cells as Data Job steps.
 
 ### Data Job Source 
-All Python, SQL files, and requirements.txt (and others) of the Data Job. These are versioned and tracked per job.
+All Python, SQL files, and requirements.txt, and other files of the Data Job. These are versioned and tracked per job.
 
 ### Data Job Properties 
 Any saved state, configuration, and secrets of a Data Job. Those are tracked per deployment. They can be used across different job executions. In the future, they should also be versioned.<br>
