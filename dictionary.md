@@ -1,7 +1,7 @@
 # Versatile Data Kit Terms Dictionary
 
 ### Data Job
-Data processing unit that allows data engineers to implement automated pull ingestion (E in ELT) or batch data transformation into Data Warehouse (T in ELT).
+Data processing unit that allows data engineers to implement automated pull ingestion (E in ELT) or batch data transformation into Data Warehouse (T in ELT). At the core of it, it is a directory with different types of scripts inside of it.
 
 ### Data Job Step 
 
