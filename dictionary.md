@@ -1,11 +1,16 @@
 # Versatile Data Kit Terms Dictionary
 
 ### Data Job
-Data processing unit that allows data engineers to implement automated pull ingestion (E in ELT) or batch data transformation into Data Warehouse (T in ELT). At the core of it, it is a directory with different types of scripts inside of it.
+Data processing unit that allows data engineers to implement automated pull ingestion (E in ELT) or batch data transformation into Data Warehouse (T in ELT). At the core of it, it is a directory with different types of scripts inside of it. 
 
 ### Data Job Step 
 
-A single unit of work for a Data Job. Usually this is SQL or Python file. Steps are executed in an alphanumerical order of their file names. Plugins can provide different types of steps or change execution order.
+A single unit of work for a Data Job. Which data job scripts or files are considered steps and executed by vdk is customizable.  
+
+By default (in `vdk-core`) there are 2 types of steps: SQL steps (SQL files) and Python steps (Python files implementing `run(job_input)` method).<br>
+By default (in `vdk-core`) steps are executed in an alphanumerical order of their file names. Plugins can provide different types of steps or change execution order.
+
+When installed `vdk-notebook` plugin provides support for running VDK productionized notebook files as Job steps.
 
 ### Data Job Source 
 All Python, SQL files, and requirements.txt (and others) of the Data Job. These are versioned and tracked per job.
