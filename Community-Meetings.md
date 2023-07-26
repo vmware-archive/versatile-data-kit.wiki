@@ -3,7 +3,7 @@
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
 **Community meetings are held to keep all people interested in the project up to date.**<br>
-**Meetings are available to the public and are recorded.**<br>
+**Meetings are recorded and available to the public.**<br>
 **Please don't hesitate to start a conversation**<br>
 
 Invitation to have your camera on.<br>
