@@ -2,7 +2,7 @@
 
 Thank You! 
 
-Youtube - Versatile Data Kit
+Youtube - Versatile Data Kit<br>
 Slack - CNCF
 
 Support us by ⭐
