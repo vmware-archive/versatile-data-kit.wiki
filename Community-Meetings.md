@@ -12,7 +12,7 @@ Invitation to have your camera on.<br>
 quick round of who is here
 1. Latest release (Antoni)
 2. Huggingface + VDK to train and use LLMs (Paul)
-3. Roadmap (Stanley)
+3. Roadmap (Antoni)
 
 
 ## 28th of June - Practical Kimball Patterns - Dimensional modeling 101 [Watch Recording](https://youtu.be/IwvY4BfNeFk)
