@@ -1,4 +1,4 @@
-# Next meeting: 26th of July 16:00 CET - [Using VDK and Huggingface to train LLMs](https://www.linkedin.com/events/7081931980040224768/comments/)
+26th of July 16:00 CET - [Using VDK and Huggingface to train LLMs](https://www.linkedin.com/events/7081931980040224768/comments/)
 
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
@@ -9,11 +9,18 @@ ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?actio
 Invitation to have your camera on.<br>
 
 ### Agenda
-quick round of who is here
+_quick intro of VDK and the team and people who have been working / using VDK_
 1. Latest release (Antoni)
 2. Huggingface + VDK to train and use LLMs (Paul)
-3. Roadmap (Antonio)
+He will show how running Hugging Face on VDK will augment its functionality.
 
+Workflows:
+ * Finetuning an LLM
+ * Creating a dataset
+ * Catching regressions in LLMs ahead of time
+ * Q&A 
+3. Roadmap (Antonio)
+* Q&A
 
 ## 28th of June - Practical Kimball Patterns - Dimensional modeling 101 [Watch Recording](https://youtu.be/IwvY4BfNeFk)
 
