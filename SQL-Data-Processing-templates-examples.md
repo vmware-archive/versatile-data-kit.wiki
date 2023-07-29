@@ -15,9 +15,12 @@ Data Jobs can instantiate Data Processing Templates that hide SQL (or Python) sp
 
 The example assumes you have finished [Getting Started](https://github.com/vmware/versatile-data-kit/wiki/Getting-Started)
 
-Data loading templates support depends on the database of choice. 
 
+Data loading templates support depends on the database of choice. 
 Currently, there are SQL data processing templates developed for Impala and Trino databases. 
+
+<details>
+<summary>If you don't have Impala or Trino plugin installed click to see how to install it</summary>
 To install trino plugin
 ```
 pip install vdk-trino
@@ -41,6 +44,10 @@ export VDK_TRINO_USE_SSL=false
 # you can now access local trino server
 vdk trino-query -q "show catalogs"
 ```
+
+</details>
+
+
 
 # SQL Processing Templates
 
