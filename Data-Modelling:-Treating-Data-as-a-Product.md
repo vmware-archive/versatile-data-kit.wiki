@@ -5,7 +5,7 @@ Versatile Data Kit provides data engineers with an end-to-end solution. It provi
 
 # What is a Data Lake?
 
-To be able to process data, one first needs to ingest data. The Data Lake is the place where data initially lands. Data in the lake is structured, and is accessible through SQL, but 'raw'. It's stored in a model very close to the source system and at the finest level of granularity. No cleansing, business logic or aggregations have been applied. As such, quite often, one must first curate this raw data into cleaned and business-oriented data. This is where the data warehouse and data marts come in.
+Data Lakes serve as the initial landing zone for this data. Data stored here is structured and can be accessed through SQL, yet remains 'raw.' It's stored in a model closely mirroring the source system and at the highest level of granularity. It lacks any cleansing, business logic or aggregations. To transform this raw data into cleaned and business-oriented data products, we utilize the data warehouse and data marts.
 
 # What is a Data Warehouse and Data Marts, and why use them?
 
