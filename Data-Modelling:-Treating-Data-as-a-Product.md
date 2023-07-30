@@ -121,7 +121,7 @@ Congratulations on making it to the end of this tutorial! We've traversed a wide
 
 ### Conclusion
 
-Ensuring data is ingested into a Data Lake with little to no modifications. Data Marts are used create a well model datasets which can be treated as a product. Furthermore, the decision to use a specific data modeling technique or a particular data mart loading strategy depends heavily on the specific requirements of your use case. The key is to find a balance between computational efficiency, ease of use, and maintenance that best suits your unique situation.
+It is important to ensure that data is ingested into a Data Lake with little to no modifications. Data Marts are used to create a well model dataset that can be treated as a product. Furthermore, the decision to use a specific data modeling technique or a particular data mart loading strategy depends heavily on the specific requirements of your use case. The key is to find a balance between computational efficiency, ease of use, and maintenance that best suits your unique situation.
 
 ### What's Next?
 
