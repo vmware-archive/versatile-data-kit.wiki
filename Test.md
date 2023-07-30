@@ -52,11 +52,11 @@
   <tr>
     <td width="50%" >
     <ul>
-  <li>A toolset enabling you to run your data jobs.</li> 
-  <li>Write any code using Python or SQL.</li>
-  <li>VDK abstractions to simplify data ingestion and data processing.</li>
-  <li>Modular: use only what you need. Extensible: build what you miss.
-</ul>
+      <li>A toolset enabling you to run your data jobs.</li> 
+      <li>Write any code using Python or SQL.</li>
+      <li>VDK abstractions to simplify data ingestion and data processing.</li>
+      <li>Modular: use only what you need. Extensible: build what you miss.
+    </ul>
 <hr>
 <p><b>Get started with VDK SDK:</b></p> 
 <span>&#10145; <a href="https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK">Install Quickstart VDK</a>. Only requirement is Python 3.7+.</span><br>
@@ -76,10 +76,10 @@ vdk --help</code></pre>
   <tr>
     <td width="50%" >
     <ul>
-  <li>Extract data from various sources (HTTP APIs, Databases, CSV, etc.).</li> 
-  <li>Ensure data fidelity with minimal transformations.</li>
-  <li>Load data to your preferred destination (database, cloud storage).</li>
-</ul>
+      <li>Extract data from various sources (HTTP APIs, Databases, CSV, etc.).</li> 
+      <li>Ensure data fidelity with minimal transformations.</li>
+      <li>Load data to your preferred destination (database, cloud storage).</li>
+    </ul>
 <hr>
 <p><b>Get started with ingesting data:</b></p> 
 <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database">Ingesting data from REST API into Database</a> </span><br>
@@ -101,10 +101,10 @@ vdk --help</code></pre>
   <tr>
     <td width="50%" >
     <ul>
-  <li>SQL and Python parameterized transformations.</li> 
-  <li>Extensible templates for data modeling.</li>
-  <li>Creates a dataset or table as a product.</li>
-`</ul>`
+      <li>SQL and Python parameterized transformations.</li> 
+      <li>Extensible templates for data modeling.</li>
+      <li>Creates a dataset or table as a product.</li>
+    </ul>
 <hr>
 <p><b>Get started with ingesting data:</b></p> 
 <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Data-Modeling:-Treating-Data-as-a-Product">Data Modeling: Treating Data as a Product</a> </span><br>
@@ -119,4 +119,97 @@ vdk --help</code></pre>
 
 
 
+<h3 align="center">Data Job Deployment (build and release)</h1>
+
+<table width="100%" >
+  <tr>
+    <td width="50%" >
+<span>VDK Control Service provides REST API for users to create, deploy, manage, and execute data jobs in a Kubernetes runtime environment.</span>
+    <ul>
+      <li>Scheduling and deployment.</li> 
+      <li>Execution management and monitoring.</li>
+      <li>Sources Versioning.</li>
+      <li>Properties and Secrets.</li>
+    </ul>
+<hr>
+<p><b>Get started with deploying jobs in control service:</b></p> 
+<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Versatile-Data-Kit-Control-Service#install-locally">Install Local Control Service with vdk server --install</a> </span><br>
+<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution">Scheduling a Data Job for automatic execution</a></span><br>
+<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Using-VDK-DAGs-to-manage-jobs">Using VDK DAGs to orchestrate Data Jobs</a></span><br>
+    </td>
+    <td width="50%" >
+    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+    </td>
+  </tr>
+</table>
+
+
+
+<h3 align="center">Operations and Monitoring</h1>
+
+<table width="100%" >
+  <tr>
+    <td width="50%" >
+    <ul>
+      <li>Use Operations UI to monitor, troubleshoot, and set up alerts.</li> 
+      <li>VDK can send Slack or email notifications for errors during Data Job deployment.</li>
+      <li>Route errors to correct people by classifying them into User or Platform errors.</li>
+      <li>Properties and Secrets.</li>
+    </ul>
+<hr>
+<p><b>Get started with deploying jobs in control service:</b></p> 
+<span>&#10145;  <a href=""></a> </span><br>
+<span>&#10145;  <a href=""></a></span><br>
+<span>&#10145;  <a href=""></a></span><br>
+    </td>
+    <td width="50%" >
+    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+    </td>
+  </tr>
+</table>
+
+
+
+<h3 align="center">Lego like extensibility</h1>
+
+<table width="100%" >
+  <tr>
+    <td width="50%" >
+        <ul>
+          <li></li> 
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+        <hr>
+        <p><b>Get started with deploying jobs in control service:</b></p> 
+        <span>&#10145;  <a href=""></a> </span><br>
+        <span>&#10145;  <a href=""></a></span><br>
+        <span>&#10145;  <a href=""></a></span><br>
+    </td>
+    <td width="50%" >
+        <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+    </td>
+  </tr>
+</table>
+
+
+
+
+
+# Contributing
+Create an [issue](https://github.com/vmware/versatile-data-kit/issues) or [pull request](https://github.com/vmware/versatile-data-kit/pulls) on GitHub to submit suggestions or changes. 
+If you are interested in contributing as a developer, visit the [contributing](https://github.com/vmware/versatile-data-kit/blob/main/CONTRIBUTING.md) page.
+
+# Contacts
+- Connect on Slack by:
+    - Joining the [CNCF Slack workspace](https://communityinviter.com/apps/cloud-native/cncf).
+    - Joining the [#versatile-data-kit](https://cloud-native.slack.com/archives/C033PSLKCPR) channel.
+- Follow us on [Twitter](https://twitter.com/VDKProject).
+- Subscribe to the [Versatile Data Kit YouTube Channel](https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q).
+- Join our [development mailing list](mailto:join-versatiledatakit@groups.vmware.com), used by developers and maintainers of VDK.
+
+# Code of Conduct
+Everyone involved in working on the project's source code, or engaging in any issue trackers, Slack channels, 
+and mailing lists is expected to be familiar with and follow the [Code of Conduct](https://github.com/vmware/versatile-data-kit/blob/main/CODE_OF_CONDUCT.md).
 
