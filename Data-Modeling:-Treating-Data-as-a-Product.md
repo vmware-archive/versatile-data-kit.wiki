@@ -22,6 +22,8 @@ This guide aims to help users convert the raw data they acquire into useful, pol
 
 A basic understanding of SQL, data pipelines, and Versatile Data Kit is assumed for this guide.
 
+![Shows the BI/data journey from sources we ingest data into data lake , then from data lake transform into dimension model and use it to provide business insights](https://github.com/vmware/versatile-data-kit/assets/2536458/93a54a8f-200a-4121-8742-152eb568235a)
+
 
 # What is a Data Lake?
 
