@@ -15,8 +15,6 @@ pip install -U pip setuptools wheel
 
 ## Installation
 
-[Main README.md guide](https://github.com/vmware/versatile-data-kit/blob/main/README.md#getting-started)
-
 ```bash
 pip install quickstart-vdk
 ```
