@@ -51,21 +51,21 @@
 <table width="100%" >
   <tr>
     <td width="50%" >
-    <ul>
-      <li>A toolset enabling you to run your data jobs.</li> 
-      <li>Write any code using Python or SQL.</li>
-      <li>VDK abstractions to simplify data ingestion and data processing.</li>
-      <li>Modular: use only what you need. Extensible: build what you miss.
-    </ul>
-<hr>
-<p><b>Get started with VDK SDK:</b></p> 
-<span>&#10145; <a href="https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK">Install Quickstart VDK</a>. Only requirement is Python 3.7+.</span><br>
-<pre><code class="bash">pip install quickstart-vdk
-vdk --help</code></pre>
-<span>&#10145; Develop your <a href="https://github.com/vmware/versatile-data-kit/wiki/First-Data-Job">First Data Job</a> if you are impatient to start quickly.</span><br>
+        <ul>
+          <li>A toolset enabling you to run your data jobs.</li> 
+          <li>Write any code using Python or SQL.</li>
+          <li>VDK abstractions to simplify data ingestion and data processing.</li>
+          <li>Modular: use only what you need. Extensible: build what you miss.
+        </ul>
+        <hr>
+        <p><b>Get started with VDK SDK:</b></p> 
+        <span>&#10145; <a href="https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK">Install Quickstart VDK</a>. Only requirement is Python 3.7+.</span><br>
+        <pre><code class="bash">pip install quickstart-vdk
+        vdk --help</code></pre>
+        <span>&#10145; Develop your <a href="https://github.com/vmware/versatile-data-kit/wiki/First-Data-Job">First Data Job</a> if you are impatient to start quickly.</span><br>
     </td>
     <td width="50%" >
-    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+        <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
     </td>
   </tr>
 </table>
@@ -75,20 +75,20 @@ vdk --help</code></pre>
 <table width="100%" >
   <tr>
     <td width="50%" >
-    <ul>
-      <li>Extract data from various sources (HTTP APIs, Databases, CSV, etc.).</li> 
-      <li>Ensure data fidelity with minimal transformations.</li>
-      <li>Load data to your preferred destination (database, cloud storage).</li>
-    </ul>
-<hr>
-<p><b>Get started with ingesting data:</b></p> 
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database">Ingesting data from REST API into Database</a> </span><br>
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-DB-into-Database">Ingesting data from DB into Database</a></span><br>
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Ingesting-local-CSV-file-into-Database">Ingesting local CSV file into Database</a></span><br>
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/blob/main/examples/incremental-ingest-from-db-example/README.md">Incremental ingestion using Job Properties</a></span><br>
+        <ul>
+          <li>Extract data from various sources (HTTP APIs, Databases, CSV, etc.).</li> 
+          <li>Ensure data fidelity with minimal transformations.</li>
+          <li>Load data to your preferred destination (database, cloud storage).</li>
+        </ul>
+        <hr>
+        <p><b>Get started with ingesting data:</b></p> 
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database">Ingesting data from REST API into Database</a> </span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-DB-into-Database">Ingesting data from DB into Database</a></span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Ingesting-local-CSV-file-into-Database">Ingesting local CSV file into Database</a></span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/blob/main/examples/incremental-ingest-from-db-example/README.md">Incremental ingestion using Job Properties</a></span><br>
     </td>
     <td width="50%" >
-    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+        <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
     </td>
   </tr>
 </table>
@@ -100,19 +100,19 @@ vdk --help</code></pre>
 <table width="100%" >
   <tr>
     <td width="50%" >
-    <ul>
-      <li>SQL and Python parameterized transformations.</li> 
-      <li>Extensible templates for data modeling.</li>
-      <li>Creates a dataset or table as a product.</li>
-    </ul>
-<hr>
-<p><b>Get started with ingesting data:</b></p> 
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Data-Modeling:-Treating-Data-as-a-Product">Data Modeling: Treating Data as a Product</a> </span><br>
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Processing-data-using-SQL-and-local-database">Processing data using SQL and local database</a></span><br>
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples">Processing data using Kimball warehousing templates</a></span><br>
+        <ul>
+          <li>SQL and Python parameterized transformations.</li> 
+          <li>Extensible templates for data modeling.</li>
+          <li>Creates a dataset or table as a product.</li>
+        </ul>
+        <hr>
+        <p><b>Get started with ingesting data:</b></p> 
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Data-Modeling:-Treating-Data-as-a-Product">Data Modeling: Treating Data as a Product</a> </span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Processing-data-using-SQL-and-local-database">Processing data using SQL and local database</a></span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples">Processing data using Kimball warehousing templates</a></span><br>
     </td>
     <td width="50%" >
-    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+        <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
     </td>
   </tr>
 </table>
@@ -124,21 +124,21 @@ vdk --help</code></pre>
 <table width="100%" >
   <tr>
     <td width="50%" >
-<span>VDK Control Service provides REST API for users to create, deploy, manage, and execute data jobs in a Kubernetes runtime environment.</span>
-    <ul>
-      <li>Scheduling and deployment.</li> 
-      <li>Execution management and monitoring.</li>
-      <li>Sources Versioning.</li>
-      <li>Properties and Secrets.</li>
-    </ul>
-<hr>
-<p><b>Get started with deploying jobs in control service:</b></p> 
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Versatile-Data-Kit-Control-Service#install-locally">Install Local Control Service with vdk server --install</a> </span><br>
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution">Scheduling a Data Job for automatic execution</a></span><br>
-<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Using-VDK-DAGs-to-manage-jobs">Using VDK DAGs to orchestrate Data Jobs</a></span><br>
+        <span>VDK Control Service provides REST API for users to create, deploy, manage, and execute data jobs in a Kubernetes runtime environment.</span>
+        <ul>
+          <li>Scheduling and deployment.</li> 
+          <li>Execution management and monitoring.</li>
+          <li>Sources Versioning.</li>
+          <li>Properties and Secrets.</li>
+        </ul>
+        <hr>
+        <p><b>Get started with deploying jobs in control service:</b></p> 
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Versatile-Data-Kit-Control-Service#install-locally">Install Local Control Service with vdk server --install</a> </span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Scheduling-a-Data-Job-for-automatic-execution">Scheduling a Data Job for automatic execution</a></span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Using-VDK-DAGs-to-manage-jobs">Using VDK DAGs to orchestrate Data Jobs</a></span><br>
     </td>
     <td width="50%" >
-    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+        <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
     </td>
   </tr>
 </table>
@@ -150,20 +150,20 @@ vdk --help</code></pre>
 <table width="100%" >
   <tr>
     <td width="50%" >
-    <ul>
-      <li>Use Operations UI to monitor, troubleshoot, and set up alerts.</li> 
-      <li>VDK can send Slack or email notifications for errors during Data Job deployment.</li>
-      <li>Route errors to correct people by classifying them into User or Platform errors.</li>
-      <li>Properties and Secrets.</li>
-    </ul>
-<hr>
-<p><b>Get started with deploying jobs in control service:</b></p> 
-<span>&#10145;  <a href=""></a> </span><br>
-<span>&#10145;  <a href=""></a></span><br>
-<span>&#10145;  <a href=""></a></span><br>
+        <ul>
+          <li>Use Operations UI to monitor, troubleshoot, and set up alerts.</li> 
+          <li>VDK can send Slack or email notifications for errors during Data Job deployment.</li>
+          <li>Route errors to correct people by classifying them into User or Platform errors.</li>
+          <li>Properties and Secrets.</li>
+        </ul>
+        <hr>
+        <p><b>Get started with deploying jobs in control service:</b></p> 
+        <span>&#10145;  <a href=""></a> </span><br>
+        <span>&#10145;  <a href=""></a></span><br>
+        <span>&#10145;  <a href=""></a></span><br>
     </td>
     <td width="50%" >
-    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+        <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
     </td>
   </tr>
 </table>
