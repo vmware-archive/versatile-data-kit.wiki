@@ -24,8 +24,8 @@ Examples use cases solved with Versatile Data Kit:
 - [Deploying using different python versions](https://github.com/vmware/versatile-data-kit/tree/main/examples/supported-python-versions-example/multiple-python-version-usage)
 
 ## Orchestration examples
-- [[Using VDK DAGs to manage jobs]]
-- [[Using DAGs to manage Data Jobs with arguments]]
+- [Using DAGs to orchestrate Data Jobs](https://github.com/vmware/versatile-data-kit/wiki/Using-VDK-DAGs-to-orchestrate-data-jobs)
+- [Using DAGs to orchestrate Data Jobs with arguments](https://github.com/vmware/versatile-data-kit/wiki/Using-DAGs-to-orchestrate-Data-Jobs-with-arguments)
 - [Workflow of Data Jobs using Airflow](https://github.com/vmware/versatile-data-kit/tree/main/examples/airflow-example)
 <!-- - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)-->
 
