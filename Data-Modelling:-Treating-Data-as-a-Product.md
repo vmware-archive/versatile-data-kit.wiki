@@ -95,23 +95,13 @@ To get the full list of available Versatile Data Kit templates visit [SQL Data P
 
 # Wrap-up
 
-[ Edit: Congratulations on completing this tutorial! (Edit this part as you feel, with your free-form congrats sentence) ]
+Congratulations on making it to the end of this tutorial! We've traversed a wide range of topics from understanding the difference between Data Lakes, Data Warehouses, and Data Marts, to learning about various data modeling techniques such as Star and Snowflake schemas. 
 
 ### Conclusion
-[ Edit: Summarize important lessons you'd like users to take away from the tutorial. ]
+
+Ensuring data is ingested into a Data Lake with little to no modifications. Data Marts are used create a well model datasets which can be treated as a product. Furthermore, the decision to use a specific data modeling technique or a particular data mart loading strategy depends heavily on the specific requirements of your use case. The key is to find a balance between computational efficiency, ease of use, and maintenance that best suits your unique situation.
 
 ### What's Next?
-[ Edit: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial. ]
 
-
-## Checklist before publishing
-- [ ] I have read the [Versatile Data Kit Tutorial guidelines](https://github.com/vmware/versatile-data-kit/wiki/Tutorial-Guidelines).
-- [ ] Is the goal clear and can be found within the first 30 seconds of opening your tutorial?
-- [ ] Are the steps clear and actionable for accomplishing the task your reader needed help with?
-- [ ] Is it possible to complete your tutorial within 15-30 minutes?
-- [ ] Do you have at least 1-2 images/visuals/media in your tutorial?
-- [ ] Did you spell-check and proofread? [Grammarly](https://app.grammarly.com/)
-- [ ] Is it easy to read? [Hemingway](https://hemingwayapp.com/). [Quillbot](https://quillbot.com/) is good for fluency and paraphrasing.
-- [ ] Did you check and fix the accessibility issues? [WAVE](https://wave.webaim.org/)
-- [ ] Is there a Call to Action / Next Steps?
-- [ ] Test with a user if the tutorial is understandable - if applicable and if possible
+If you want to go a step further, you can use the Versatile Data Kit to ingest this data into a data lake and then transform and load it into a data mart using the different loading strategies discussed. You can refer to the [Ingestion Examples](https://github.com/vmware/versatile-data-kit/wiki/Examples#ingestion-examples) and [SQL Data Processing Templates Examples](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples) for assistance.
+ 
