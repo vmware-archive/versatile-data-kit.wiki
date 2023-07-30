@@ -183,8 +183,8 @@
         <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins">Browse available plugins</a> </span><br>
         <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#write-your-own-plugin">Write your own plugin</a></span><br>
         <span>&#10145;  Interesting plugins to check out:</span><br>
-        <span>&nbsp;&nbsp;&nbsp; &#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage#vdk-lineage">Track Lineage of your jobs in Marquez Catalog using vdk-lineage</a></span><br>
-        <span>&nbsp;&nbsp;&nbsp; &#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-csv#versatile-data-kit-csv-plugin">Import/Ingest or Export CSV files using vdk-csv</a></span><br>
+        <span>&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage#vdk-lineage">Track Lineage of your jobs in Marquez Catalog using vdk-lineage</a></span><br>
+        <span>&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-csv#versatile-data-kit-csv-plugin">Import/Ingest or Export CSV files using vdk-csv</a></span><br>
     </td>
     <td width="50%" >
         <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
