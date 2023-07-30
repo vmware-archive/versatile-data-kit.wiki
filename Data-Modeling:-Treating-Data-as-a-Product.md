@@ -1,6 +1,6 @@
 - [Introduction](#introduction)
 - [What is a Data Lake?](#what-is-a-data-lake)
-- [What is a Data Warehouse and Data Marts, and why use them?](#what-is-a-data-warehouse-and-data-marts--and-why-use-them-)
+- [What is a Data Warehouse and Data Marts, and why use them?](#what-is-a-data-warehouse-and-data-marts-and-why-use-them)
 - [How to Model Data Marts?](#how-to-model-data-marts)
   * [Simple tables](#simple-tables)
   * [Simple Views](#simple-views)
