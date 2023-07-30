@@ -156,8 +156,8 @@
         </ul>
         <hr>
         <p><b>Get started with operating and monitoring data jobs:</b></p> 
-        <span>&#10145;  <a href=""></a> </span><br>
-        <span>&#10145;  <a href=""></a></span><br>
+        <span>&#10145;  <a href="https://youtu.be/DLRGCCGUp0U?t=111">Versatile Data Kit UI - Installation and Getting Started</a> </span><br>
+        <span>&#10145;  <a href="https://www.youtube.com/watch?v=9BkAOSvXuUg">VDK Operations User Interface - Versatile Data Kit</a></span><br>
         <span>&#10145;  <a href=""></a></span><br>
     </td>
     <td width="50%" >
@@ -180,9 +180,11 @@
         </ul>
         <hr>
         <p><b>Get started with deploying jobs in control service:</b></p> 
-        <span>&#10145;  <a href=""></a> </span><br>
-        <span>&#10145;  <a href=""></a></span><br>
-        <span>&#10145;  <a href=""></a></span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins">Browse available plugins</a> </span><br>
+        <span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#write-your-own-plugin">Write your own plugin</a></span><br>
+        <span>&#10145;  Interesting plugins to check out:</span><br>
+        <span>&nbsp;&nbsp;&nbsp; &#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage#vdk-lineage">Track Lineage of your jobs in Marquez Catalog using vdk-lineage</a></span><br>
+        <span>&nbsp;&nbsp;&nbsp; &#10145;  <a href="https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-csv#versatile-data-kit-csv-plugin">Import/Ingest or Export CSV files using vdk-csv</a></span><br>
     </td>
     <td width="50%" >
         <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
