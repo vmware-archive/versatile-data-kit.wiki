@@ -1,3 +1,17 @@
+- [What is a Data Lake?](#what-is-a-data-lake-)
+- [What is a Data Warehouse and Data Marts, and why use them?](#what-is-a-data-warehouse-and-data-marts--and-why-use-them-)
+- [How to Model Data Marts?](#how-to-model-data-marts-)
+  * [Simple (filtered or aggregated) tables](#simple--filtered-or-aggregated--tables)
+  * [Simple Views](#simple-views)
+  * [Normalisation](#normalisation)
+  * [Star Schema](#star-schema)
+      - [Fact table](#fact-table)
+      - [Dimension table](#dimension-table)
+  * [Snowflake schema](#snowflake-schema)
+- [Video Webinar on Practical Dimensional Modeling 101](#video-webinar-on-practical-dimensional-modeling-101)
+- [Data Mart Loading Strategies](#data-mart-loading-strategies)
+- [Wrap-up](#wrap-up)
+
 
 # Introduction 
 
