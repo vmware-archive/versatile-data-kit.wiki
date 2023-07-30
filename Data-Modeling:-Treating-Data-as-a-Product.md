@@ -1,7 +1,7 @@
 - [What is a Data Lake?](#what-is-a-data-lake-)
 - [What is a Data Warehouse and Data Marts, and why use them?](#what-is-a-data-warehouse-and-data-marts--and-why-use-them-)
 - [How to Model Data Marts?](#how-to-model-data-marts-)
-  * [Simple (filtered or aggregated) tables](#simple--filtered-or-aggregated--tables)
+  * [Simple tables](#simple-tables)
   * [Simple Views](#simple-views)
   * [Normalisation](#normalisation)
   * [Star Schema](#star-schema)
@@ -37,7 +37,7 @@ A Data Warehouse is a repository for curated datasets, which are ready to be eas
 
 The short answer is that it all depends on the team's use case. Below, we outline some common ways.
 
-## Simple (filtered or aggregated) tables 
+## Simple tables 
 
 You can save smaller (filtered or aggregated) versions of your data lake tables in a data mart. This way your reports will be based on smaller tables, thus improving efficiency and speed. This is a straightforward choice if your tables are unrelated to each other and are frequently used for reporting.  
 
