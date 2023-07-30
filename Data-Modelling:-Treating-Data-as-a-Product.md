@@ -1,11 +1,19 @@
 
 # Introduction 
 
-Versatile Data Kit provides data engineers with an end-to-end solution. It provides ingestion capabilities, processing, and warehousing functionalities. The goal of this guide is to give users tips on how to turn the data they ingest into meaningful, cleansed, and functional data tables, from which key insights can be derived.  This guide assumes that you have basic knowledge about SQL, data pipelines, and Versatile Data Kit.  
+Versatile Data Kit provides data engineers with an all-inclusive toolkit for managing data. It covers capabilities from ingestion to processing and warehousing. 
+
+This guide aims to help users convert the raw data they acquire into useful, polished, and functional data products that can deliver key insights. 
+
+A basic understanding of SQL, data pipelines, and Versatile Data Kit is assumed for this guide.
+
 
 # What is a Data Lake?
 
-Data Lakes serve as the initial landing zone for this data. Data stored here is structured and can be accessed through SQL, yet remains 'raw.' It's stored in a model closely mirroring the source system and at the highest level of granularity. It lacks any cleansing, business logic or aggregations. To transform this raw data into cleaned and business-oriented data products, we utilize the data warehouse and data marts.
+Data Lakes serve as the initial landing zone for this data. Data stored here is structured and can be accessed through SQL, yet remains 'raw.' 
+It's stored in a model closely mirroring the source system and at the highest level of granularity. 
+
+It lacks any cleansing, business logic or aggregations. To transform this raw data into cleaned and business-oriented data products, we utilize the data warehouse and data marts.
 
 # What is a Data Warehouse and Data Marts, and why use them?
 
