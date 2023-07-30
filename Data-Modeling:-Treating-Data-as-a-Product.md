@@ -104,13 +104,13 @@ Dimension tables connect to the fact table to provide more descriptive informati
 
 The Star schema's dimension tables are extended to one dimension. This means that a dimension table is only related to a fact table and is not further normalised into other dimension tables. [Below is a simple example](https://www.fivetran.com/blog/what-is-a-database-schema) of such a Star schema.
  
-<img alt="star schema" src="https://github.com/vmware/versatile-data-kit/assets/2536458/824fac0f-c34e-4149-9914-5c328cc8d522" width=50% height=auto />
+<img alt="screenshot of a diagram depicting a fact table linked with 4 dimension tables" src="https://github.com/vmware/versatile-data-kit/assets/2536458/824fac0f-c34e-4149-9914-5c328cc8d522" width=50% height=auto />
 
 
 Using store sales example, a [possible Star schema could look something like the following](https://www.geeksforgeeks.org/star-schema-in-data-warehouse-modeling/?ref=lbp). In this example, you have a fact table that contains the store's sales, and IDs for each attribute (product, order, customer, and employee) that are used to link to the dimension tables to acquire more information, if needed. Everything is one left join away.
 
  
-<img alt="star schema example" src="https://github.com/vmware/versatile-data-kit/assets/2536458/ffafb275-d5b6-461e-9b5a-d16ce68d41e5" width=50% height=auto />
+<img alt="star schema example with fact_sales, dim tlme dim_product dim_customer dim_employee" src="https://github.com/vmware/versatile-data-kit/assets/2536458/ffafb275-d5b6-461e-9b5a-d16ce68d41e5" width=50% height=auto />
 
 ## Snowflake schema 
 
@@ -118,7 +118,7 @@ The easiest way to think about the Snowflake schema is an extension of the Star 
 
 However, the Snowflake model can also greatly increase the complexity of modeling and querying. In addition, when working with an object storage DB, compute is more expensive than storage. Thus, the Snowflake schema is more computationally burdensome than the Star schema. As such, it is often avoided. [Below is a simple example](https://www.fivetran.com/blog/what-is-a-database-schema) of a Snowflake schema. 
  
-<img alt="Snowflake schema example" src="https://github.com/vmware/versatile-data-kit/assets/2536458/0069db23-dae7-4adf-9ac4-ad96c97fc6f6" width=50% height=auto />
+<img alt="Snowflake schema screenshot wiht fact table, dimensions, and subdimensions" src="https://github.com/vmware/versatile-data-kit/assets/2536458/0069db23-dae7-4adf-9ac4-ad96c97fc6f6" width=50% height=auto />
 
 # Video Webinar on Practical Dimensional Modeling 101
 
