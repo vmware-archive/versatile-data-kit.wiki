@@ -32,7 +32,11 @@ It lacks any cleansing, business logic or aggregations. To transform this raw da
 
 # What is a Data Warehouse and Data Marts, and why use them?
 
-A Data Warehouse is a repository for curated datasets, which are ready to be easily used by the business for specific use-cases. Data Marts are subsets of the data warehouse and are owned by different teams and oriented towards different lines of business. The key difference between a data lake and a data mart is that data lakes store vast amounts of raw data (i.e. telemetry data for products or services) without a predefined structure. In contrast, the data mart contains a smaller amount of data (built from the raw source data stored in the lake) with a specific use-case in mind by applying transformations and aggregations to the raw data. Thus, data marts provide a single source that could later be used for reporting, analytics, data science, and powering data driven applications.
+A Data Warehouse is a repository for curated datasets, which are ready to be easily used by the business for specific use-cases. 
+
+Data Marts are subsets of the data warehouse and are owned by different teams and oriented toward different lines of business. The key difference between a data lake and a data mart is that data lakes store vast amounts of raw data (i.e. telemetry data for products or services) without a predefined structure. In contrast, the data mart contains a smaller amount of data (built from the raw source data stored in the lake) with a specific use-case in mind by applying transformations and aggregations to the raw data. Thus, data marts provide a single source that could later be used for reporting, analytics, data science, and powering data-driven applications.
+
+We want to treat those datasets as a product. That also means as with any product, they should be tested, documented, available, monitored, operated. This is a costly endeavor hence deciding the model of the data mart is a very important activity. 
 
 # How to Model Data Marts?
 
