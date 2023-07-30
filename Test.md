@@ -1,5 +1,4 @@
 ![Versatile Data Kit](https://github.com/vmware/versatile-data-kit/blob/main/support/images/versatile-data-kit.svg#gh-light-mode-only)
-![Versatile Data Kit](https://github.com/vmware/versatile-data-kit/blob/main/support/images/versatile-data-kit.svg#gh-dark-mode-only)
 
 <p align="center">
     <a href="https://github.com/vmware/versatile-data-kit/pulse" alt="Activity">
