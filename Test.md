@@ -55,7 +55,6 @@
           <li>A toolset enabling you to run your data jobs.</li> 
           <li>Write any code using Python or SQL.</li>
           <li>VDK abstractions to simplify data ingestion and data processing.</li>
-          <li>Modular: use only what you need. Extensible: build what you miss.
         </ul>
         <hr>
         <p><b>Get started with VDK SDK:</b></p> 
@@ -154,10 +153,9 @@
           <li>Use Operations UI to monitor, troubleshoot, and set up alerts.</li> 
           <li>VDK can send Slack or email notifications for errors during Data Job deployment.</li>
           <li>Route errors to correct people by classifying them into User or Platform errors.</li>
-          <li>Properties and Secrets.</li>
         </ul>
         <hr>
-        <p><b>Get started with deploying jobs in control service:</b></p> 
+        <p><b>Get started with operating and monitoring data jobs:</b></p> 
         <span>&#10145;  <a href=""></a> </span><br>
         <span>&#10145;  <a href=""></a></span><br>
         <span>&#10145;  <a href=""></a></span><br>
@@ -176,10 +174,9 @@
   <tr>
     <td width="50%" >
         <ul>
-          <li></li> 
-          <li></li>
-          <li></li>
-          <li></li>
+          <li>Modular: use only what you need. Extensible: build what you miss.</li>
+          <li>Easy to install any plugins as python packages using <code>pip</code>.</li>
+          <li>Used in enhancing data processing, ingestion, job execution, command-line lifecycle</li>
         </ul>
         <hr>
         <p><b>Get started with deploying jobs in control service:</b></p> 
@@ -192,7 +189,6 @@
     </td>
   </tr>
 </table>
-
 
 
 
