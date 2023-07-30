@@ -1,5 +1,5 @@
-![Versatile Data Kit](./support/images/versatile-data-kit.svg#gh-light-mode-only)
-![Versatile Data Kit](./support/images/versatile-data-kit.svg#gh-dark-mode-only)
+![Versatile Data Kit](https://github.com/vmware/versatile-data-kit/blob/main/support/images/versatile-data-kit.svg#gh-light-mode-only)
+![Versatile Data Kit](https://github.com/vmware/versatile-data-kit/blob/main/support/images/versatile-data-kit.svg#gh-dark-mode-only)
 
 <p align="center">
     <a href="https://github.com/vmware/versatile-data-kit/pulse" alt="Activity">
@@ -26,8 +26,27 @@
    <span>data workloads<span>
 </p>
 
+---
 
-<h3 align="center">Introduction to Versatile Data Kit SDK</h1>
+<div align="left">
+    <span><strong>🎯 Write shorter code, more readable, and faster to create. 🎯</strong></span><br>
+</div>
+<div align="right">
+    <span><strong>🔄 Ready-to-use data ETL/ELT patterns make Data Engineering with VDK efficient. 🔄</strong></span><br>
+</div>
+<div align="center">
+    <span><strong>🧩 Lego-like extensibility and easy-to-combine plugins for customizable solutions. 🧩</strong></span><br>
+</div>
+<div align="left">
+    <span><strong>🚀 Single click deployment to production for speedy deliveries. 🚀</strong></span><br>
+</div>
+<div align="right">
+    <span><strong>🛠️️ Operate and monitor using Operations UI for smooth oversight 🛠️</strong></span><br>
+</div>
+
+---
+
+<h3 align="center">Introduction to the VDK SDK</h1>
 
 <table width="100%" >
   <tr>
@@ -73,6 +92,31 @@ vdk --help</code></pre>
     </td>
   </tr>
 </table>
- 
+
+
+
+<h3 align="center">Data Transformation</h1>
+
+<table width="100%" >
+  <tr>
+    <td width="50%" >
+    <ul>
+  <li>SQL and Python parameterized transformations.</li> 
+  <li>Extensible templates for data modeling.</li>
+  <li>Creates a dataset or table as a product.</li>
+`</ul>`
+<hr>
+<p><b>Get started with ingesting data:</b></p> 
+<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Data-Modeling:-Treating-Data-as-a-Product">Data Modeling: Treating Data as a Product</a> </span><br>
+<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/Processing-data-using-SQL-and-local-database">Processing data using SQL and local database</a></span><br>
+<span>&#10145;  <a href="https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples">Processing data using Kimball warehousing templates</a></span><br>
+    </td>
+    <td width="50%" >
+    <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/a072d4c0-dabf-46df-b8a4-b54728731d81" alt="vdk-introduction"  >
+    </td>
+  </tr>
+</table>
+
+
 
 
