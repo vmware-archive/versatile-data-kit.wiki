@@ -14,4 +14,4 @@ Check the plugin documentation for options. Run `vdk config-help` for a list of 
 
 You can find a list of plugins that we have already developed in [plugins directory](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins).
 
-See the [plugins documentation](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-plugins/README.md) for more detailed info.
+➡️ See the [plugins documentation](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-plugins/README.md) for more detailed info.
