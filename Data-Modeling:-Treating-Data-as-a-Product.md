@@ -26,10 +26,12 @@ A basic understanding of SQL, data pipelines, and Versatile Data Kit is assumed 
 
 # What is a Data Lake?
 
-Data Lakes serve as the initial landing zone for this data. Data stored here is structured and can be accessed through SQL, yet remains 'raw.' 
+Data Lakes serve as the initial landing zone for ingested data.
+Data stored here is structured and can be accessed through SQL, yet remains 'raw.' 
 It's stored in a model closely mirroring the source system and at the highest level of granularity. 
 
-It lacks any cleansing, business logic or aggregations. To transform this raw data into cleaned and business-oriented data products, we utilize the data warehouse and data marts.
+It lacks any cleansing, business logic or aggregations. 
+To transform this raw data into cleaned and business-oriented data products, we utilize the data warehouse and data marts.
 
 # Data Warehouse, Data Marts, and why use them?
 
