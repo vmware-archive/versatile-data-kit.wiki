@@ -13,7 +13,7 @@
 - [Wrap-up](#wrap-up)
 
 <div align="center">
-<img alt="Shows the BI/data journey from sources we ingest data into data lake , then from data lake transform into dimension model and use it to provide business insights" src="https://github.com/vmware/versatile-data-kit/assets/2536458/9d0eb054-5180-455f-ad43-df15a588f34b" width=70% height=auto />
+<img alt="Shows the BI/data journey from sources we ingest data into data lake , then from data lake transform into dimension model and use it to provide business insights" src="https://github.com/vmware/versatile-data-kit/assets/2536458/9d0eb054-5180-455f-ad43-df15a588f34b" width=80% height=auto />
 </div>
  
 Versatile Data Kit provides data engineers with an all-inclusive toolkit for managing data. It covers capabilities from ingestion to processing and warehousing. 
