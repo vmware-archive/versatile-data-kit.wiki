@@ -30,13 +30,25 @@ It's stored in a model closely mirroring the source system and at the highest le
 
 It lacks any cleansing, business logic or aggregations. To transform this raw data into cleaned and business-oriented data products, we utilize the data warehouse and data marts.
 
-# What is a Data Warehouse and Data Marts, and why use them?
+# Data Warehouse, Data Marts, and why use them?
 
-A Data Warehouse is a repository for curated datasets, which are ready to be easily used by the business for specific use-cases. 
+### What is a Data Warehouse?
 
-Data Marts are subsets of the data warehouse and are owned by different teams and oriented toward different lines of business. The key difference between a data lake and a data mart is that data lakes store vast amounts of raw data (i.e. telemetry data for products or services) without a predefined structure. In contrast, the data mart contains a smaller amount of data (built from the raw source data stored in the lake) with a specific use-case in mind by applying transformations and aggregations to the raw data. Thus, data marts provide a single source that could later be used for reporting, analytics, data science, and powering data-driven applications.
+A Data Warehouse serves as a repository for refined datasets. These datasets are processed and ready to be easily utilized by businesses for specific use-cases.
 
-We want to treat those datasets as a product. That also means as with any product, they should be tested, documented, available, monitored, operated. This is a costly endeavor hence deciding the model of the data mart is a very important activity. 
+### What are Data Marts?
+
+Data Marts are essentially subsets of the data warehouse. Each data mart is owned by different teams and oriented towards different business lines, allowing each team to focus on their specific data needs.
+
+### Data Lake vs. Data Mart
+
+The fundamental difference between a data lake and a data mart lies in their structure and purpose.
+
+* **Data Lake:** This is where vast amounts of raw data are stored. The data in a data lake, such as telemetry data for products or services, is unrefined and does not have a predefined structure.
+* **Data Mart:** In contrast, a data mart contains a smaller amount of data, which is built from the raw source data stored in the lake. Here, transformations and aggregations are applied to the raw data with a specific use-case in mind.
+Consequently, data marts provide a single, easily accessible source that can be used later for various purposes including reporting, analytics, data science, and driving data-powered applications.
+
+In the context of a data mart, datasets are treated as products. Like any product, these datasets should be tested, documented, made available, monitored, and operated upon. This is an essential, yet resource-intensive activity. Hence, making strategic decisions regarding the data mart model is of paramount importance.
 
 # How to Model Data Marts?
 
