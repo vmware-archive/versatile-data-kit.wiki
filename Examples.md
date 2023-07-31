@@ -15,7 +15,7 @@ Examples use cases solved with Versatile Data Kit:
 
 
 ## Data processing examples 
-- [Data Modeling: Treating Data as a Product](https://github.com/vmware/versatile-data-kit/wiki/Data-Modeling:-Treating-Data-as-a-Product)
+- [Data Modeling Guide: Treating Data as a Product](https://github.com/vmware/versatile-data-kit/wiki/Data-Modeling-Guide:-Treating-Data-as-a-Product)
 - [[Processing data using SQL and local database]]
 - [Processing data using Kimball warehousing templates and a Big Data database (Presto/Trino)](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples)
 
