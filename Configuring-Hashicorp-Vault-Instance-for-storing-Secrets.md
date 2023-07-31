@@ -1,7 +1,8 @@
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
-- [AppRole Configuration in Hashicorp Vault](#approle-configuration-in-hashicorp-ault])
+- [AppRole Configuration in Hashicorp Vault](#approle-configuration-in-hashicorp-vault])
 - [VDK Control Service Configuration](#vdk-control-service-configuration)
+- [Conclusion](#conclusion)
 
 ## Overview
 The VDK Control Service allows for the optional configuration of a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance for storing secrets. This allows data jobs users to store sensitive data encrypted in Vault, rather than using properties which are stored in plain text in the VDK Control Service database. 
