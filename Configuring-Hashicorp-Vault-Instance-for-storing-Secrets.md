@@ -66,9 +66,3 @@ Congratulations! You have successfully configured the VDK Control Service / Hash
 
 ### What's Next?
 Check out the tutorial on [using secrets in an ingestion data job]().
-
-
-## Checklist before publishing
-- [ ] Is it easy to read? [Hemingway](https://hemingwayapp.com/). [Quillbot](https://quillbot.com/) is good for fluency and paraphrasing.
-- [ ] Did you check and fix the accessibility issues? [WAVE](https://wave.webaim.org/)
-- [ ] Test with a user if the tutorial is understandable - if applicable and if possible
