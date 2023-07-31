@@ -1,5 +1,7 @@
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
+- [AppRole Configuration in Hashicorp Vault](#approle-configuration-in-hashicorp-ault])
+- [VDK Control Service Configuration](#vdk-control-service-configuration)
 
 ## Overview
 The VDK Control Service allows for the optional configuration of a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance for storing secrets. This allows data jobs users to store sensitive data encrypted in Vault, rather than using properties which are stored in plain text in the VDK Control Service database. 
@@ -18,6 +20,27 @@ If you have running instances of the VDK Control Service and Hashicorp Vault, th
 
 1. A VDK Control Service installation [[Install VDK Control Service with custom SDK]]
 2. A running instance of [Hashicorp Vault](https://developer.hashicorp.com/vault/tutorials/getting-started/getting-started-install)
+
+## AppRole Configuration in Hashicorp Vault
+
+As a first step you are going to configure an AppRole in your Vault instance. The [AppRole](https://developer.hashicorp.com/vault/docs/auth/approle) auth method allows machines or apps to authenticate with Vault-defined roles. Please follow the [official AppRroles guide](https://developer.hashicorp.com/vault/tutorials/auth-methods/approle#step-1-enable-approle-auth-method) to perform the following actions:
+1. Enable AppRole authentication
+2. Create a policy named "vdk-policy" which allows all operations on the secrets engine/path you want to use in Vault
+3. Create a AppRole named "vdk-role" and assign the "vdk-policy" you created earlier
+4. Obtain the the "vdk-role" RoleID 
+5. Obtain the the "vdk-role" SecretID 
+
+Once you have the Vault URL and the "vdk-role" RoleID and SecretID items, you are ready to make the configuration changes of the VDK Control Service.
+
+## VDK Control Service Configuration
+
+
+
+
+
+
+
+
 
 ## [ Edit: First step ]
 [ Edit: When asking users to carry out a step, explain the reasoning behind the action and the expected result. ]
