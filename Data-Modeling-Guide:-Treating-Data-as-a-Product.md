@@ -70,7 +70,7 @@ CREATE TABLE IF NOT EXISTS mart_model_example.fact_sales(
     employee_id               INT       COMMENT 'Foreign key to mart_model_example.dim_employee',
     total_sales               BIGINT    COMMENT 'Total sales per order',
     total_quantity            BIGINT    COMMENT 'Total quantity per order',
-    time_of_sale              TIMESTAMP COMMENT 'The time at which a record arrived in the data lake'
+    time_of_sale              TIMESTAMP COMMENT 'The time at which the sale was executed'
 )
 COMMENT 'UK: order_id, provides sales information per order id'
 ``` 
