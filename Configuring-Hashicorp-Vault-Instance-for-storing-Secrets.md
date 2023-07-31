@@ -34,53 +34,40 @@ Once you have the Vault URL and the "vdk-role" RoleID and SecretID items, you ar
 
 ## VDK Control Service Configuration
 
+At this point you are going to configure the VDK Control service to use the AppRole you created in the previous section of this tutorial by adding/editing the "secrets" section of your VDK Control Service values.yaml file. Make the following changes:
 
+```yaml
+# Vault integration configuration for storing Data Job Secrets
+secrets:
+    vault:
+        enabled: true
+        uri: "<vault URL>/v1/"
+        approle:
+            roleid: "<vdk-role RoleId>"
+            secretid: "<vdk-role SecretId>"
+```
 
+> **NOTE**: in most cases you should append "/v1/" to the end of the Vault URL for AppRole Authentication to work
 
+### Redeploy the service to apply the configuration
 
+Apply the changes to the configuration of your Control Service, by executing the following command:
 
+```bash
+helm upgrade --install my-vdk-runtime vdk-gitlab/pipelines-control-service -f values.yaml
+```
 
-
-
-## [ Edit: First step ]
-[ Edit: When asking users to carry out a step, explain the reasoning behind the action and the expected result. ]
-
-### [ Edit: Part 1 ]
-
-[ Edit: Part one instructions. ]
-
-### [ Edit: Part 2 ]
-
-[ Edit: Part two instructions. ]
-
-> **Tip:** [ If applicable: place your tip here or anywhere else ]
-
-## [ Edit: Second Step ]
-[ Edit: Explain the reasoning and expected result. ]
-
-### [ Edit if applicable: Part 1 ] 
-
-[ Edit if applicable: instructions ] 
-
-## Wrap-up
-
-[ Edit: Congratulations on completing this tutorial! (Edit this part as you feel, with your free-form congrats sentence) ]
+Wait for the upgrade process to finish.
 
 ### Conclusion
-[ Edit: Summarize important lessons you'd like users to take away from the tutorial. ]
+
+Congratulations! You have successfully configured the VDK Control Service / Hashicrop Vault integration in your environment and your data jobs users can store secrets securely. 
 
 ### What's Next?
-[ Edit: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial. ]
+Check out the tutorial on [using secrets in an ingestion data job]().
 
 
 ## Checklist before publishing
-- [ ] I have read the [Versatile Data Kit Tutorial guidelines](https://github.com/vmware/versatile-data-kit/wiki/Tutorial-Guidelines).
-- [ ] Is the goal clear and can be found within the first 30 seconds of opening your tutorial?
-- [ ] Are the steps clear and actionable for accomplishing the task your reader needed help with?
-- [ ] Is it possible to complete your tutorial within 15-30 minutes?
-- [ ] Do you have at least 1-2 images/visuals/media in your tutorial?
-- [ ] Did you spell-check and proofread? [Grammarly](https://app.grammarly.com/)
 - [ ] Is it easy to read? [Hemingway](https://hemingwayapp.com/). [Quillbot](https://quillbot.com/) is good for fluency and paraphrasing.
 - [ ] Did you check and fix the accessibility issues? [WAVE](https://wave.webaim.org/)
-- [ ] Is there a Call to Action / Next Steps?
 - [ ] Test with a user if the tutorial is understandable - if applicable and if possible
