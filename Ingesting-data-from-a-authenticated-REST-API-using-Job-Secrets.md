@@ -45,7 +45,22 @@ vdk create -n taylor-swift-news -t my-team --set "apiKey"
 ```
 
 ## Using secrets in a data job
+Now, let's create a data job step which uses the API key to retrieve the news we are interested in.
 
+### Edit The Data Job
+Create a new python file, named 10_query_data.py in the data job directory. You should have the following file structure.
+
+```
+taylor-swift-news/
+├── 10_query_data.py
+```
+
+
+
+
+
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/>
 #### How to use this template? <br>
 
 ### [ Edit: Start with a goal - what will people learn (what problem are you solving? How will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
