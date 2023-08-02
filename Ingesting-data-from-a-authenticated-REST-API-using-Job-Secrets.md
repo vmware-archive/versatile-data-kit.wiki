@@ -9,7 +9,7 @@ In this tutorial you are going to learn how to use Secrets in a data job.
 #### Scenario
 You like to read news daily and are a huge Taylor Swift fan. Let's combine these passions into a single data job, which searches for Taylor Swift news and stores them in a database.
 
-For source of our data, we are going to use the free, key protected API of [newsapi.org](https://newsapi.org/).
+For source of our data, you are going to use the free, key protected API of [newsapi.org](https://newsapi.org/).
 
 #### Who is this article for?
 Users who wants to learn how to use Secrets in a data job. Before starting with this tutorial you should be familiar with basic concepts, explained in [[Hello World Data Job|First-Data-Job]] and [[Ingesting data from REST API into Database]].
@@ -47,7 +47,7 @@ vdk create -n taylor-swift-news -t my-team --set "apiKey"
 ```
 
 ## Using secrets in a data job
-Now, let's create a data job step which uses the API key to retrieve the news we are interested in.
+Now, let's create a data job step which uses the API key to retrieve the news you are interested in.
 
 ### Edit The Data Job
 Create a new python file, named 10_get_data.py in the data job directory. You should have the following file structure.
