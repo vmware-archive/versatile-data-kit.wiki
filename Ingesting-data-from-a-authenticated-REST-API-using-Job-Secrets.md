@@ -1,5 +1,7 @@
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
+- [Storing Secrets](#storing-secrets)
+- [Using secrets in a data job](#using-secrets-in-a-data-job)
 
 ## Overview
 In this tutorial you are going to learn how to use Secrets in a data job. 
@@ -10,7 +12,7 @@ You like to read news daily and are a huge Taylor Swift fan. Let's combine these
 For source of our data, we are going to use the free, key protected API of [newsapi.org](https://newsapi.org/).
 
 #### Who is this article for?
-Users who wants to learn how to use Secrets in a data job.
+Users who wants to learn how to use Secrets in a data job. Before starting with this tutorial you should be familiar with basic concepts, explained in [[Hello World Data Job|First-Data-Job]] and [[Ingesting data from REST API into Database]].
 
 #### Estimated Time Commitment
 If you have all the prerequisites in place, the completion of this tutorial should take 10 to 15 minutes.
@@ -48,49 +50,57 @@ vdk create -n taylor-swift-news -t my-team --set "apiKey"
 Now, let's create a data job step which uses the API key to retrieve the news we are interested in.
 
 ### Edit The Data Job
-Create a new python file, named 10_query_data.py in the data job directory. You should have the following file structure.
+Create a new python file, named 10_get_data.py in the data job directory. You should have the following file structure.
 
 ```
 taylor-swift-news/
-├── 10_query_data.py
+├── 10_get_data.py
 ```
+Now that you've created the python file you need, let's fill in the code. This python data job does the following:
+1. Get the API key from the job secrets
+2. Prepare and execute the request for the newsapi.com 
+3. Send the received data to the data base
 
+<details>
+<summary>10_get_data.py</summary>
+<pre>
+import logging
+import requests
+from datetime import date, timedelta
+from vdk.api.job_input import IJobInput
 
+def run(job_input: IJobInput):
+    # Get the API Key from the Job Secrets
+    api_key = job_input.get_secret('api_key')
+    # Get yesterday's date
+    yesterday_date = date.today() - timedelta(days=1)
 
+    # Get the data
+    url = "https://newsapi.org/v2/everything"
+    params = {
+        "q": "Taylor Swift",
+        "from": yesterday_date.strftime("%Y-%m-%d"),
+        "sortBy": "popularity",
+        "language": "en",
+        "apiKey": api_key,
+    }
+    response = requests.get(url, params=params)
+    response.raise_for_status()
+    data = response.json()
+
+    # Send the data to the DB
+    payload = {'articles': data['articles']}
+    job_input.send_object_for_ingestion(
+        payload=payload,
+        destination_table="taylor_swift_news"
+    )
+</pre>
+</details>
 
 
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/>
-#### How to use this template? <br>
 
-### [ Edit: Start with a goal - what will people learn (what problem are you solving? How will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
-
-[ If applicable: Who is your audience? ]
-
-[ Edit: how much time will it take? to complete your tutorial]
-
-## Prerequisites
-[ If applicable: guidelines or prerequisites (what do they need to know prior to starting the tutorial?) ]
-
-## [ Edit: First step ]
-[ Edit: When asking users to carry out a step, explain the reasoning behind the action and the expected result. ]
-
-### [ Edit: Part 1 ]
-
-[ Edit: Part one instructions. ]
-
-### [ Edit: Part 2 ]
-
-[ Edit: Part two instructions. ]
-
-> **Tip:** [ If applicable: place your tip here or anywhere else ]
-
-## [ Edit: Second Step ]
-[ Edit: Explain the reasoning and expected result. ]
-
-### [ Edit if applicable: Part 1 ] 
-
-[ Edit if applicable: instructions ] 
 
 ## Wrap-up
 
