@@ -61,11 +61,7 @@ Now that you've created the python file you need, let's fill in the code. This p
 2. Prepare and execute the request for the newsapi.com 
 3. Send the received data to the data base
 
-<details>
-<summary>10_get_data.py</summary>
-<pre>
-
-import logging
+```python
 import requests
 from datetime import date, timedelta
 from vdk.api.job_input import IJobInput
@@ -94,35 +90,9 @@ def run(job_input: IJobInput):
     payload = {'articles': data['articles']}
     job_input.send_object_for_ingestion(
         payload=payload,
-        destination_table="taylor_swift_news"
+        destination_table="taylor_swift_news",
+        collector_id="vdk-ingestion"
     )
-</pre>
-</details>
-
-
-
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
-
-
-## Wrap-up
-
-[ Edit: Congratulations on completing this tutorial! (Edit this part as you feel, with your free-form congrats sentence) ]
-
+```
 ### Conclusion
-[ Edit: Summarize important lessons you'd like users to take away from the tutorial. ]
-
-### What's Next?
-[ Edit: Help users along their journey by providing the next steps - these might be recommended reading, supplementary resources, or even another tutorial. ]
-
-
-## Checklist before publishing
-- [ ] I have read the [Versatile Data Kit Tutorial guidelines](https://github.com/vmware/versatile-data-kit/wiki/Tutorial-Guidelines).
-- [ ] Is the goal clear and can be found within the first 30 seconds of opening your tutorial?
-- [ ] Are the steps clear and actionable for accomplishing the task your reader needed help with?
-- [ ] Is it possible to complete your tutorial within 15-30 minutes?
-- [ ] Do you have at least 1-2 images/visuals/media in your tutorial?
-- [ ] Did you spell-check and proofread? [Grammarly](https://app.grammarly.com/)
-- [ ] Is it easy to read? [Hemingway](https://hemingwayapp.com/). [Quillbot](https://quillbot.com/) is good for fluency and paraphrasing.
-- [ ] Did you check and fix the accessibility issues? [WAVE](https://wave.webaim.org/)
-- [ ] Is there a Call to Action / Next Steps?
-- [ ] Test with a user if the tutorial is understandable - if applicable and if possible
+Congratulations! You've completed this tutorial and learned how to set and use secrets in a data job.
