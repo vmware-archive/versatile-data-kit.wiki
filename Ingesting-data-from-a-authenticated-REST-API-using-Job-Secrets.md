@@ -64,10 +64,12 @@ Now that you've created the python file you need, let's fill in the code. This p
 <details>
 <summary>10_get_data.py</summary>
 <pre>
+
 import logging
 import requests
 from datetime import date, timedelta
 from vdk.api.job_input import IJobInput
+
 
 def run(job_input: IJobInput):
     # Get the API Key from the Job Secrets
