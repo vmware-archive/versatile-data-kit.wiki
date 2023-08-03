@@ -23,6 +23,9 @@ Or get all the properties via the "--list" option:
 vdk properties -n my-job -t my-team --list
 ```
 Finally, you can delete a property, using the "--delete" option:
+```
+vdk properties -n my-job -t my-team --delete "key1"
+```
 
 ### Using Properties in a data job
 
@@ -57,9 +60,9 @@ If you are using the vdk cli on a private/secure console, you can directly set a
 ```
 vdk secrets -n my-job -t my-team --set "api_key" "<your API Key goes here>"
 ```
-Alternatively you can pass just the key for you secret to the command and then you'll get prompted to enter it and it won't be kept in your console's history.
+Alternatively you can use the "--set-prompt" option and then you'll get prompted to enter it and it won't be kept in your console's history.
 ```
-vdk secrets -n my-job -t my-team --set "api_key"
+vdk secrets -n my-job -t my-team --set-prompt "api_key"
 ```
 You can get the value of a single secret with the "--get" option:
 ```
@@ -70,6 +73,9 @@ Or get all the secrets via the "--list" option:
 vdk secrets -n my-job -t my-team --list
 ```
 Finally, you can delete a secret, using the "--delete" option:
+```
+vdk secrets -n my-job -t my-team --delete "api_key"
+```
 
 ### Using Secrets in a data job
 
