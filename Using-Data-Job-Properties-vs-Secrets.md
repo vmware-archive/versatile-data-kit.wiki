@@ -1,3 +1,7 @@
+- [Properties vs Secrets](#properties-vs-secrets)
+- [Properties Examples](#properties-examples)
+- [Secrets Examples](#secrets-examples)
+
 ## Properties vs Secrets
 This article outlines when and how you should use Data Job Properties or Secrets. While both mechanisms can be used somewhat interchangeably there are certain things you should be aware of:
 * Properties are used to store state and non-sensitive data and are generally faster to access and modify. If you need to overwrite a value often, sometimes on multiple occasions during the execution of a data job - properties are the way to go. They are stored in plain text in the VDK Control Service Data Base. 
@@ -46,7 +50,7 @@ def run(job_input):
         logging.info("Skipped ingestion")
 ```
 
-## Secrets Example
+## Secrets Examples
 
 You can use the "vdk secrets" command to store and retrieve secrets via the command line. 
 If you are using the vdk cli on a private/secure console, you can directly set a secret via the following command
