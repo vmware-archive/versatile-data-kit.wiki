@@ -41,9 +41,9 @@ If you are using the vdk cli on a private/secure console, you can directly set a
 ```
 vdk secrets -n taylor-swift-news -t my-team --set "api_key" "<your API Key goes here>"
 ```
-Alternatively you can pass just the key for you secret to the command and then you'll get prompted to enter it and it won't be kept in your console's history.
+Alternatively you can use the "--set-prompt" option and then you'll get prompted to enter it and it won't be kept in your console's history.
 ```
-vdk secrets -n taylor-swift-news -t my-team --set "api_key"
+vdk secrets -n taylor-swift-news -t my-team --set-prompt "api_key"
 ```
 
 ## Using secrets in a data job
