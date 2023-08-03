@@ -51,7 +51,8 @@ It provides common functionality for data ingestion and processing and CLI for m
  
 ### Control Service
 
-The "backend" part. It provides [API](http://ac6502b637b6641b9bbb6ca95c2df190-1965366291.us-west-1.elb.amazonaws.com:8092/data-jobs/swagger-ui.html#/) for managing the lifecycle of Data Jobs. And an execution environment where jobs can be deployed to with a cloud experience.
+The Control Service provides all the horizontal components required to configure and run [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on any cloud: the UI, and [REST APIs](http://ac6502b637b6641b9bbb6ca95c2df190-1965366291.us-west-1.elb.amazonaws.com:8092/data-jobs/swagger-ui.html#/) for deployment, execution, properties, and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on the Kubernetes ecosystem for many of its functionalities.
+
 
 ### VDK DAG
 DAG stands for [directed acyclic graph](https://en.wikipedia.org/wiki/Directed_acyclic_graph). It represents a structure of [Data Jobs](#data-job) with dependencies between them.
