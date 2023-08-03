@@ -61,7 +61,11 @@ Now that you've created the python file you need, let's fill in the code. This p
 2. Prepare and execute the request for the newsapi.com 
 3. Send the received data to the data base
 
-```python
+
+<details>
+  <summary>10_get_data.py</summary>
+
+```py
 import requests
 from datetime import date, timedelta
 from vdk.api.job_input import IJobInput
@@ -94,5 +98,6 @@ def run(job_input: IJobInput):
         collector_id="vdk-ingestion"
     )
 ```
+</details>
 ### Conclusion
 Congratulations! You've completed this tutorial and learned how to set and use secrets in a data job.
