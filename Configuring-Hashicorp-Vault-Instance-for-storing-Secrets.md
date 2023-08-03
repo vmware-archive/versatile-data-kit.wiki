@@ -5,11 +5,11 @@
 - [Conclusion](#conclusion)
 
 ## Overview
-The VDK Control Service allows for the optional configuration of a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance for storing secrets. This allows data jobs users to store sensitive data encrypted in Vault, rather than using properties which are stored in plain text in the VDK Control Service database. 
+The [VDK Control Service](https://github.com/vmware/versatile-data-kit/wiki/dictionary#control-service) allows for the optional configuration of a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance for storing secrets. This allows data jobs users to store sensitive data encrypted in Vault, rather than using properties that are stored in plain text in the VDK Control Service database. 
 
-As part of this tutorial you will learn how to configure the VDK Control Service to use Hashicorp Vault to store Secrets. This is a two step process:
-* configuring AppRoles in Hashicorp vault and obtaining the required configuration
-* configuration changes in the VDK Control Service
+As part of this tutorial, you will learn how to configure the VDK Control Service to use Hashicorp Vault to store Secrets. This is a two-step process:
+* Configuring AppRoles in a Hashicorp vault and obtaining the required configuration
+* Configuration changes in the VDK Control Service
 
 #### Who is this article for?
 This article is for VDK Control Service Infrastructure Operators.
@@ -24,10 +24,10 @@ If you have running instances of the VDK Control Service and Hashicorp Vault, th
 
 ## AppRole Configuration in Hashicorp Vault
 
-As a first step you are going to configure an AppRole in your Vault instance. The [AppRole](https://developer.hashicorp.com/vault/docs/auth/approle) auth method allows machines or apps to authenticate with Vault-defined roles. Please follow the [official AppRroles guide](https://developer.hashicorp.com/vault/tutorials/auth-methods/approle#step-1-enable-approle-auth-method) to perform the following actions:
+As a first step, you are going to configure an AppRole in your Vault instance. The [AppRole](https://developer.hashicorp.com/vault/docs/auth/approle) auth method allows machines or apps to authenticate with Vault-defined roles. Please follow the [official AppRroles guide](https://developer.hashicorp.com/vault/tutorials/auth-methods/approle#step-1-enable-approle-auth-method) to perform the following actions:
 1. Enable AppRole authentication
 2. Create a policy named "vdk-policy" which allows all operations on the secrets engine/path you want to use in Vault
-3. Create a AppRole named "vdk-role" and assign the "vdk-policy" you created earlier
+3. Create an AppRole named "vdk-role" and assign the "vdk-policy" you created earlier
 4. Obtain the the "vdk-role" RoleID 
 5. Obtain the the "vdk-role" SecretID 
 
@@ -35,7 +35,7 @@ Once you have the Vault URL and the "vdk-role" RoleID and SecretID items, you ar
 
 ## VDK Control Service Configuration
 
-At this point you are going to configure the VDK Control service to use the AppRole you created in the previous section of this tutorial by adding/editing the "secrets" section of your VDK Control Service values.yaml file. Make the following changes:
+At this point, you are going to configure the VDK Control service to use the AppRole you created in the previous section of this tutorial by adding/editing the "secrets" section of your VDK Control Service values.yaml file. Make the following changes:
 
 ```yaml
 # Vault integration configuration for storing Data Job Secrets
@@ -48,7 +48,7 @@ secrets:
             secretid: "<vdk-role SecretId>"
 ```
 
-> **NOTE**: in most cases you should append "/v1/" to the end of the Vault URL for AppRole Authentication to work
+> **NOTE**: in most cases, you should append "/v1/" to the end of the Vault URL for AppRole Authentication to work
 
 ### Redeploy the service to apply the configuration
 
