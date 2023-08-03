@@ -65,4 +65,4 @@ Wait for the upgrade process to finish.
 Congratulations! You have successfully configured the VDK Control Service / Hashicrop Vault integration in your environment and your data jobs users can store secrets securely. 
 
 ### What's Next?
-Check out the tutorial on [using secrets in an ingestion data job]().
+Check out the tutorial on [[Ingesting data from a authenticated REST API using Job Secrets]] where you can learn how to use secrets in practice.
