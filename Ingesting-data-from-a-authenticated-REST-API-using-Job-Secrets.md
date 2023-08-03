@@ -23,7 +23,11 @@ Since Job Secrets are stored securely, you'll need a pre-configured installation
 2. A Configured VDK Control Service/Hashicorp vault integration [[Configuring Hashicorp Vault Instance for storing Secrets]]
 
 ## Storing Secrets
-In the first part of tutorial, you are going to create a data job and store a Secret for it. 
+In the first part of tutorial we are going to obtain the API key and store it as a Job Secret. 
+> **NOTE**: in this tutorial you can use a pre-existing job, or create a new one by following the commands below:
+
+<details>
+  <summary>Create a data job</summary>
 
 ### Create Data Job
 Create a data job, by executing the following command:
@@ -31,6 +35,7 @@ Create a data job, by executing the following command:
 vdk create -n taylor-swift-news -t my-team
 ```
 This will create a taylor-swift-news directory with some sample data jobs file inside. Delete the files so that only the empty directory remains.
+</details>
 
 ### Obtain an API Key
 Go to [newsapi.org](https://newsapi.org/) and click the "Get API Key" button. Fill in the form and copy the API Key. 
