@@ -39,7 +39,7 @@ Go to [newsapi.org](https://newsapi.org/) and click the "Get API Key" button. Fi
 You can use the "vdk secrets" command to store and retrieve secrets via the command line. 
 If you are using the vdk cli on a private/secure console, you can directly set a secret via the following command
 ```
-vdk secrets-n taylor-swift-news -t my-team --set "api_key" "<your API Key goes here>"
+vdk secrets -n taylor-swift-news -t my-team --set "api_key" "<your API Key goes here>"
 ```
 Alternatively you can pass just the key for you secret to the command and then you'll get prompted to enter it and it won't be kept in your console's history.
 ```
@@ -94,8 +94,7 @@ def run(job_input: IJobInput):
     payload = {'articles': data['articles']}
     job_input.send_object_for_ingestion(
         payload=payload,
-        destination_table="taylor_swift_news",
-        collector_id="vdk-ingestion"
+        destination_table="taylor_swift_news"
     )
 ```
 </details>
