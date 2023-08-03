@@ -5,7 +5,7 @@
 - [Conclusion](#conclusion)
 
 ## Overview
-The [VDK Control Service](https://github.com/vmware/versatile-data-kit/wiki/dictionary#control-service) allows for the optional configuration of a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance for storing secrets. This allows data jobs users to store sensitive data encrypted in Vault, rather than using properties that are stored in plain text in the VDK Control Service database. 
+The [VDK Control Service](https://github.com/vmware/versatile-data-kit/wiki/dictionary#control-service) allows for the optional configuration of a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance for storing secrets. This allows [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) users to store sensitive data encrypted in Vault, rather than using properties that are stored in plain text in the VDK Control Service database. 
 
 As part of this tutorial, you will learn how to configure the VDK Control Service to use Hashicorp Vault to store Secrets. This is a two-step process:
 * Configuring AppRoles in a Hashicorp vault and obtaining the required configuration
