@@ -118,7 +118,7 @@ def run(job_input: IJobInput):
     </tr>
     <tr>
       <td>Size limit</td>
-      <td>10-100 KBs per key/value</td>
+      <td>~10 KBs per key/value</td>
       <td>512 bytes per key/value</td>
     </tr>
     <tr>
