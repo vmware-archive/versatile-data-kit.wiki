@@ -26,7 +26,7 @@ Using [the data classification levels](https://dryviq.com/data-classification-le
 
 ### Properties
 
-* **Last processed timestamp**: store the timestamp of the last successful run or ingested time or last ingested collection time or last row id.
+* **Last processed state**: store the timestamp of the last successful run or ingested time or last ingested collection time or last row id.
 * **Query Parameters**: properties are automatically expanded in SQL queries (`select * from {db}.{table}`)
 * **Progress information**: information about the progress of a long-running ETL task, such as the percentage of data processed.
 
