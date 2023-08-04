@@ -119,6 +119,11 @@ def run(job_input: IJobInput):
       <td>Medium or highly sensitive data</td>
     </tr>
     <tr>
+      <td>Use cases</td>
+      <td>state, configuration, status </td>
+      <td>passwords, API keys, tokens, credentials</td>
+    </tr>
+    <tr>
       <td>Size limit</td>
       <td>~10 KBs per key/value</td>
       <td>512 bytes per key/value</td>
