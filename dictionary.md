@@ -18,8 +18,14 @@ When installed `vdk-notebook` plugin provides support for running VDK production
 All Python, SQL files, and requirements.txt, and other files of the Data Job. These are versioned and tracked per job.
 
 ### Data Job Properties 
-Any saved state, configuration, and secrets of a Data Job. Those are tracked per deployment. They can be used across different job executions. In the future, they should also be versioned.<br>
-They can be accessed using [IProperties python interface](https://gitlab.eng.vmware.com/product-analytics/data-pipelines/vdk/-/blob/master/src/vacloud/api/job_input.py#L8) within a data job or CLI vdk properties command.
+Any saved state, configuration, and (low sensitive) secrets of a Data Job. Those are tracked per deployment. They can be used across different job executions. In the future, they should also be versioned.<br>
+They can be accessed using [IProperties python interface](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L11) within a data job or CLI `vdk properties` command.
+
+### Data Job Secrets 
+Used for any sensitive configuration data of a Data Job. Those are tracked per deployment. They can be used across different job executions. 
+
+They can be accessed using [ISecrets python interface](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L36) within a data job or CLI `vdk secrets` command.
+
 
 ### Data Job Deployment 
 Deployment takes both the build/code and the deployment-specific properties, builds and packages them and once a Data Job is deployed, it is ready for immediate execution in the execution environment. It can be scheduled to run periodically.
