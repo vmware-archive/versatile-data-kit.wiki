@@ -1,5 +1,6 @@
 # Versatile Data Kit Terms Dictionary
 
+- [Control Service](#control-service)
 - [Data Job](#data-job)
 - [Data Job Arguments](#data-job-arguments)
 - [Data Job Attempt / Data Job Run](#data-job-attempt---data-job-run)
@@ -11,11 +12,14 @@
 - [Data Job Secrets](#data-job-secrets)
 - [OpId, ExecutionId, AttemptId](#opid--executionid--attemptid)
 - [VDK](#vdk)
-- [VDK Control Service](#vdk-control-service)
 - [VDK DAG](#vdk-dag)
 - [VDK Plugins](#vdk-plugins)
 
 <!-- generated using http://ecotrust-canada.github.io/markdown-toc -->
+
+### Control Service
+
+The Control Service provides all the horizontal components required to configure and run [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on any cloud: the UI, and [REST APIs](http://ac6502b637b6641b9bbb6ca95c2df190-1965366291.us-west-1.elb.amazonaws.com:8092/data-jobs/swagger-ui.html#/) for deployment, execution, properties, and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on the Kubernetes ecosystem for many of its functionalities.
 
 ### Data Job
 Data processing unit that allows data engineers to implement automated pull ingestion (E in ELT) or batch data transformation into Data Warehouse (T in ELT). At the core of it, it is a directory with different scripts and inside of it. 
@@ -80,10 +84,6 @@ VDK is Versatile Data Kit SDK.
 
 It provides common functionality for data ingestion and processing and CLI for managing lifecycle of a Data Job (see [Control Service](#Control-Service)).
  
-### VDK Control Service
-
-The Control Service provides all the horizontal components required to configure and run [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job) on any cloud: the UI, and [REST APIs](http://ac6502b637b6641b9bbb6ca95c2df190-1965366291.us-west-1.elb.amazonaws.com:8092/data-jobs/swagger-ui.html#/) for deployment, execution, properties, and secrets. Also job scheduling, logging, alerting, monitoring etc. It is tightly coupled with Kubernetes and relies on the Kubernetes ecosystem for many of its functionalities.
-
 
 ### VDK DAG
 DAG stands for [directed acyclic graph](https://en.wikipedia.org/wiki/Directed_acyclic_graph). It represents a structure of [Data Jobs](#data-job) with dependencies between them.
