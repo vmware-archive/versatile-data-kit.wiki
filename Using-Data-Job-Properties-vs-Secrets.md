@@ -19,14 +19,14 @@ While both mechanisms can be used somewhat interchangeably there are certain thi
 * Properties are used to store state. They are generally faster to access and modify. If you need to overwrite a value often, sometimes on multiple occasions during the execution of a data job - properties are the way to go. They are not encrypted at rest.
 Using [the data classification levels](https://dryviq.com/data-classification-levels/), storing internal or public data or low-sensitive private is likely appropriate.
 
-* Secretes are used to store sensitive data. Secrets are generally fast to access (somewhat slower than Properties), but slow to modify, as they are encrypted/decrypted during the storage/retrieval process. They are best suited for storing sensitive data - secrets, passwords, credentials, tokens, API keys, etc. They are stored in an encrypted state in a secure storage - for example a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance. Suitable for storing [highly sensitive data](https://dryviq.com/data-classification-levels/)
+* Secrets are used to store sensitive data. Secrets are generally fast to access (somewhat slower than Properties), but slow to modify, as they are encrypted/decrypted during the storage/retrieval process. They are best suited for storing sensitive data - secrets, passwords, credentials, tokens, API keys, etc. They are stored in an encrypted state in a secure storage - for example, a [Hashicorp Vault](https://developer.hashicorp.com/vault/docs?product_intent=vault) instance. Suitable for storing [highly sensitive data](https://dryviq.com/data-classification-levels/)
 
 
 ## Use cases
 
 ### Properties
 
-* **Last processed timestamp**: store the timestamp of the last successful run or ingested time or Last ingested timestamp or row id.
+* **Last processed timestamp**: store the timestamp of the last successful run or ingested time or last ingested collection time or last row id.
 * **Query Parameters**: properties are automatically expanded in SQL queries (`select * from {db}.{table}`)
 * **Progress information**: information about the progress of a long-running ETL task, such as the percentage of data processed.
 
