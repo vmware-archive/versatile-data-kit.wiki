@@ -12,6 +12,7 @@ Examples use cases solved with Versatile Data Kit:
 - [[Ingesting data from S3 into Database]]
 - [[Ingesting local CSV file into Database]]
 - [Incremental ingestion using Job Properties](https://github.com/vmware/versatile-data-kit/blob/main/examples/incremental-ingest-from-db-example/README.md)
+- [[Ingesting data from a authenticated REST API using Job Secrets]]
 
 
 ## Data processing examples 
@@ -37,17 +38,13 @@ Examples use cases solved with Versatile Data Kit:
 
 ## Job development examples 
 - [[Debug Data Job in IDE|example-using-debugger]]
+- [[Using Data Job Properties vs Secrets]]
 
 # Infrastructure operators 
 
 - [Install VDK Control Service with custom SDK](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
-
 - [Data anonymization ingestion plugin](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-and-anonymize-plugin)
-
 - [Supported Python Versions - Control Service Setup](https://github.com/vmware/versatile-data-kit/tree/main/examples/supported-python-versions-example/control-service-setup)
+- [[Configuring Hashicorp Vault Instance for storing Secrets]]
 
 _The source code for the examples can be found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
-
-
-
-
