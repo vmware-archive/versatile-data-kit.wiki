@@ -60,10 +60,10 @@ The short answer is that it all depends on the team's use case. Below, we outlin
 
 ## Simple tables 
 
-You can save smaller (filtered or aggregated) versions of your data lake tables in a data mart. This way your reports will be based on smaller tables, thus improving efficiency and speed. This is a straightforward choice if your tables are unrelated to each other and are frequently used for reporting.  
+You can save smaller (filtered or aggregated) versions of your data lake tables in a data mart. This way your reports will be based on smaller tables, thus improving efficiency and speed. This is a straightforward choice if your tables are unrelated to each other and are frequently used for reporting.  In this case we also parameterize `mart_model_schema_name` to allow us to switch between dev and production easily
 
 ```sql
-CREATE TABLE IF NOT EXISTS mart_model_example.fact_sales(
+CREATE TABLE IF NOT EXISTS {mart_model_schema_name}.fact_sales(
     order_id                  INT       COMMENT 'Primary key; Foreign key to mart_model_example.dim_time',
     product_id                INT       COMMENT 'Foreign key to mart_model_example.dim_product',
     customer_id               STRING    COMMENT 'Foreign key to mart_model_example.dim_customer',
