@@ -86,7 +86,7 @@ AS
         TRIM(LOWER(customer_id)) AS customer_id,
         SUM(CAST(total_sale AS INT)) AS total_sales,
         SUM(CAST(quantity AS INT)) AS total_quantity,
-    FROM history_staging.store_sales_example
+    FROM {raw_data_schema_name}.store_sales_example
     GROUP BY
         CAST(order_id AS INT),
         TRIM(LOWER(customer_id))
