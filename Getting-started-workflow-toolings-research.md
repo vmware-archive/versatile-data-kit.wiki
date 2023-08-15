@@ -90,12 +90,14 @@ Implement a runtime check for configurations, similar to Spring. Alert the user 
 #### Directory Structure
 
 By defining a default directory structure for VDK projects, users can quickly set up and understand projects. For example:
+```
 /configs: For configuration files
+/csv: for csv files 
 /data: For input/output data
-/python: For defining individual python tasks
-/sql: for defining individual SQL tasks 
-
-... 
+/steps/python: For defining individual python tasks
+/steps/sql: for defining individual SQL tasks 
+```
+Maybe something else. This is just illustrative.
 
 #### Naming conventions 
 
