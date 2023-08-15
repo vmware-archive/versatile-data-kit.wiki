@@ -7,7 +7,7 @@ Apache Spring is one of the most popular frameworks for building enterprise Java
 ### Spring Initializr (choose your modules)
 
 
-<img src="https://github.com/vmware/versatile-data-kit/assets/2536458/9d588f92-5f0f-41b5-8abc-348924d76e72" height="300">
+<img src="https://developer.okta.com/assets-jekyll/blog/spring-boot-2-angular-8/start.spring.io-60ec66fffc71c8627858732dda0b0c2faae81b1d236c242fa03853d0e583093c.gif" height="300">
 
 
 
