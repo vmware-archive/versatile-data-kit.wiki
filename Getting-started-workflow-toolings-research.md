@@ -25,13 +25,15 @@ In VDK plugins offer similar modularity in theory.
 
 ### Spring Boot
 
+https://spring.io/guides/gs/spring-boot/
+
 Simplifies the bootstrapping process. It provides conventions for application setup and configurations, reducing the need for boilerplate code. Spring Boot also offers an embedded server so that developers can run the application immediately without external server setup.
 
 In VDK, quickstart-vdk serves the same way in theory.
 
 ### Convention Over Configuration
 
-Spring Boot prioritizes conventions. This reduces the amount of boilerplate and configuration code, streamlining the development process. Adopting a similar strategy can make our tool more user-friendly.
+Spring prioritizes conventions. This reduces the amount of boilerplate and configuration code, streamlining the development process. Adopting a similar strategy can make our tool more user-friendly.
 
 ### Validation and Autocompletion
 
@@ -41,6 +43,17 @@ Integrated development environments (IDEs) like IntelliJ IDEA and Eclipse suppor
 
 Spring allows multiple environment configurations (like 'dev', 'prod'). This enables the same codebase to behave differently based on the environment it's running in
 
+### Simple start in IDE without extra plugins 
+
+Entry point is 
+
+```
+	public static void main(String[] args) {
+		SpringApplication.run(Application.class, args);
+	}
+```
+
+not requiring specific command 
 
 ## Ideas based on Spring 
 
@@ -93,7 +106,16 @@ or other similar conventions. Assume well-known industry conventions and avoid m
 
 If a user doesn’t specify certain configuration parameters, VDK should have sensible defaults that it falls back on
 
+#### Non CLI entry point option 
 
+Already exists in Notebooks but doesn't provide pure python user experience. 
+
+For example that would be better: 
+
+```python
+if __name__ == '__main__':
+   StandaloneDataJobFactory.run()
+```
 
 
 
