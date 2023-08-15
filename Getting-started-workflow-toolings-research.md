@@ -31,7 +31,7 @@ Simplifies the bootstrapping process. It provides conventions for application se
 
 In VDK, quickstart-vdk serves the same way in theory.
 
-###Spring Actuator 
+### Spring Actuator 
 
 Spring Actuator is a sub-project of Spring Boot that provides production-ready features to help monitor and manage application health, metrics, info, and more. One of the more notable features is its set of endpoints to retrieve application operational information - e.g see how the project is configured, what beans are active, metrics about the project, health info.
 
