@@ -8,7 +8,7 @@
     + [Validation and Autocompletion](#validation-and-autocompletion)
     + [Environment Profile Management](#environment-profile-management)
     + [Simple start in IDE without extra plugins](#simple-start-in-ide-without-extra-plugins)
-      - [Extensible](#extensible)
+    + [Extensible](#extensible)
   * [Ideas based on Spring](#ideas-based-on-spring)
     + [Introduce a VDK Initializer](#introduce-a-vdk-initializer)
     + [Guided Workflow](#guided-workflow)
