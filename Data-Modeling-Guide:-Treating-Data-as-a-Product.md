@@ -80,7 +80,7 @@ COMMENT 'UK: order_id, provides sales information per order id'
 If you are frequently writing the same script, it may be useful to save it as a [view](https://www.w3schools.com/sql/sql_view.asp). A view is essentially a virtual table from the result of pre-defined (and stored) SQL script. This SQL script can join multiple tables, filter, aggregate, or perform some other logic on one or more tables. The results from a view are updated each time you open/call the view and the results themselves are not physically stored in the database. Views are typically used when working with smaller tables (less than 1 million records/rows). Otherwise, you might consider materializing the view by storing the result as a table.  
 
 ```sql
-CREATE VIEW IF NOT EXISTS mart_model_example.vw_fact_sales
+CREATE VIEW IF NOT EXISTS {mart_model_schema_name}.vw_fact_sales
 AS
     SELECT CAST(order_id AS INT) AS order_id,
         TRIM(LOWER(customer_id)) AS customer_id,
