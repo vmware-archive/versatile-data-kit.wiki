@@ -63,11 +63,15 @@ not requiring specific command
 
 #### Consistent exception hierarchy
 
+https://docs.spring.io/spring-framework/docs/3.0.0.M4/reference/html/ch11s02.html
+
 Spring provides a consistent exception hierarchy across its modules. For instance, the DataAccessException is used across JDBC, JPA, Hibernate, and other data access technologies. This allows developers to handle exceptions in a consistent manner, regardless of the underlying data access technology.
 
 Spring translates exceptions from various data access technologies (e.g., JDBC, Hibernate, JPA) into a consistent set of exceptions, such as DataAccessException. This allows developers to handle data access exceptions in a consistent manner, regardless of the underlying technology.
 
 #### Centralized Exception Handling
+
+https://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc
 
 Spring MVC has @ControllerAdvice and @ExceptionHandler annotations. With these, developers can handle exceptions globally across controllers or locally within a specific controller, respectively.
 This centralized approach helps in returning standardized error responses and reduces duplicate error-handling code.
