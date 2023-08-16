@@ -1,3 +1,41 @@
+- [Apache Spring](#apache-spring)
+  * [Getting Started Workflow](#getting-started-workflow)
+    + [Spring Initializr (choose your modules)](#spring-initializr--choose-your-modules-)
+- [Modularity:](#modularity-)
+    + [Spring Boot](#spring-boot)
+    + [Spring Actuator](#spring-actuator)
+    + [Convention Over Configuration](#convention-over-configuration)
+    + [Validation and Autocompletion](#validation-and-autocompletion)
+    + [Environment Profile Management](#environment-profile-management)
+    + [Simple start in IDE without extra plugins](#simple-start-in-ide-without-extra-plugins)
+    + [Exception handling](#exception-handling)
+      - [Consistent exception hierarchy](#consistent-exception-hierarchy)
+      - [Centralized Exception Handling](#centralized-exception-handling)
+      - [Extensible](#extensible)
+  * [Ideas based on Spring](#ideas-based-on-spring)
+    + [Introduce a VDK Initializer](#introduce-a-vdk-initializer)
+    + [Guided Workflow](#guided-workflow)
+    + [Config File Alternatives](#config-file-alternatives)
+    + [Config Profiles](#config-profiles)
+    + [Runtime Validation](#runtime-validation)
+    + [Config/Metrics UI like Spring actuator](#config-metrics-ui-like-spring-actuator)
+    + [Conventions idea](#conventions-idea)
+      - [Directory Structure](#directory-structure)
+      - [Naming conventions](#naming-conventions)
+      - [Sensible defaults](#sensible-defaults)
+      - [Non CLI entry point option](#non-cli-entry-point-option)
+- [Python frameworks](#python-frameworks)
+  * [Django:](#django-)
+  * [Flask](#flask)
+  * [Configurations Libraries](#configurations-libraries)
+    + [[python-decouple](https://github.com/HBNetwork/python-decouple)](#-python-decouple--https---githubcom-hbnetwork-python-decouple-)
+    + [[dynaconf](https://github.com/dynaconf/dynaconf)](#-dynaconf--https---githubcom-dynaconf-dynaconf-)
+    + [[Traitlets](https://traitlets.readthedocs.io/en/stable/)](#-traitlets--https---traitletsreadthedocsio-en-stable--)
+    + [[omegaconf](https://github.com/omry/omegaconf)](#-omegaconf--https---githubcom-omry-omegaconf-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Apache Spring 
 
 Apache Spring is one of the most popular frameworks for building enterprise Java applications. The Spring team has invested considerable effort into making the developer experience smooth and efficient. This document will provide a brief walkthrough of the getting started workflow with Spring and highlight lessons that can be adopted for VDK. 
