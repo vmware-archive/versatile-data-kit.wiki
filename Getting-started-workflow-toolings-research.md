@@ -1,7 +1,7 @@
 - [Apache Spring](#apache-spring)
   * [Getting Started Workflow](#getting-started-workflow)
     + [Spring Initializr (choose your modules)](#spring-initializr--choose-your-modules-)
-- [Modularity:](#modularity-)
+    +[Modularity:](#modularity-)
     + [Spring Boot](#spring-boot)
     + [Spring Actuator](#spring-actuator)
     + [Convention Over Configuration](#convention-over-configuration)
@@ -40,7 +40,7 @@ Apache Spring is one of the most popular frameworks for building enterprise Java
 
 The starting point for most Spring projects, Spring Initializr - https://start.spring.io/ - provides a web-based interface for bootstrapping a new Spring application. Users select the desired build tool (Maven/Gradle), language (Java/Kotlin/Groovy), and dependencies/modules (Spring MVC for web apps, Spring Data for data access, Spring Security for authentication, etc.), and Initializr generates a project skeleton for them.
 
-# Modularity: 
+### Modularity: 
 
 <img src="https://github.com/vmware/versatile-data-kit/assets/2536458/ed63bc05-0507-4ed5-9a07-f1f46fed8c9c" height="300">
  
