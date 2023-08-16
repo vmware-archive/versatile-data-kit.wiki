@@ -147,3 +147,33 @@ if __name__ == '__main__':
 
 
 
+# Python frameworks 
+
+## Django: 
+
+Django's settings.py system makes it easy to understand and configure an application. It provides a very structured way of setting up database connections, middleware, installed apps, and many other settings
+
+## Flask
+
+Flask uses an object-based configuration, which means that configuration is loaded via regular Python files
+
+## Configurations Libraries
+
+### [python-decouple](https://github.com/HBNetwork/python-decouple)
+
+ This library allows for separation of the configuration parameters from the code, making it easier to manage. It can pull from environment variables or .ini files, providing type casting and defaults.
+
+
+### [dynaconf](https://github.com/dynaconf/dynaconf)
+
+A configuration management tool for Python applications, supporting formats like TOML, YAML, JSON, and others. It allows for environment-specific settings and layered configurations.
+
+### [Traitlets](https://traitlets.readthedocs.io/en/stable/)
+
+Traitlets is a configuration system for Python applications used in the Jupyter ecosystem.
+
+One of the primary features of Traitlets is that it provides dynamic type checking and offers a mechanism to observe and respond to changes in configuration values. Traitlets-based applications often allow configurations to be defined both via configuration files (typically in Python or JSON format) and via command-line arguments
+
+### [omegaconf](https://github.com/omry/omegaconf)
+
+OmegaConf is a configuration management library for Python that supports structured and hierarchical configurations. It offers features like variable interpolation, merging of multiple configuration sources, and integration with typed data classes
