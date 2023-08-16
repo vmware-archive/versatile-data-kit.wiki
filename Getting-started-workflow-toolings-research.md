@@ -1,7 +1,7 @@
 - [Apache Spring](#apache-spring)
   * [Getting Started Workflow](#getting-started-workflow)
     + [Spring Initializr (choose your modules)](#spring-initializr--choose-your-modules-)
-    +[Modularity:](#modularity-)
+    + [Modularity:](#modularity-)
     + [Spring Boot](#spring-boot)
     + [Spring Actuator](#spring-actuator)
     + [Convention Over Configuration](#convention-over-configuration)
