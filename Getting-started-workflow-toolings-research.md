@@ -59,6 +59,24 @@ Entry point is
 
 not requiring specific command 
 
+### Exception handling 
+
+#### Consistent exception hierarchy
+
+Spring provides a consistent exception hierarchy across its modules. For instance, the DataAccessException is used across JDBC, JPA, Hibernate, and other data access technologies. This allows developers to handle exceptions in a consistent manner, regardless of the underlying data access technology.
+
+Spring translates exceptions from various data access technologies (e.g., JDBC, Hibernate, JPA) into a consistent set of exceptions, such as DataAccessException. This allows developers to handle data access exceptions in a consistent manner, regardless of the underlying technology.
+
+#### Centralized Exception Handling
+
+Spring MVC has @ControllerAdvice and @ExceptionHandler annotations. With these, developers can handle exceptions globally across controllers or locally within a specific controller, respectively.
+This centralized approach helps in returning standardized error responses and reduces duplicate error-handling code.
+
+#### Extensible 
+
+ While Spring provides its own set of exceptions and mechanisms, it also allows developers to define custom exceptions and handlers. This ensures that the framework can be tailored to specific needs.
+
+
 ## Ideas based on Spring 
 
 ### Introduce a VDK Initializer
