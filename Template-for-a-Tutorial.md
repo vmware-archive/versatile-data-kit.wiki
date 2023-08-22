@@ -6,7 +6,7 @@ _To use this template with the formatting press the **Edit** button on the top r
 
 ### [ Edit: Start with a goal - what will people learn (what problem are you solving? How will people benefit from the completion of your tutorial? Short and as straightforward as possible) ]
 
-[ If applicable: Who is your audience? ]
+[ Who is your audience? ]
 
 [ Edit: how much time will it take? to complete your tutorial]
 
