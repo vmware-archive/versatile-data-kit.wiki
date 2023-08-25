@@ -69,7 +69,10 @@ Examples
 - By following naming conventions and annotations, Spring automatically detects and registers beans, and automatically inject them reducing manual wiring.
 - Without configuration, Spring Boot can automatically connect to a database if the right dependencies are in the classpath only.
 - Spring Boot can automatically start an embedded server with some sensible default settings.
-
+- JPA is another good example 
+    - By default, each entity class in JPA corresponds to a table. The table's name is derived from the class name.
+    - Each non-static, non-transient field in an entity class is mapped to a column
+    - By naming methods according to specific patterns, Spring Data JPA can infer the DB query (`findById(String id)`)
 
 ### Validation and Autocompletion
 
