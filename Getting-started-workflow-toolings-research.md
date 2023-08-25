@@ -66,6 +66,12 @@ Spring Actuator is a sub-project of Spring Boot that provides production-ready f
 Spring prioritizes conventions. This reduces the amount of boilerplate and configuration code, streamlining the development process. Adopting a similar strategy can make our tool more user-friendly.
 
 Examples
+- Configuration conventions: 
+    - By default, Spring looks for properties in files named application.properties or application.yml.
+    - Profile follows the convention of application-{profile}.properties.
+    - Spring follows convention of accepting properties from various sources like system properties, environment variables, command-line arguments, and property files. It resolves them in a specific order, allowing overrides
+    - Spring Boot, specifically, provides conventions for configuring a data source by simply defining properties like spring.datasource.url, spring.datasource.username, etc., without needing any additional configuration class . As long library is in the classpath, things just work.
+
 - By following naming conventions and annotations, Spring automatically detects and registers beans, and automatically inject them reducing manual wiring.
 - Without configuration, Spring Boot can automatically connect to a database if the right dependencies are in the classpath only.
 - Spring Boot can automatically start an embedded server with some sensible default settings.
