@@ -1,1 +1,1 @@
-Roadmap page is temporarily empty as we are building next iteration of roadmap. When the content is ready,  we will update it.
+Roadmap is now housed in [Github Project VDK Roadmap](https://github.com/orgs/vmware/projects/36)
