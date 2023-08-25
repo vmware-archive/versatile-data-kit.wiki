@@ -65,6 +65,12 @@ Spring Actuator is a sub-project of Spring Boot that provides production-ready f
 
 Spring prioritizes conventions. This reduces the amount of boilerplate and configuration code, streamlining the development process. Adopting a similar strategy can make our tool more user-friendly.
 
+Examples
+- By following naming conventions and annotations, Spring automatically detects and registers beans, and automatically inject them reducing manual wiring.
+- Without configuration, Spring Boot can automatically connect to a database if the right dependencies are in the classpath only.
+- Spring Boot can automatically start an embedded server with some sensible default settings.
+
+
 ### Validation and Autocompletion
 
 Integrated development environments (IDEs) like IntelliJ IDEA and Eclipse support validation and autocompletion for Spring configurations.
