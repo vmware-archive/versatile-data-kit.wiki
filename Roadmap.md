@@ -1,1 +1,1 @@
-Roadmap is now housed in [Github Project VDK Roadmap](https://github.com/orgs/vmware/projects/36)
+Roadmap is now in [Github Project VDK Roadmap](https://github.com/orgs/vmware/projects/36)
