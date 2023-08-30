@@ -5,6 +5,9 @@ Those solutions are going beyond the scope of single initiative.
 And only some of them would be implemented in this initiative. 
 But the goal is to gather as many ideas as possible and later they can be prioritized and scoped better. 
 
+Pre-requisite reading. To make sense of the page please read 
+- [The motivation and goals in the VEP](https://github.com/vmware/versatile-data-kit/tree/main/specs/vep-2420-getting-started-with-my-data)
+- Optionally, the [workflow toolings research](https://github.com/vmware/versatile-data-kit/wiki/Getting-started-workflow-toolings-research)
  
 # 1 Easily finding out which properties need to be set for a given task. 
 
