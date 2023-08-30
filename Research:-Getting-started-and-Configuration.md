@@ -61,7 +61,7 @@ config=MainConfig(db_default_type=SnowflaeConfig(acocunt="xxx", ...))
 And you can have `config.staging.vdk.py` with differnet configuration for staigng 
 
 It would have special separate extension still `.py` but also requiring `.vdk.py` to separate it. 
-To make sure this classes are to used outside of a configuration file we can can make checks in the constructor for that. Or we can override __import__ function (or extend sys.meta_path with new loader) to introduce custom behaviors when certain modules or classes are imported (edited). 
+To make sure this classes are not used outside of a configuration file we can can make checks in the constructor. Or we can override __import__ function (or extend sys.meta_path with new loader) to introduce custom behaviors when certain modules or classes are imported (edited). 
 
 - [CLI] vdk run --config-file config.staging.vdk.py 
 - [Notebook] We can add VDK Config Cell . But this config cells would need to be obfuscated (e.g if config option is marked as sensitive). This could be achieved using IPython cell magic  (e.g user enters as password below 1234 and on save it's obfuscated)
