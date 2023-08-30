@@ -37,9 +37,9 @@ This would allow searching all relevant and related properties easier. Grouping 
 
 Consider switching from .ini to Python files for configuration.
 Then you can have Autocompletion, type checking, syntax highlighting, tooltips when you hover and so on, better depreciation of properties 
+There are some tools like Flask and Jupyter that already use python files as configuration so there's tooling around that that can be reused.
 
-
-If you can declare configuration values in python like (could be auto-generated from vdk configuration builder)
+If you can declare configuration values in python like (this below could be auto-generated from vdk configuration builder)
 ```
 @dataclass
 class SnowflakeConfig(DBConfig):
