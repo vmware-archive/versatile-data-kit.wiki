@@ -1,8 +1,16 @@
 # Next meeting 30th of August 16:00 CET
 
+**Community meetings are held to keep all people interested in the project up to date.**<br>
+**Meetings are recorded and available to the public.**<br>
+**Please don't hesitate to start a conversation**<br>
+
+Invitation to have your camera on.<br>
+
+
 ### Agenda
 _quick intro of VDK and the team and people who have been working / using VDK_
-1. Productionizing Jupyter Notebooks
+1. Release
+2. Productionizing Jupyter Notebooks
 
 Next meeting 27th of September 16:00 CET
 Support us by ⭐
