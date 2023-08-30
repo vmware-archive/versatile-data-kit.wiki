@@ -80,7 +80,7 @@ Create a new plugin, named vdk-traitlets,  to facilitate this (TODO: Evaluate al
 
 ### Runtime Validation: 
 
-Failing at time of user sometimes it is too late. 
+Failing at time of use may be too late. Better to fail as soon as the value is set by user.
 Enhance the [add()](https://github.com/vmware/versatile-data-kit/blob/e3442ce7e6e6e5a75dd66cb9eb0889a134211e78/projects/vdk-core/src/vdk/internal/core/config.py#L156) method to include a validator function to validate configurations at runtime.
 
 ```
