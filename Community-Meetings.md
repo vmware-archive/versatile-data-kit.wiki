@@ -8,9 +8,8 @@ Invitation to have your camera on.<br>
 
 
 ### Agenda
-_quick intro of VDK and the team and people who have been working / using VDK_
-1. Release
-2. Productionizing Jupyter Notebooks
+1. Release (Antoni)
+2. Productionizing Jupyter Notebooks (Duygu + Antoni)
 
 Next meeting 27th of September 16:00 CET
 Support us by ⭐
