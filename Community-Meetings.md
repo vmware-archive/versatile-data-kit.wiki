@@ -11,7 +11,7 @@ Invitation to have your camera on.<br>
 1. Release (Antoni)
 2. Productionizing Jupyter Notebooks (Duygu + Antoni)
 
-Next meeting 27th of September 16:00 CET
+Next meeting 27th of September 16:00 CET<br>
 Support us by ⭐
 
 # 26th of July 16:00 CET - [Using VDK and Huggingface to train LLMs](https://www.linkedin.com/events/7081931980040224768/comments/)
