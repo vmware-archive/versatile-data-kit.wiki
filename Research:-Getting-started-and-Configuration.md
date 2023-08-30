@@ -94,7 +94,7 @@ Provide templates with pre-filled configurations for common tasks, so users can 
 
 See below in section 2 for the workflow
 
-# 2 Easily finding out which SDK methods need to be set for a given task
+# 2 Easily finding out which SDK functionalities and methods as needed for a given task
 
 ### Guided workflow / Wizard Assistant
 
