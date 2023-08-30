@@ -12,7 +12,7 @@ But the goal is to gather as many ideas as possible and later they can be priori
 
 Utilize the existing [configuration builder](https://github.com/vmware/versatile-data-kit/blob/e3442ce7e6e6e5a75dd66cb9eb0889a134211e78/projects/vdk-core/src/vdk/internal/core/config.py#L137) collected metadata to automatically
 - [CLI]  generate a UI in markdown or [streamlit](https://streamlit.io)
-- [Notebook] Automatically populate Jupyter Notebook User settings page (section for VDK)
+- [Notebook] Automatically populate [Jupyter Notebook User settings](https://jupyterlab.readthedocs.io/en/stable/user/directories.html#jupyterlab-user-settings-directory) page (section for VDK)
 
 
 ### Configuration Grouping
@@ -244,6 +244,10 @@ TODO: evaluate also leveraging libraries like
 Provide user ability to auto-generate code snippets based on keywords or some other way 
 
 More advanced - Auto-generate code snippets based on the user's activity in the IDE to accelerate development.
+
+### Documentation (API Reference)
+Provide standard API Reference documentation that user are used to . 
+We could generate it using [Sphinx](https://www.sphinx-doc.org/en/master/) or similar tool
 
 # 3. Production-Ready Jobs
 
