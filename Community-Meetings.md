@@ -14,7 +14,7 @@ Invitation to have your camera on.<br>
 Next meeting 27th of September 16:00 CET<br>
 Support us by ⭐
 
-## 26th of July [Using VDK and Huggingface to train LLMs](https://www.linkedin.com/events/7081931980040224768/comments/)
+## [Using VDK and Huggingface to train LLMs](https://www.linkedin.com/events/7081931980040224768/comments/)
 
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
