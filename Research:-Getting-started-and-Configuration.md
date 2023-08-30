@@ -253,11 +253,26 @@ We could generate it using [Sphinx](https://www.sphinx-doc.org/en/master/) or si
 
 ### Store config.ini in CS Properties/Secrets 
 
-Store configuration in a centralized configuration system rather than in config.ini in the source code. Leverage VDK Control Service's Properties API and Secrets API for this.
+Currently, config.ini is stored in source control, making it difficult to maintain confidential or sensitive information securely.
+
+We can transition to a more secure and centralized configuration by leveraging the VDK Control Service's Properties and Secrets API
+to keep vdk configuration. 
+
+To make the change smooth and ensure the user experience is preserved, the new workflow will allow users to still use config.ini for configuration. However, instead of committing this file to source control, we'll parse it and securely upload its contents to VDK Control Service.
+
 
 Workflow: 
 
-When the user do `vdk deploy -p <directory> --env prod` it will read the configuration from config.ini (or config.vdk.py) and ingest of uploading the information to source control it would be stored in Secrets or properties in a special part separated for that.
+1. user do `vdk deploy -p <directory> --env prod`
+2. VDK will read the configuration from config.ini (or config.vdk.py) or config.prod.ini
+3. Instead of uploading the information to source control it would be stored in Secrets or properties in a special part separated for that.
+ 
+What if a user wants to keep config.ini in their own source control? 
+They can still do that. It's possible to provide vdk obsfusate-config command to obfuscate only sensitive values. 
+
+New Commands that may be introduced
+- vdk generate-config: To generate a new config.ini.
+- vdk upload-config: To upload the parsed configuration to the centralized system.
 
 
 # 4. Environment Variables
