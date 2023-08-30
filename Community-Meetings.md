@@ -1,10 +1,10 @@
 # Next meeting 30th of August 16:00 CET
 
-Thank You! 
+### Agenda
+_quick intro of VDK and the team and people who have been working / using VDK_
+1. Productionizing Jupyter Notebooks
 
-Youtube - Versatile Data Kit<br>
-Slack - CNCF
-
+Next meeting 27th of September 16:00 CET
 Support us by ⭐
 
 # 26th of July 16:00 CET - [Using VDK and Huggingface to train LLMs](https://www.linkedin.com/events/7081931980040224768/comments/)
