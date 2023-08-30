@@ -290,7 +290,8 @@ Search all environment variables mentioned and replaced them with config.ini
 
 ### Provide machine level Global Settings: 
 
-Problem with using config.ini is that it is per data job : 
+Problem with using config.ini is that it is per data job. And users have many jobs that really have common configuration (e.g database settings) 
+
 - [CLI] We should introduce more global settings using ~/.vdk/config file  
 - [Notebook] Use Jupyter Settnings
 
