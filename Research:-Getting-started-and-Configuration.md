@@ -26,6 +26,9 @@ Grouping: The add() method signature can be modified as follows:
 add(key: ConfigKey, default_value: ConfigValue, ..., group_id: str = None)
 ```
 
+Groups can be anything E.g all Postgres settings would in one group, Redshift in another, DAG plugin in yet another and so on. 
+This would allow searching all relevant and related properties easier. Grouping can also be used to a wizard type of workflow (see below)
+
 - [CLI] vdk config --group postgres 
 - [Notebook] show in Settings in Group Postgres ? 
 
