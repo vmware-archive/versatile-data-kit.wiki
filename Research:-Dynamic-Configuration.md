@@ -7,6 +7,18 @@ The below research focuses on enabling users to do the same thing.
 Let's consider reusing Properties and Secrets API that already exists in the control service to enable the same thing
 This would simplify architecture as we will not be adding new components but reusing existing ones 
 
+## Requirements 
+
+Definition: 
+- User properties: arbitrary key/value pairs user can set , the value could be complex structure (with limited size 1KB) , user use them to keep state (last process time) or secrets (API keys)
+- System configuration: Specific and documented configuration operations by Versatile Data Kit SDK. They control different aspects of the SDK 
+
+
+1. User should be able to user Properties and Secretes API to set arbitrary key/value pairs , the value could be complex structure (with limited size 1KB) 
+2. User should be able to set properties per team if they have permissions for that team 
+3. Administrators should be able to 
+
+
 To support both user settings and system settings, there are several approaches we can consider.
 
 
