@@ -281,6 +281,8 @@ New Commands that may be introduced
 - vdk upload-config: To upload the parsed configuration to the centralized system.
 
 
+For this to happen we need to have Dynamic configuration - See research here for more : https://github.com/vmware/versatile-data-kit/wiki/Research:-Dynamic-Configuration
+
 # 4. Environment Variables
  
 ### Fix Documentation
