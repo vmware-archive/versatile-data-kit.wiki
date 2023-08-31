@@ -12,11 +12,23 @@ This would simplify architecture as we will not be adding new components but reu
 Definition: 
 - User properties: arbitrary key/value pairs user can set , the value could be complex structure (with limited size 1KB) , user use them to keep state (last process time) or secrets (API keys)
 - System configuration: Specific and documented configuration operations by Versatile Data Kit SDK. They control different aspects of the SDK 
+- Data Job - deployable software piece 
+- Team - a way to group jobs - multiple jobs can belong to the same team. A team could be analogous to LDAP Group.
 
 
 1. User should be able to user Properties and Secretes API to set arbitrary key/value pairs , the value could be complex structure (with limited size 1KB) 
-2. User should be able to set properties per team if they have permissions for that team 
-3. Administrators should be able to 
+2. User should be able to set properties per team or system configuration if they have permissions for that team 
+3. Administrators should be able to set system configuration  
+4. Administrators should be able to set system configuration per team 
+5. Administrators should be able to set system configuration globally for all teams (and hence all data jobs)
+6. Admins should have the option to lock specific system configurations so that they cannot be modified by users or simply any administration set setting has a higher precedence.
+7. Changes to properties and configurations should take effect in real-time or near real-time without requiring a system restart or redeployment.
+
+
+Other requirements that are not required for this research/design (so would likely not happen):  
+* Changes to user properties and system configurations should be versioned for auditing and rollback purposes.
+* Users and administrators should be able to review the history of changes to configurations.
+* Values set for system configurations should be subject to validation constraints, as defined by the SDK or system administrators.
 
 
 To support both user settings and system settings, there are several approaches we can consider.
