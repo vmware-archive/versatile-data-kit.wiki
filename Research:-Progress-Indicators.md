@@ -1,3 +1,6 @@
+# Overview 
+
+## Different types of Journeys
 There are 4 ways to develop and run jobs. 
 
 1. Using CLI command vdk run job-name locally . Logs are local.
@@ -5,17 +8,13 @@ There are 4 ways to develop and run jobs.
 3. Notebook cell by cell development and execution. Logs would go to notebook cells
 4. Using the Notebook Run Job Button to run the full job . Logs would go to file. and notebook cells?
 
-# User Journeys
-
-## The standard logging cases
+## Hierarchy of operations
 
 There is a hierarchy of how operations are executed. 
 
-The data job is the root process
-
-Each data job run initialization, runs steps, and finalization 
-
-The steps are where the user code is being run so they are the most relevant.
+* The data job is the root process
+* Each data job run initialization, runs steps, and finalization 
+* The steps are where the user code is being run so they are the most relevant.
 
 Each step may do different things : 
  - Execute queries 
@@ -33,6 +32,11 @@ Starting data job X
    Starting step X.y 
       Executing query select * from ... 
 ```
+
+
+# User Journeys
+
+## The standard logging cases
 
 ### 1. Using CLI Command (`vdk run job-name` locally)
 
