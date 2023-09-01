@@ -15,15 +15,12 @@ There is a hierarchy of how operations are executed.
 * The data job is the root process
 * Each data job run initialization, runs steps, and finalization 
 * The steps are where the user code is being run so they are the most relevant.
-
-Each step may do different things : 
- - Execute queries 
- - Execute templates (other jobs encapsulated behind a method) 
- - Send data for ingestion 
- - Use other methods of JobInput provided by VDK
- - Arbitrary python code unrelated to VDK 
-
-Those can be considered sub-steps lower granuarly. 
+* Each step may do different things : 
+  * Execute queries 
+  * Execute templates (other jobs encapsulated behind a method) 
+  * Send data for ingestion 
+  * Use other methods of JobInput provided by VDK
+  * Arbitrary python code unrelated to VDK 
 
 Each can take some time and user should have a visibility. 
 
