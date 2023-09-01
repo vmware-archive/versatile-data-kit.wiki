@@ -75,12 +75,16 @@ Starting data job X
 #### Success Case:
 
 1. User executes a cell.
-2. Immediate success status appears on cell execution.
+2. Cell is considered a VDK Step. So it's natural progress indicator for step. 
+3. Lower level details (sub-step) may need to be outputted in the logs. If possible this should be similar to the CLI case. 
+4. Immediate success status appears on cell execution as soon as the cell finishes. If everything is successful nothing really should be written on stderr (might be configurable as user should have an option to see detailed logs)
+5. stdout is reserve for output (e.g data frame) and must never be used for logging.
 
 #### Error Case:
 
 1. User executes a cell.
-2. Cell fails and shows the root cause error message.
+2. Cell fails
+3. The root cause error message is displayed near the top of cell 
 3. Provides a link to detailed file logs or a collapsible section for the same.
 
 ---
