@@ -11,8 +11,10 @@ There are 4 ways to develop and run jobs.
 
 There is a hierarchy of how operations are executed. 
 
-The data job is the root process 
-Each data job run initialization, runs steps, and finalizaiton 
+The data job is the root process
+
+Each data job run initialization, runs steps, and finalization 
+
 The steps are where the user code is being run so they are the most relevant.
 
 Each step may do different things : 
