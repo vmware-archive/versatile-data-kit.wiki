@@ -9,12 +9,35 @@ There are 4 ways to develop and run jobs.
 
 ## The standard logging cases
 
+There is a hierarchy of how operations are executed. 
+
+The data job is the root process 
+Each data job run initialization, runs steps, and finalizaiton 
+The steps are where the user code is being run so they are the most relevant.
+
+Each step may do different things : 
+ - Execute queries 
+ - Execute templates (other jobs encapsulated behind a method) 
+ - Send data for ingestion 
+ - Use other methods of JobInput provided by VDK
+ - Arbitrary python code unrelated to VDK 
+
+Those can be considered sub-steps lower granuarly. 
+
+Each can take some time and user should have a visibility. 
+
+```
+Starting data job X 
+   Starting step X.y 
+      Executing query select * from ... 
+```
+
 ### 1. Using CLI Command (`vdk run job-name` locally)
 
 #### Success Case:
 
 1. User runs `vdk run job-name`.
-2. Terminal shows real-time status: "Running step 01", "Executing query XYZ", etc. The previous status is replaced inline.
+2. Terminal shows real-time status: "Running step 01", "Executing query XYZ", etc. The previous status is replaced inline. Longer log lines (e.g long SQL) should be truncated (full logs still available in file)
 3. Once completed, the terminal outputs "Job succeeded."
 4. Terminal provides a file path to detailed logs.
 
