@@ -136,6 +136,9 @@ This sometimes can take time (if there is a lot of data being sent) and may appe
 
 ### Other Long-running Operations like DAG Jobs
 
+Or SQL queries. 
+They are partially covered in the main scenarios
+
 #### Success Case:
 
 1. User runs a DAG job.
