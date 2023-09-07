@@ -26,20 +26,27 @@ class ProgressTracker:
         self._strategy = strategy
         self._lock = Lock()
 
-    def start(self, step_name: str):
+    def start(self):
         with self._lock:
             self._steps[step_name] = "started"
         self._strategy.start(step_name)
 
-    def end(self, step_name: str):
+
+    def end(self):
         with self._lock:
             self._steps[step_name] = "ended"
         self._strategy.end(step_name)
 
+    def __enter__(self):
+        self.start()
+
+    def __exit__(self):
+        self.end()
+
     def update_progress(self, iterations: int):
         self._strategy.update_progress(iterations)
 
-    def new_tracker(self, title: str, total_iterations: int, strategy: ProgressStrategy):
+    def new_tracker(self, title: str, total_iterations: int, strategy: ProgressStrategy) -> ProgressTracker:
         with self._lock:
             child = ProgressTracker(title, self, total_iterations, strategy)
             self._children.append(child)
@@ -48,6 +55,9 @@ class ProgressTracker:
     def track_progress(self, key: str, value: float):
         with self._lock:
             self._metrics.update({key: value})
+
+    def update_progress(self, iterations: int):
+       self._strategy.update(iterations)
 
     def update_total_iterations(self, new_total: int):
         with self._lock:
@@ -68,7 +78,7 @@ class ProgressStrategy(ABC):
         pass
     
     @abstractmethod
-    def update_progress(self, iterations: int):
+    def update (self, iterations: int):
         pass
 ```
 
@@ -99,18 +109,13 @@ class TqdmProgressStrategy(ProgressStrategy):
     def end(self, step_name: str):
         print(f"Ended: {step_name}")
 
-    def update_progress(self, iterations: int):
+    def update(self, iterations: int):
         self._progress.update(iterations)
  
 if __name__ == "__main__":
-    # Initialize a TqdmProgressStrategy
-    tqdm_strategy = TqdmProgressStrategy(100)
-    
-    # Initialize the tracker
-    tracker = ProgressTracker("Main Task", None, 100, tqdm_strategy)
-    
-    # Start a step and update progress
-    tracker.start("Step 1")
-    tracker.update_progress(20)
-    tracker.end("Step 1")
+    with ProgressTracker("Main Task", None, 100, TqdmProgressStrategy(100)) as tracker:
+        tracker.update(50)
+        with ProgressTracker("Main Task", None, 10, TqdmProgressStrategy(100)) as step_tracker: 
+             step_tracker.update(10)
+        tracker.update(50)
 ```
