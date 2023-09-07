@@ -54,6 +54,10 @@ class ProgressTracker:
     def track_progress(self, key: str, value: float):
         self._metrics[key] = value
 
+    def get_metrics(self):
+        return self._metrics.copy()
+
+
  
 ```
 
