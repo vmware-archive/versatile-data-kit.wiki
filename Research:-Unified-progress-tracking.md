@@ -41,6 +41,8 @@ class ProgressTracker:
     def update_progress(self, iterations: int):
         self._strategy.update (iterations)
         if self._parent:
+            # if the child tracker is in separate thread , this may
+            # may be multi-thread call but we can assume strategy.update is thread safe. the other won't matter
             self._parent.update_progress(iterations)
 
     def new_tracker(self, title: str, total_iterations: int) -> ProgressTracker:
