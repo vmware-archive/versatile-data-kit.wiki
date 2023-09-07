@@ -88,9 +88,7 @@ For example:
 
 ```
 from tqdm import tqdm
-from threading import Lock
 
-# Implement TqdmProgressStrategy
 class TqdmProgressStrategy(ProgressStrategy):
     def __init__(self, total_iterations):
         self._progress = tqdm(total=total_iterations)
@@ -103,36 +101,7 @@ class TqdmProgressStrategy(ProgressStrategy):
 
     def update_progress(self, iterations: int):
         self._progress.update(iterations)
-
-# Implement NotebookProgressStrategy
-class NotebookProgressStrategy(ProgressStrategy):
-    def start(self, step_name: str):
-        # Jupyter Notebook specific progress start logic
-        pass
-
-    def end(self, step_name: str):
-        # Jupyter Notebook specific progress end logic
-        pass
-    
-    def update_progress(self, iterations: int):
-        # Jupyter Notebook specific progress update logic
-        pass
-
-# Implement CloudLoggingProgressStrategy
-class CloudLoggingProgressStrategy(ProgressStrategy):
-    def start(self, step_name: str):
-        # Cloud specific logging for start
-        pass
-
-    def end(self, step_name: str):
-        # Cloud specific logging for end
-        pass
-    
-    def update_progress(self, iterations: int):
-        # Cloud specific logging for progress update
-        pass
-
-# Example usage
+ 
 if __name__ == "__main__":
     # Initialize a TqdmProgressStrategy
     tqdm_strategy = TqdmProgressStrategy(100)
