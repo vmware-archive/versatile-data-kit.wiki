@@ -55,3 +55,15 @@ class ProgressTracker:
             self._total_iterations = new_total
 
 ```
+
+now we can implement strategies for terminal (tqdm) , notebook, cloud : 
+
+```
+class TqdmProgressStrategy(ProgressStrategy):
+
+class NotebookProgressStrategy(ProgressStrategy):
+    pass
+
+class CloudLoggingProgressStrategy(ProgressStrategy):
+    pass
+```
