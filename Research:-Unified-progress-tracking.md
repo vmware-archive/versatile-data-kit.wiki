@@ -22,20 +22,15 @@ class ProgressTracker:
         self._children: List['ProgressTracker'] = []
         self._metrics: Dict[str, float] = {}
         self._total_iterations = total_iterations
-        self._steps = {}
         self._strategy = strategy
         self._lock = Lock()
 
     def start(self):
-        with self._lock:
-            self._steps[step_name] = "started"
         self._strategy.start(step_name)
 
 
-    def end(self):
-        with self._lock:
-            self._steps[step_name] = "ended"
-        self._strategy.end(step_name)
+    def end(self):       
+       self._strategy.end(step_name)
 
     def __enter__(self):
         self.start()
@@ -44,26 +39,24 @@ class ProgressTracker:
         self.end()
 
     def update_progress(self, iterations: int):
-        self._strategy.update_progress(iterations)
+        self._strategy.update (iterations)
 
-    def new_tracker(self, title: str, total_iterations: int, strategy: ProgressStrategy) -> ProgressTracker:
+    def new_tracker(self, title: str, total_iterations: int) -> ProgressTracker:
         with self._lock:
-            child = ProgressTracker(title, self, total_iterations, strategy)
+            child = ProgressTracker(title, self, total_iterations, self._strategy)
             self._children.append(child)
         return child
 
     def track_progress(self, key: str, value: float):
         with self._lock:
             self._metrics.update({key: value})
-
-    def update_progress(self, iterations: int):
-       self._strategy.update(iterations)
-
+ 
     def update_total_iterations(self, new_total: int):
         with self._lock:
             self._total_iterations = new_total
 
 ```
+
 ```
 from abc import ABC, abstractmethod
 
