@@ -52,8 +52,8 @@ class ProgressTracker:
         return child
 
     def track_progress(self, key: str, value: float):
-        self._metrics.update({key: value})
- 
+        self._metrics[key] = value
+
  
 ```
 
