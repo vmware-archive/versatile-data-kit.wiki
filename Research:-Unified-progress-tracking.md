@@ -26,11 +26,11 @@ class ProgressTracker:
         self._lock = Lock()
 
     def start(self):
-        self._strategy.start(step_name)
+        self._strategy.start()
 
 
     def end(self):       
-       self._strategy.end(step_name)
+       self._strategy.end()
 
     def __enter__(self):
         self.start()
