@@ -16,21 +16,20 @@ from threading import Lock
 from typing import List, Dict
 
 class ProgressTracker:
-    def __init__(self, title: str, parent: 'ProgressTracker', total_iterations: int, strategy: ProgressStrategy):
+    def __init__(self, title: str, parent: 'ProgressTracker', strategy: ProgressStrategy, total_iterations: int = 0):
         self._title = title
         self._parent = parent
         self._children: List['ProgressTracker'] = []
         self._metrics: Dict[str, float] = {}
         self._total_iterations = total_iterations
         self._strategy = strategy
-        self._lock = Lock()
 
     def start(self):
         self._strategy.start()
 
 
     def end(self):       
-       self._strategy.end()
+        self._strategy.end()
 
     def __enter__(self):
         self.start()
@@ -40,21 +39,19 @@ class ProgressTracker:
 
     def update_progress(self, iterations: int):
         self._strategy.update (iterations)
+        if self._parent:
+            self._parent.update_progress(iterations)
 
     def new_tracker(self, title: str, total_iterations: int) -> ProgressTracker:
-        with self._lock:
-            child = ProgressTracker(title, self, total_iterations, self._strategy)
-            self._children.append(child)
+        child = ProgressTracker(title, self, total_iterations, self._strategy)
+        self._children.append(child)
+        self._total_iterations += total_iterations
         return child
 
     def track_progress(self, key: str, value: float):
-        with self._lock:
-            self._metrics.update({key: value})
+        self._metrics.update({key: value})
  
-    def update_total_iterations(self, new_total: int):
-        with self._lock:
-            self._total_iterations = new_total
-
+ 
 ```
 
 ```
