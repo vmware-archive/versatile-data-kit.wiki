@@ -3,8 +3,8 @@ We have the following requirements for creating a unified abstraction for tracki
 
 * The abstraction should support multi step operations. Different steps are started and ended multiple times . 
 * The abstraction should support hierarchical operations. A Step can start a another long running operation (e.g a DAG sub-jobs)
-* The abstraction should support operations running concurrently. For example multiple sub-jobs started in a DAG can run concurrently. 
-* The abstraction should support operations running in background threads. When you send data for ingestion, that data is processed in background while the job continue with other operations 
+* The abstraction should support operations running concurrently (that is multiple tasks are started and keep progressing concurrently - in the same thread). For example, multiple sub-jobs started in a DAG can run concurrently (this is not multiple threads)
+* The abstraction should support operations running in background threads. When you send data for ingestion, that data is processed in background while the job continue with other operations. 
 * The abstraction should allow for the total to change. E.g when we are ingesting data the total number of objects being ingested is changed as user adds new and new ones. 
 * Performance overhead should be minimal as this may be called millions of times (e.g for each ingested row in a payload)
 * (Optional) The abstraction can be extended to send metrics to file or to API service  about the state of operations running by the framework. 
