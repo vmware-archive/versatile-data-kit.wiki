@@ -63,11 +63,11 @@ from abc import ABC, abstractmethod
 class ProgressStrategy(ABC):
     
     @abstractmethod
-    def start(self, step_name: str):
+    def start(self):
         pass
 
     @abstractmethod
-    def end(self, step_name: str):
+    def end(self):
         pass
     
     @abstractmethod
@@ -96,11 +96,11 @@ class TqdmProgressStrategy(ProgressStrategy):
     def __init__(self, total_iterations):
         self._progress = tqdm(total=total_iterations)
         
-    def start(self, step_name: str):
-        print(f"Starting: {step_name}")
+    def start(self):
+        pass 
 
     def end(self, step_name: str):
-        print(f"Ended: {step_name}")
+        self._progress.close() 
 
     def update(self, iterations: int):
         self._progress.update(iterations)
