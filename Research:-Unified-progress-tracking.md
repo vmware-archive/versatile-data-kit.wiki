@@ -55,6 +55,23 @@ class ProgressTracker:
             self._total_iterations = new_total
 
 ```
+```
+from abc import ABC, abstractmethod
+
+class ProgressStrategy(ABC):
+    
+    @abstractmethod
+    def start(self, step_name: str):
+        pass
+
+    @abstractmethod
+    def end(self, step_name: str):
+        pass
+    
+    @abstractmethod
+    def update_progress(self, iterations: int):
+        pass
+```
 
 now we can implement strategies for terminal (tqdm) , notebook, cloud : 
 
