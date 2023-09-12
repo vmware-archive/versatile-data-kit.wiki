@@ -1,4 +1,4 @@
-# Next meeting 30th of August 16:00 CET
+# Next meeting 27th of September 16:00 CET
 
 **Community meetings are held to keep all people interested in the project up to date.**<br>
 **Meetings are recorded and available to the public.**<br>
@@ -6,6 +6,14 @@
 
 Invitation to have your camera on.<br>
 
+### Agenda
+1. Release (Antoni)
+
+Next meeting TBD<br>
+Support us by ⭐
+
+
+## [Productionizing Jupyter Notebooks - recording](https://youtu.be/U6M6UzsoiqY?si=rjFB6aGFH8lOCsuy)
 
 ### Agenda
 1. Release (Antoni)
@@ -14,7 +22,7 @@ Invitation to have your camera on.<br>
 Next meeting 27th of September 16:00 CET<br>
 Support us by ⭐
 
-## [Using VDK and Huggingface to train LLMs](https://www.linkedin.com/events/7081931980040224768/comments/)
+## [Using VDK and Huggingface to train LLMs - recording](https://www.linkedin.com/events/7081931980040224768/comments/)
 
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
