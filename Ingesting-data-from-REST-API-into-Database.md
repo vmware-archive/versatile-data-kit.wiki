@@ -36,6 +36,17 @@ To see all possible configuration options, use the command `vdk config-help`
 
 ## Data Job
 
+### Creating a Data Job
+To create a new data job use command: 
+`vdk create -n ingest-from-rest-api-example-job -t my-team`
+This will create a data job locally. See `vdk create --help` for details on what each argument does.
+
+You will see that the Data Job was created with some sample files with instructions. Feel free to browse the sample files to learn more.
+
+### To reuse the existing Data Job
+
+Find the [example in our repository](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-from-rest-api-example). 
+
 The structure of our Data Job is as follows:
 
 ```
