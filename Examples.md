@@ -30,6 +30,11 @@ Examples use cases solved with Versatile Data Kit:
 - [Workflow of Data Jobs using Airflow](https://github.com/vmware/versatile-data-kit/tree/main/examples/airflow-example)
 <!-- - Troubleshoot Data Job bugs with data and code lineage (not ready - todo)-->
 
+## Job Operations
+
+- [Installation and Getting Started with Operations UI](https://youtu.be/DLRGCCGUp0U?t=111)
+- [VDK Operations User Interface Walkthrough](https://www.youtube.com/watch?v=9BkAOSvXuUg)
+
 ## Scenarios 
 
 - [Ingest, process, and publish using VDK & Streamlit Vincent Van Gogh's paintings](https://github.com/vmware/versatile-data-kit/tree/main/examples/online-exhibition)
