@@ -45,7 +45,10 @@ Examples use cases solved with Versatile Data Kit:
 - [[Debug Data Job in IDE|example-using-debugger]]
 - [[Using Data Job Properties vs Secrets]]
 
-# Infrastructure operators 
+## Jupyter tutorials
+- [[Deploy Data Job through the Jupyter UI]]
+
+## Infrastructure operators 
 
 - [Install VDK Control Service with custom SDK](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
 - [Data anonymization ingestion plugin](https://github.com/vmware/versatile-data-kit/tree/main/examples/ingest-and-anonymize-plugin)
