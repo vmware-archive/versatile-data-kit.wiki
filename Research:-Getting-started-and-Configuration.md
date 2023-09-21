@@ -327,7 +327,7 @@ Here are my preferences and notes on the topic:
 - [Environment Variables](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#fix-documentation) – this ties in pretty well with my first choice and it has been a bane of mine… I find it very hard to change configuration through environment variables and putting everything in a single well organized file would be great.
  
 Separate notes:
-Isn’t the IDE Support relatively cheap to implement? It could be a low hanging fruit for, implementable by someone more junior…
+Isn’t the IDE Support relatively cheap to implement? It could be a low hanging fruit for.
 Production-ready jobs – before we/you start implementing these, should we clarify the general idea for staging/prod deployments, environments, etc… this has a long way to go in terms of maturing…
 
 
