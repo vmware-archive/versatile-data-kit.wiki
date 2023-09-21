@@ -317,3 +317,32 @@ def main():
 
 
 
+
+
+# Feedback 
+
+Here are my preferences and notes on the topic:
+- [Python Files Configuration](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#python-files-configuration) – I believe this is a great idea… It would be even better if you can have an interactive tool – even a CLI too which asks through a series of prompts to fill in the configuration and validates/stores it and saves it in a file… Does it make sense?
+- [Guided workflow / Wizard Assistant](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#guided-workflow--wizard-assistant-1) – I would prefer this one to even a large library of templates (although I would assume it would be based on exactly on a – potentially extensible – library of templates)  
+- [Environment Variables](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#fix-documentation) – this ties in pretty well with my first choice and it has been a bane of mine… I find it very hard to change configuration through environment variables and putting everything in a single well organized file would be great.
+ 
+Separate notes:
+Isn’t the IDE Support relatively cheap to implement? It could be a low hanging fruit for, implementable by someone more junior…
+Production-ready jobs – before we/you start implementing these, should we clarify the general idea for staging/prod deployments, environments, etc… this has a long way to go in terms of maturing…
+
+
+---
+
+my three favorites:
+- #1: https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#guided-workflow--wizard-assistant-1
+- #2: https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#uinotebook-integration
+- #3: https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#fix-documentation
+
+I selected the ones that seems to add the most value when you start with VDK'/'try to set your initial PoC' with the framework.
+However, the next thing (that might be extremally important for the evaluators) is the security and therefore, after the three in the list above, I would add: https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#store-configini-in-cs-propertiessecrets
+or
+alternatively(as cheaper soution) provide a very well documented way for the VDK OSS users explaining (with tutorial) how to securely set their sensitive data(->how to set and use CS secrets with example). 
+
+
+
+
