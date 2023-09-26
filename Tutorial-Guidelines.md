@@ -72,6 +72,24 @@ Part two instructions.
 Done!
 ```
 
+
+> **Tip:** to making your guide shorter and easier to skim
+> 
+> Use collapsable blocks. In Markdown this happens with `<details>` and `<summary>` tags. For example: 
+> 
+> ```
+> <details>
+>  <summary>Click to expand</summary>
+>  <p>This is the content inside the collapsible block. You can put text, images, or any other HTML elements here.</p>
+> </details>
+> ```
+> <details>
+>   <summary>Click to expand</summary>
+> This is the content inside the collapsible block. You can put text, images, or any other HTML elements here. 
+> </details>
+
+
+
 ### Code snippets
 
 It's helpful to provide code snippets in your technical tutorials.<br>
