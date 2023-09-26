@@ -1,12 +1,4 @@
 
-- [Writing style](#writing-style-)
-- [1. Intro](#1-intro-)
-- [2. Content](#2-content-)
-  * [Steps](#steps)
-  * [Code snippets](#code-snippets)
-- [3. Summary](#3-summary-)
-- [Next steps](#next-steps)
-- [Resources for further reading:](#resources-for-further-reading-)
 
 ### This page is here to support you with writing a good Tutorial page.
 
