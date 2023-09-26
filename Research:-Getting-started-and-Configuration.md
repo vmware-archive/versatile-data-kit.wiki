@@ -331,6 +331,26 @@ Isn’t the IDE Support relatively cheap to implement? It could be a low hanging
 Production-ready jobs – before we/you start implementing these, should we clarify the general idea for staging/prod deployments, environments, etc… this has a long way to go in terms of maturing…
 
 
+-
+./setup-vdk [exsting_config.py]
+
+1. which db do you want 
+  impala, presto ... 
+
+enter impala configs 
+
+-----
+logging configuration 
+telemetry endpoint 
+smtp server
+control service 
+
+-----
+database="SuperCollider" 
+
+job_input.execute_query("SuperCollider", "select 1") 
+
+
 ---
 
 my three favorites:
