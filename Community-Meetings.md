@@ -9,9 +9,12 @@ ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?actio
 Invitation to have your camera on.<br>
 
 ### Agenda
-1. Release (Antoni)
+_quick intro of VDK, the team and people who have been working / using VDK_
+1. Latest Release (Antoni)
+2. Multiple Python Version Support (Andy)
+3. VDK Run logs: Simplified and readable. Quick overview. (Dilyan)
 
-Next meeting TBD<br>
+Next meeting 25th of October 16:00 CET<br>
 Support us by ⭐
 
 
