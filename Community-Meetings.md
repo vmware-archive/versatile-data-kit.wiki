@@ -8,7 +8,6 @@ ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?actio
 
 Invitation to have your camera on.<br>
 
-## [Multiple Python Versions Support](TODO)
 
 ### Agenda
 _quick intro of VDK, the team and people who have been working / using VDK_
