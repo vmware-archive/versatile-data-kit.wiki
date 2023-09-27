@@ -47,6 +47,7 @@ Examples use cases solved with Versatile Data Kit:
 
 ## Jupyter tutorials
 - [[Deploy Data Job through the Jupyter UI]]
+- [[Convert Data Job to Jupyter Notebook]]
 
 ## Infrastructure operators 
 
