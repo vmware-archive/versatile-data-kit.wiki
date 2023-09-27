@@ -13,7 +13,7 @@ Invitation to have your camera on.<br>
 _quick intro of VDK, the team and people who have been working / using VDK_
 1. Latest Release (Antoni)
 2. Multiple Python Versions Support (Andy)
-3. VDK Run logs: Simplified and readable. Quick overview. (Dilyan)
+3. VDK Run logs: Simplified and readable. Quick overview (Dilyan)
 
 Next meeting 25th of October 16:00 CET<br>
 Support us by ⭐
