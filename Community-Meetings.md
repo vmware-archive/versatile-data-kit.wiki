@@ -8,12 +8,12 @@ ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?actio
 
 Invitation to have your camera on.<br>
 
-## [Multiple Python Version Support](TODO)
+## [Multiple Python Versions Support](TODO)
 
 ### Agenda
 _quick intro of VDK, the team and people who have been working / using VDK_
 1. Latest Release (Antoni)
-2. Multiple Python Version Support (Andy)
+2. Multiple Python Versions Support (Andy)
 3. VDK Run logs: Simplified and readable. Quick overview. (Dilyan)
 
 Next meeting 25th of October 16:00 CET<br>
