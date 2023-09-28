@@ -32,7 +32,7 @@ This approach is similar to the above one, but exports all the structlog configu
 
 **PRO:** Structlog is not a dependency of vdk-core
 
-**PRO:** Ensures users will always benefit from structlog (not necesserily true for core devs ;( )
+**PRO:** Ensures users will always benefit from structlog (not necesserily true for vdk-core devs 😢)
 
 **CON:** Hard to pass values in event dicts outside of configuration, e.g. we can add stuff in the processor chain, but for passing key-value pairs on the fly, we would have to somehow fetch the extra params, get the event dict and add to it.
 
