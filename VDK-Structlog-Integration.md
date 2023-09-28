@@ -39,3 +39,9 @@ This approach is similar to the above one, but exports all the structlog configu
 This also requires adding a custom processor to the processor chain, that will read extra and add entries to the event dict. The event dict will then pass to extra again because of the `redner_log_to_kwargs`
 
 **CON:** Requires POC, not sure if config will work as a plugin or if passing from regular logging to the dict is a thing.
+
+## Configuration
+
+### Custom Filters
+
+### Custom Formatters
