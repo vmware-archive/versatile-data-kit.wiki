@@ -36,4 +36,6 @@ This approach is similar to the above one, but exports all the structlog configu
 
 **CON:** Hard to pass values in event dicts outside of configuration, e.g. we can add stuff in the processor chain, but for passing key-value pairs on the fly, we would have to somehow fetch the extra params, get the event dict and add to it.
 
+This also requires adding a custom processor to the processor chain, that will read extra and add entries to the event dict. The event dict will then pass to extra again because of the `redner_log_to_kwargs`
+
 **CON:** Requires POC, not sure if config will work as a plugin
