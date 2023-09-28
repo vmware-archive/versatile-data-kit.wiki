@@ -42,10 +42,36 @@ This also requires adding a custom processor to the processor chain, that will r
 
 ## Configuration
 
+Logging configuration should be relatively straightforward with vdk's existing mechanism and structlog configuration. We should support some new config.init values, for example
+
+```
+vdk_log_metadata=[timestamp, level, other stuff]
+vdk_log_format=json|console|something else
+```
+
+We should also set the log level using existing log level configuration.
+
 ### Custom Filters
+
+We should write our own filters for our custom metadata values. For example, if we want to filter out the step name, there is no structlog filter that will do it for us out of the box.
 
 ### Custom Formatters
 
+We should support a json formatter for the regular logger, or structlog. How to do this is explicitly documented in the structlog documentation and is relatively straightforward.
+
+Additionally, whatever option we pick for integrating, we should also write our own console formatter. Custom entries to the event dict are logged after the logging message, which is not very convenient.
+
+We want something like
+
+```
+2023-09-26 18:19:58 [info     ] 30_ingest_to_table.py Doing something awesome over here, boss
+```
+
+instead of
+
+```
+2023-09-26 18:19:58 [info     ] Doing something awesome over here, boss step=30_ingest_to_table.py
+```
 ### Metadata
 
 We should decide what kind of metatadata to support for logs, e.g. timestamps, level, file name, class, step number...
