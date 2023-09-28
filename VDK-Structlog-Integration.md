@@ -57,7 +57,7 @@ We should write our own filters for our custom metadata values. For example, if 
 
 ### Custom Formatters
 
-We should support a json formatter for the regular logger, or structlog. How to do this is explicitly stated in the structlog documentation and is relatively straightforward. We should still look into it in case we opt for the custom event dict values in Option 3.
+We should support a json formatter for the regular logger, or structlog. How to do this is explicitly stated in the structlog documentation and is relatively straightforward. We should still look into it in case we go for the custom event dict values in Option 3.
 
 Additionally, whatever option we pick for integrating, we should also write our own console formatter. Custom entries to the event dict are logged after the logging message, which is not very convenient.
 
