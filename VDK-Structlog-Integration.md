@@ -29,6 +29,9 @@ We can use structlog in vdk-core and benefit from the build-in configuration sys
 This approach is similar to the above one, but exports all the structlog configuration to a vdk-plugin. We can create the plugin that adds structlog and then use native logging in the whole vdk-codebase.
 
 **PRO:** Structlog is not a dependency of vdk-core
+
 **PRO:** Ensures users will always benefit from structlog
+
 **CON:** Hard to pass values in event dicts outside of configuration, e.g. we can add stuff in the processor chain, but for passing key-value pairs on the fly, we would have to somehow fetch the extra params, get the event dict and add to it.
+
 **CON:** Requires POC, not sure if config will work as a plugin
