@@ -20,8 +20,10 @@ https://www.structlog.org/en/stable/standard-library.html#rendering-using-loggin
 
 We can use structlog in vdk-core and benefit from the build-in configuration system, event dicts, etc. At the same time, we can do the formatting with regular logging by writing and passing our own formatters, or already existing ones, e.g. JSON. This allows plugins and user code to still use `logging.getLogger()`
 
-**PRO:** Ensures that users will always benefit from structlog
+**PRO:** Ensures that users will always benefit from structlog, e.g. they can use structlog **IF** they want to, for example if plugins want to add to the event dict, but still get some of the benefits if they don't.
+
 **CON:** Structlog is still a dependency of core
+
 **CON:** We potentially have to write our own formatters
 
 ## Create a vdk-structlog plugin and use native logging for vdk-core, plugins and user code
