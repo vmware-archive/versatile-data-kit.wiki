@@ -45,3 +45,7 @@ This also requires adding a custom processor to the processor chain, that will r
 ### Custom Filters
 
 ### Custom Formatters
+
+### Metadata
+
+We should decide what kind of metatadata to support for logs, e.g. timestamps, level, file name, class, step number...
