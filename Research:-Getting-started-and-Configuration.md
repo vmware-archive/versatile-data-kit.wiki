@@ -95,7 +95,7 @@ Introduce a search feature that enables users to easily find properties in the U
 
 ### Guided workflow / Wizard Assistant
 
-Provide templates with pre-filled configurations for common tasks, so users can start with a working example. 
+Provide blueprints with pre-filled configurations for common tasks, so users can start with a working example. 
 
 
 See below in section 2 for the workflow
@@ -172,25 +172,25 @@ vdk run <job_name>
 ```
 
 
-Also it's important that it is a flexible, extendable framework that allows contributors to easily add new templates with custom workflows.
+Also it's important that it is a flexible, extendable framework that allows contributors to easily add new blueprints with custom workflows.
 
 #### Possible implementation 
 Key Components:
 
-* Template Repository: A GitHub repository (vdk-templates) where contributors can add their own folder templates with the necessary files and description.
-* Configuration Metafile: Each folder (template) should have a config.meta file that describes the parameters and the workflow logic. This can be written in JSON or YAML.
-* CLI Interface: Enhance the existing VDK CLI to support the guided workflow by fetching all templates and then interpreting the config.meta file.
+* Blueprint Repository: A GitHub repository (vdk-blueprints) where contributors can add their own folder blueprint with the necessary files and description.
+* Configuration Metafile: Each folder (blueprint) should have a config.meta file that describes the parameters and the workflow logic. This can be written in JSON or YAML.
+* CLI Interface: Enhance the existing VDK CLI to support the guided workflow by fetching all blueprints and then interpreting the config.meta file.
 * Notebook interface: Enhance existing Notebook UI to support the guided workflow similar to CLI interface
 
-##### Template repository 
+##### Blueprint repository 
 
-Structure: Every template folder should contain:
-The code template
+Structure: Every blueprint folder should contain:
+The code blueprint
 config.meta file
 README.md for manual instructions
 
 ```
-/template_folder
+/blueprint_folder
     /example_code_folder
     config.meta
     README.md
@@ -223,17 +223,17 @@ Since both CLI and UI/Notebok need to be support we need to make sure to abstrac
 #### CLI/Notebook interface 
 
 
-1. CLI and Notebook should have the ability to fetch the list of available templates from vdk-templates GitHub repo. And present them to the user as options 
+1. CLI and Notebook should have the ability to fetch the list of available blueprints from vdk-blueprints GitHub repo. And present them to the user as options 
 
 2. Parsing config.meta (if there's one) if not just coph the example job 
-- Interpret and validate config.meta for each template.
+- Interpret and validate config.meta for each blueprint.
 - Present options and parameters to the user based on the config.meta.
 - Dynamic Workflow Logic: Optionally, execute a Python script (workflow.py mentioned above) to allow conditional logic based on user's choices.
  
-#### Adding a New Template/Example
+#### Adding a New Blueprint/Example
 
-- Creating a new folder in the vdk-templates GitHub repository.
-- Adding the necessary code template.
+- Creating a new folder in the vdk-blueprints GitHub repository.
+- Adding the necessary code blueprint.
 - Optionally, Writing a config.meta file that defines the parameters and workflow.
 - Optionally, adding a workflow.py for dynamic logic.
 
@@ -363,7 +363,7 @@ What are the time and resource costs associated with implementing the solution?
 
 Here are my preferences and notes on the topic:
 - [Python Files Configuration](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#python-files-configuration) – I believe this is a great idea… It would be even better if you can have an interactive tool – even a CLI too which asks through a series of prompts to fill in the configuration and validates/stores it and saves it in a file… Does it make sense?
-- [Guided workflow / Wizard Assistant](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#guided-workflow--wizard-assistant-1) – I would prefer this one to even a large library of templates (although I would assume it would be based on exactly on a – potentially extensible – library of templates)  
+- [Guided workflow / Wizard Assistant](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#guided-workflow--wizard-assistant-1) – I would prefer this one to even a large library of blueprints (although I would assume it would be based on exactly on a – potentially extensible – library of blueprints)  
 - [Environment Variables](https://github.com/vmware/versatile-data-kit/wiki/Research:-Getting-started-and-Configuration#fix-documentation) – this ties in pretty well with my first choice and it has been a bane of mine… I find it very hard to change configuration through environment variables and putting everything in a single well organized file would be great.
  
 Separate notes:
