@@ -345,18 +345,18 @@ What are the time and resource costs associated with implementing the solution?
 
 | Solution                         | Configuration Simplicity | Secure Config Ease | Seamless Dev Experience | Config Consistency | Run on first try | New users | Cost | Total Score |
 |----------------------------------|--------------------------|--------------------|-------------------------|--------------------|------------------|-----------|------|-------------|
-| UI/Notebook Integration          | 2                        | 1                  | 2                       | 1                  | 1                | 2         | 2    | 11          |
-| Configuration Grouping           | 2                        | 0                  | 1                       | 2                  | 0                | 1         | 2    | 8           |
-| Python Files Configuration       | 3                        | 0                  | 2                       | 1                  | 2                | 2         | 2    | 12          |
-| Runtime Validation               | 2                        | 0                  | 0                       | 2                  | 1                | 0         | 1    | 6           |
-| Search Functionality             | 2                        | 0                  | 1                       | 1                  | 0                | 1         | 1    | 6           |
 | Guided workflow/Wizard Assistant | 3                        | 1                  | 3                       | 2                  | 3                | 3         | 1    | 16          |
-| Snippet Generation               | 1                        | 0                  | 3                       | 1                  | 2                | 2         | 1    | 10          |
-| Documentation (API Reference)    | 1                        | 1                  | 1                       | 0                  | 1                | 2         | 1    | 7           |
+| Python Files Configuration       | 3                        | 0                  | 2                       | 1                  | 2                | 2         | 2    | 12          |
+| UI/Notebook Integration          | 2                        | 1                  | 2                       | 1                  | 1                | 2         | 2    | 11          |
 | Production-Ready Jobs            | 1                        | 3                  | 0                       | 3                  | 1                | 1         | 2    | 11          |
 | Store config.ini in CS           | 1                        | 3                  | 0                       | 3                  | 1                | 1         | 2    | 11          |
 | Machine Level Global Settings    | 2                        | 2                  | 0                       | 2                  | 2                | 1         | 2    | 11          |
+| Snippet Generation               | 1                        | 0                  | 3                       | 1                  | 2                | 2         | 1    | 10          |
+| Configuration Grouping           | 2                        | 0                  | 1                       | 2                  | 0                | 1         | 2    | 8           |
+| Documentation (API Reference)    | 1                        | 1                  | 1                       | 0                  | 1                | 2         | 1    | 7           |
 | No-CLI Entry Point Option        | 0                        | 0                  | 2                       | 1                  | 1                | 1         | 2    | 7           |
+| Runtime Validation               | 2                        | 0                  | 0                       | 2                  | 1                | 0         | 1    | 6           |
+| Search Functionality             | 2                        | 0                  | 1                       | 1                  | 0                | 1         | 1    | 6           |
 
 
 # Feedback 
