@@ -325,42 +325,38 @@ Does the solution reduce the number of steps or complexity in setting up a confi
 How well does it guide the user in avoiding common mistakes like wrong names or wrong sections?
 2. Secure Data Connection Ease
 Does the solution offer a straightforward, documented way to securely handle credentials and connect to data sources?
-3. Seamless IDE Experience
+3. Seamless Dev Experience
 Can a user easily run a basic example from within an IDE?
-Does the solution offer a one-click setup or boilerplate code to run within popular IDEs?
-4. Environment Consistency
-Does it solve the "it works on my machine" problem by ensuring environment consistency?
-5. Compatibility
-Is it explicitly stated which platforms (Windows, MacOS, Linux) are supported?
-Are there clear instructions to handle platform-specific issues?
-6. Innovation Potential
-Does the solution open avenues for new kinds of data analytics, automation, or other capabilities that were not feasible before?
-7. user acquisition 
-Does the solution significantly improve the chance of acquiring new users?
-8. Cost of Implementation
+Does the solution offer a one-click setup or boilerplate code to run within popular IDEs (incl. notebooks)?
+4. Configuration/environment Consistency
+Does it solve the "it works on my machine" problem by ensuring environment and conifguration consistency 
+5. Run successfully on first try
+How easy is it to create a working code on "first" try?
+6. New users 
+Does the solution improve the chance of new users understanding, trying out and using vdk?
+7. Cost of Implementation
 What are the time and resource costs associated with implementing the solution?
 
 
+(Scores are 0 - no match for that criteria 1 - small improvement 2 - very good/big improvement 3 perfect match)
 
 
 
-Proposed Solution | Configuration Simplicity | Secure Data Connection Ease | Seamless IDE Experience | Environment Consistency | Compatibility | Innovation Potential | User Acquisition | Cost of Implementation | Total Score
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-UI/Notebook Integration | 8 | 7 | 8 | 7 | 8 | 8 | 8 | 6 | 60
-Configuration Grouping | 7 | 7 | 6 | 6 | 6 | 5 | 6 | 7 | 50
-Python Files Configuration | 8 | 8 | 9 | 8 | 8 | 7 | 7 | 6 | 61
-Runtime Validation | 6 | 7 | 5 | 7 | 6 | 6 | 5 | 8 | 50
-Search Functionality | 8 | 6 | 7 | 6 | 7 | 7 | 8 | 6 | 55
-Guided Workflow/Wizard Assistant | 9 | 8 | 9 | 7 | 6 | 9 | 9 | 5 | 62
-Snippet Generation | 7 | 6 | 9 | 5 | 7 | 9 | 8 | 7 | 58
-Documentation (API Reference) | 5 | 6 | 5 | 6 | 8 | 4 | 6 | 9 | 49
-Production-Ready Jobs | 7 | 9 | 7 | 9 | 8 | 7 | 7 | 7 | 61
-Store config.ini in CS | 6 | 9 | 4 | 8 | 7 | 5 | 6 | 8 | 53
-Global Settings | 7 | 7 | 6 | 8 | 7 | 5 | 5 | 7 | 52
-CLI entry point option | 6 | 6 | 6 | 6 | 7 | 5 | 6 | 7 | 49
 
-<br class="Apple-interchange-newline">
-
+| Solution                         | Configuration Simplicity | Secure Config Ease | Seamless Dev Experience | Config Consistency | Run on first try | New users | Cost | Total Score |
+|----------------------------------|--------------------------|--------------------|-------------------------|--------------------|------------------|-----------|------|-------------|
+| UI/Notebook Integration          | 2                        | 1                  | 2                       | 1                  | 1                | 2         | 2    | 11          |
+| Configuration Grouping           | 2                        | 0                  | 1                       | 2                  | 0                | 1         | 2    | 8           |
+| Python Files Configuration       | 3                        | 0                  | 2                       | 1                  | 2                | 2         | 2    | 12          |
+| Runtime Validation               | 2                        | 0                  | 0                       | 2                  | 1                | 0         | 1    | 6           |
+| Search Functionality             | 2                        | 0                  | 1                       | 1                  | 0                | 1         | 1    | 6           |
+| Guided workflow/Wizard Assistant | 3                        | 1                  | 3                       | 2                  | 3                | 3         | 1    | 16          |
+| Snippet Generation               | 1                        | 0                  | 3                       | 1                  | 2                | 2         | 1    | 10          |
+| Documentation (API Reference)    | 1                        | 1                  | 1                       | 0                  | 1                | 2         | 1    | 7           |
+| Production-Ready Jobs            | 1                        | 3                  | 0                       | 3                  | 1                | 1         | 2    | 11          |
+| Store config.ini in CS           | 1                        | 3                  | 0                       | 3                  | 1                | 1         | 2    | 11          |
+| Machine Level Global Settings    | 2                        | 2                  | 0                       | 2                  | 2                | 1         | 2    | 11          |
+| No-CLI Entry Point Option        | 0                        | 0                  | 2                       | 1                  | 1                | 1         | 2    | 7           |
 
 
 # Feedback 
