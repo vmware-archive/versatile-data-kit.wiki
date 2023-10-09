@@ -76,7 +76,24 @@ The data to be extracted can be divided into logical partitions that can be proc
 Parallel ingestion can place a lot of load on both the source and target systems, so it's important to also include  monitoring and managing system performance, such as rate limiting and backpressure mechanisms
 
 ## Operability  and troubleshoot ability 
- TODO
+ 
+### Monitoring and Logging
+API should expose essential metrics and logs for real-time and post-analysis.
+
+### Audit Trails
+API should keep logs for activities like data extraction, errors, and access records.
+
+### Alerting Mechanisms
+Facilitate real-time alerts for high error rates or resource overuse.
+
+### Rollback and Versioning
+Support for rollbacks and versioning for data and configurations should be present.
+
+### Self-Healing
+Auto-recovery for transient errors should be possible to be built in.
+
+### Documentation
+Provide concise operator-specific documentation for troubleshooting and best practices.
 
 # Ideas
 
