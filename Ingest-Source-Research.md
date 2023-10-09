@@ -76,6 +76,8 @@ Parallel ingestion can place a lot of load on both the source and target systems
 ## Operability  and troubleshoot ability 
  TODO
 
+# Ideas
+
 
 ```
 from abc import ABC, abstractmethod
