@@ -153,4 +153,10 @@ class DataSource(ABC):
         """
         pass
 ```
+
+# References
  
+- https://www.singer.io/tap/gitlab/
+- https://github.com/singer-io/getting-started/blob/master/docs/SPEC.md
+- https://huggingface.co/ 
+- https://huggingface.co/datasets
