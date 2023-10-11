@@ -1,4 +1,4 @@
-# Next meeting 27th of September 16:00 CET
+# Next meeting - 25th of October 16:00 CET
 
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
@@ -8,6 +8,21 @@ ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?actio
 
 Invitation to have your camera on.<br>
 
+In an era where data is vital for machine learning models, efficient dataset creation and debugging mechanisms are the need of the hour. While platforms like HuggingFace offer a plethora of pre-existing datasets, they need more tools for easy dataset creation and management by end-users. Our presentation focuses on solving these challenges by extending the Versatile Data Kit (VDK), an open-source framework for developing and managing data pipelines.
+Key Challenges:
+1. Dataset Creation: Existing platforms offer limited user-driven options for generating and managing datasets from diverse sources.
+2. Data Integrity: Ensuring the quality and integrity of mutable datasets is a significant concern.
+3. Traceability: Lack of transparency from data origin to consumption in data models complicates debugging.
+Proposed Solution:
+We propose an integrated VDK-based solution encompassing:
+1. Source Plugins: To simplify dataset creation from diverse sources like databases, streams, or APIs.
+2. Metrics Abstraction: A layer in source plugins that calculates standard metrics for datasets.
+3. Automated Update Mechanism: Fetches the latest data modifications and computes metrics automatically.
+4. Report Generation: Produces detailed reports highlighting anomalies and metrics, streamlining debugging.
+5. Centralized Repository: Data and reports are stored centrally for easy access and examination.
+
+
+## [Multiple Python Versions Support - recording](https://youtu.be/R1pMJ7QznoU?si=GVWy-5Jq8vXm9Kjo)
 
 ### Agenda
 _quick intro of VDK, the team and people who have been working / using VDK_
