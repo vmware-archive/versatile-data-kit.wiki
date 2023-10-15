@@ -155,10 +155,8 @@ class DataSource(ABC):
 ```
 
 # References
- 
-- https://www.singer.io/tap/gitlab/
+- https://docs.airbyte.com/understanding-airbyte/airbyte-protocol
 - https://github.com/singer-io/getting-started/blob/master/docs/SPEC.md
-- https://huggingface.co/ 
 - https://huggingface.co/datasets
 
 - https://blaze.readthedocs.io/en/latest/queries.html
