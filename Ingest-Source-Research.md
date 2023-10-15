@@ -21,13 +21,22 @@ The API should be able to handle a variety of data sources extensions such as re
 
 ### Filtering 
 
-The API should allow the data users to specify criteria to extract only certain data, such as a specific date range or where certain conditions are met. So the Plugin Developer should have a way to accept those and handle them in the plugin
+The API should allow the data users to specify criteria to extract only certain data, such as a specific date range or where certain conditions are met. So the Plugin Developer should have a way to accept those and handle them in the plugin. This is the requirement by the plugin developer so such mechanism.
  
 ### Incremental Extraction
 
 To avoid extracting all data every time, the API should support incremental extraction, often based on a timestamp or a specific ID field. This can be done by offering parameters to specify the field and the last value extracted to the user. 
 
-The point is though the API should provide abstractions for plugin developer to handle this as well.
+The point is though the API should provide abstractions for plugin developer to handle this as well.  This is the requirement by the plugin developer so such mechanism.
+
+### Data Source Plugin Chaining
+
+The Data Source Plugin API should allow developers to build plugins with reusable and extendable components. A developer should be able to create a plugin (e.g., Plugin A) that can be extended by another plugin (e.g., Plugin B).
+
+Use Case Example:
+- Plugin httpExtractor: Responsible for making HTTP requests and fetching data.
+- Plugin Github API Extractor: Extends httpExtractor to tailor the request and response specifically for GitHub APIs.
+
 
 ### Parsing 
 
@@ -45,6 +54,10 @@ As a data user who needs to ingest (extract) data from differnet soruces I want 
 
 ### Transformation 
 
+#### Filtering 
+
+The API should allow the data users to specify criteria to extract only certain data, such as a specific date range or where certain conditions are met. 
+
 #### Re-mapping and other transformation
 
 The API should provide exntesion api for user to apply simple transformaiton but only if needed. 
@@ -57,9 +70,7 @@ There should be Metric API that allow extension to define source-associated stan
 #### Metadata Extraction
 Along with the actual data, users need access to metadata (like table schemas, attributes/columns, file sizes, etc.). Those stats could be very valuable for quality and data cleaning and troubleshooting
 
-
-
-
+ 
 ### Error Handling
 
 The API should be able to gracefully handle errors and provide informative error messages. This could be achieved using HTTP status codes and error messages in the API response. It's also critical to handle failures gracefully, with capabilities for error detection, retrying, and recovery.
