@@ -160,3 +160,8 @@ class DataSource(ABC):
 - https://github.com/singer-io/getting-started/blob/master/docs/SPEC.md
 - https://huggingface.co/ 
 - https://huggingface.co/datasets
+
+- https://blaze.readthedocs.io/en/latest/queries.html
+- http://bcolz.blosc.org/intro.html#carray-and-ctable-objects
+- https://petl.readthedocs.io/en/stable/intro.html#design-goals
+- https://docs.meltano.com/concepts/plugins/
