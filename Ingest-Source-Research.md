@@ -73,7 +73,7 @@ Along with the actual data, users need access to metadata (like table schemas, a
  
 ### Error Handling
 
-The API should be able to gracefully handle errors and provide informative error messages. This could be achieved using HTTP status codes and error messages in the API response. It's also critical to handle failures gracefully, with capabilities for error detection, retrying, and recovery.
+The API should be able to gracefully handle errors and provide informative error messages. It's also critical to handle failures gracefully, with capabilities for error detection, retrying, and recovery.
 
 # Operation
 Target Persona: Operator
