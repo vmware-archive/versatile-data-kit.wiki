@@ -4,7 +4,7 @@ Welcome to the Versatile Data Kit community page, where you can find:
 
 * Commercial adoption and end-users
 
-* [Blog posts](https://github.com/vmware/versatile-data-kit/wiki/Resources/#blog-posts)
+* [Blog posts](#blog-posts)
 
 * [Videos](https://github.com/vmware/versatile-data-kit/wiki/Resources/#featured-videos)
 
