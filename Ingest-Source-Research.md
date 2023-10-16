@@ -21,13 +21,13 @@ The API should be able to handle a variety of data sources extensions such as re
 
 ### Filtering 
 
-The API should allow the data users to specify criteria to extract only certain data, such as a specific date range or where certain conditions are met. So the Plugin Developer should have a way to accept those and handle them in the plugin. This is the requirement by the plugin developer so such mechanism.
+The API should allow the data users to specify criteria to extract only certain data, such as a specific date range or where certain conditions are met. So the Plugin Developer should have a way to accept those and handle them in the plugin. This is the requirement by the plugin developer for such mechanism.
  
 ### Incremental Extraction
 
 To avoid extracting all data every time, the API should support incremental extraction, often based on a timestamp or a specific ID field. This can be done by offering parameters to specify the field and the last value extracted to the user. 
 
-The point is though the API should provide abstractions for plugin developer to handle this as well.  This is the requirement by the plugin developer so such mechanism.
+The point is though the API should provide abstractions for plugin developer to handle this as well.  This is the requirement by the plugin developer for such mechanism.
 
 ### Data Source Plugin Chaining
 
