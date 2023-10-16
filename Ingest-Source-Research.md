@@ -128,8 +128,7 @@ The Data Source Payload is a data structure that encapsulates the actual data al
 - Data:  containing the core data that needs to be ingested (e.g in database the table content)
 - Metadata: A dictionary containing additional contextual information about the data (for example timestamps, environment specific metadata, etc.)
 - State: Contains the state of the data soruce stream as of this payload. For example in case of incremental ingestion from a database table it would contain the value of a incremental key columns (le.g updated_time column in teh table) which can be used to restart/continue the ingestion later.
- 
-Table Name: An optional string specifying the table name if the data is to be ingested into a tabular structure.
+- Table Name: An optional string specifying the table name if the data is to be ingested into a tabular structure.
 
  
 # References
