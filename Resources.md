@@ -28,6 +28,7 @@ Or [Community Meeting YouTube Playlist](https://youtube.com/playlist?list=PL7TEE
 
 | Title                                                              | Presenter       | Date      |
 | ------------------------------------------------------------------ | --------------- | --------- |
+| [VDK Introduction playlist - Shorts](https://youtube.com/playlist?list=PL7TEE8NoRdVSLq7awh0go1mZj58b5SoFN&si=bMTNrqFATbGxrzjP) | [Agita Jaunzeme](linkedin.com/in/agita/) | 16-October-2023 |
 | [DAGs in Versatile Data Kit](https://youtu.be/PbRItF5J26s) | [Gabriel Georgiev](https://github.com/gageorgiev) | 22-May-2023 |
 | [VDK UI - Installation and Getting Started](https://youtu.be/DLRGCCGUp0U) | [Paul Murphy](https://www.linkedin.com/in/paul-murphy-0278a83a/) | 28-April-2023 |
 | [VDK Operations User Interface - Versatile Data Kit](https://www.youtube.com/watch?v=9BkAOSvXuUg&t=1s) | [Dilyan Marinov](https://www.linkedin.com/in/dilyan-marinov-42b72a143/) | 4-April-2023 |
@@ -70,6 +71,9 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
+| https://datasciconference.com/
+| [ISTA](https://istacon.org/) | Antoni Ivanov | Online | 12-October-2023 | 
+| [Applying DevOps practices in Data and ML Engineering](https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering) | Antoni Ivanov | Online | 28-September-2023 | 
 | [Data Ceili](https://www.dataceili.io/speakers-2023) | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
 | [DSC Adria 23](https://dscadria.com/schedule/day-two.html) | Antoni Ivanov | Zagreb, Croatia | 18-May-2023 |
 | [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [DevOps best practices for DataOps Mesh](https://youtu.be/5aeyjjSO2ac) | Agita Jaunzeme | Online | 12-May-2023 |
@@ -92,8 +96,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| [Data Ceili 2023](https://www.dataceili.io/) | DevOps best practices for DataOps Mesh | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
-| [DSC Adria 23'](https://dscadria.com/index.html) |  Practical Kimball Patterns | Antoni Ivanov | Zagreb, Croatia | 18-May-2023 12:30
+| [DSC Europe](https://datasciconference.com/) |  | Antoni Ivanov | Belgrade, Serbia | 20-November-2023 |
+| [VMware Explore](https://www.vmware.com/explore/eu.html) |  | Antoni Ivanov | Barcelona, Spain | 6-November-2023 |
 
 
 ### Upcoming Blogs
@@ -102,8 +106,8 @@ For all youtube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Title / Topic | Author | Platform | Date |
 |-------------------------------|--------------------------------------|--------------|----------|
-| DAGs with VDK | Gabriel Georgiev | medium.com | 
-| VDK GUI | Iva Koleva/Dilyan Marinov | medium.com | 
+| Batch Processing with VDK | Angelica Lo Duca | [medium.com](https://alod83.medium.com/) | 
+
 
 
 
