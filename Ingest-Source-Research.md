@@ -108,63 +108,30 @@ Provide concise operator-specific documentation for troubleshooting and best pra
 
 # Ideas
 
+## Concepts 
 
-```
-from abc import ABC, abstractmethod
-from typing import Any, Dict, List, Iterable
+### Data Source 
 
-class DataSource(ABC):
-    """
-    Abstract base class for a data source.
-    """
+A Data Source is a central component responsible for establishing and managing a connection to a specific set of data. It interacts with a given configuration and maintains a stateful relationship with the data it accesses. This stateful relationship can include information such as authentication tokens, data markers, or any other form of metadata that helps manage the data connection. The Data Source exposes various data streams through which data can be read.
+ 
+### Data Source Stream 
 
-    @abstractmethod
-    def connect(self, config: Dict[str, Any]) -> None:
-        """
-        Establishes a connection to the data source.
 
-        :param config: The connection configuration.
-        """
-        pass
+A Data Source Stream is an abstraction over a subset of data in the Data Source. It can be thought of as a channel through which data flows. Each Data Source Stream has a unique name to identify it and includes methods to read data from the stream. For example for Database based data source , each table could be a separate stream. Streams can be ingested in parallel potentially. 
 
-    @abstractmethod
-    def disconnect(self) -> None:
-        """
-        Disconnects from the data source.
-        """
-        pass
+Reading from the stream yields a sequence of Data Source Payloads
 
-    @abstractmethod
-    def read(self, partitions: List[Any], start_key: Any = None) -> Iterable[Dict[str, Any]]:
-        """
-        Reads data from the data source.
+### Data Source Payload 
 
-        :param partitions: The partitions to read from.
-        :param start_key: The key from which to start reading.
-        :return: The data read from the data source.
-        """
-        pass
+The Data Source Payload is a data structure that encapsulates the actual data along with its metadata. The payload consists of four main parts:
 
-    @abstractmethod
-    def split(self, num_partitions: int) -> List[Any]:
-        """
-        Splits the data source into partitions.
+- Data:  containing the core data that needs to be ingested (e.g in database the table content)
+- Metadata: A dictionary containing additional contextual information about the data (for example timestamps, environment specific metadata, etc.)
+- State: Contains the state of the data soruce stream as of this payload. For example in case of incremental ingestion from a database table it would contain the value of a incremental key columns (le.g updated_time column in teh table) which can be used to restart/continue the ingestion later.
+ 
+Table Name: An optional string specifying the table name if the data is to be ingested into a tabular structure.
 
-        :param num_partitions: The number of partitions to split the data source into.
-        :return: A list of partition identifiers.
-        """
-        pass
-
-    @abstractmethod
-    def get_incremental_key(self) -> Any:
-        """
-        Returns the key for incremental ingestion.
-
-        :return: The key for incremental ingestion.
-        """
-        pass
-```
-
+ 
 # References
 - https://docs.airbyte.com/understanding-airbyte/airbyte-protocol
 - https://github.com/singer-io/getting-started/blob/master/docs/SPEC.md
