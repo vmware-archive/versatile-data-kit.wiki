@@ -1,14 +1,14 @@
 ## Versatile Data Kit Community
 
-Welcome to the Versatile Data Kit community page where you can find:
+Welcome to the Versatile Data Kit community page, where you can find:
 
 * Commercial adoption and end-users
 
-* Blog posts
+* [Blog posts](https://github.com/vmware/versatile-data-kit/wiki/Resources/#blog-posts)
 
-* Videos
+* [Videos](https://github.com/vmware/versatile-data-kit/wiki/Resources/#featured-videos)
 
-* Events
+* [Events](https://github.com/vmware/versatile-data-kit/wiki/Resources/#events)
 
 #### How to submit a link to this page
 
@@ -39,7 +39,7 @@ Or [Community Meeting YouTube Playlist](https://youtube.com/playlist?list=PL7TEE
 | [Versatile Data Kit Introduction](https://www.youtube.com/watch?v=457S98K6i60) | [Dimira Petrova](https://github.com/dimirapetrova) | 02-December-2021 |
 
 
-For all youtube videos visit the [Versatile Data Kit channel](https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q)
+For all YouTube videos visit the [Versatile Data Kit channel](https://www.youtube.com/channel/UCasf2Q7X8nF7S4VEmcTHJ0Q)
 
 ### Blog posts 
 
