@@ -6,9 +6,9 @@ Welcome to the Versatile Data Kit community page, where you can find:
 
 * [Blog posts](#blog-posts)
 
-* [Videos](https://github.com/vmware/versatile-data-kit/wiki/Resources/#featured-videos)
+* [Videos](#featured-videos)
 
-* [Events](https://github.com/vmware/versatile-data-kit/wiki/Resources/#events)
+* [Events](#events)
 
 #### How to submit a link to this page
 
