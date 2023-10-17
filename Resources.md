@@ -71,11 +71,10 @@ For all YouTube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| https://datasciconference.com/
-| [ISTA](https://istacon.org/) | Antoni Ivanov | Online | 12-October-2023 | 
-| [Applying DevOps practices in Data and ML Engineering](https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering) | Antoni Ivanov | Online | 28-September-2023 | 
-| [Data Ceili](https://www.dataceili.io/speakers-2023) | Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
-| [DSC Adria 23](https://dscadria.com/schedule/day-two.html) | Antoni Ivanov | Zagreb, Croatia | 18-May-2023 |
+| [ISTA](https://istacon.org/) | DataOps as a Service |  Antoni Ivanov | Online | 12-October-2023 | 
+| [KubeNative 2023](https://www.conf42.com/kubenative2023) | [Applying DevOps practices in Data and ML Engineering](https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering) | Antoni Ivanov | Online | 28-September-2023 | 
+| [Data Ceili](https://www.dataceili.io/speakers-2023) | DataOps Mesh |  Agita Jaunzeme | Trinity College Dublin | 9-June-2023 |
+| [DSC Adria 23](https://dscadria.com/schedule/day-two.html) | Practical Kimball Data Patterns |  Antoni Ivanov | Zagreb, Croatia | 18-May-2023 |
 | [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [DevOps best practices for DataOps Mesh](https://youtu.be/5aeyjjSO2ac) | Agita Jaunzeme | Online | 12-May-2023 |
 | [New Stars Of Data 2023](https://www.newstarsofdata.com/) | [Preserving customer privacy using Differential Privacy and Versatile Data Kit.](https://youtu.be/Z9zCtkbKOgU) | Paul Murphy | Online | 12-May-2023 |
 | [Conf42 DevOps 2023](https://www.conf42.com/) | [DataOps as a Service](https://www.youtube.com/watch?v=UjJ4ox9lLqo) | [Antoni Ivanov](https://github.com/tozka) |  Online | 26-January-2023 |
@@ -96,8 +95,11 @@ For all YouTube videos visit the [Versatile Data Kit channel](https://www.youtub
 
 | Event name | Description (link to recording)               | Speaker      | Location | Date        |
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
-| [DSC Europe](https://datasciconference.com/) |  | Antoni Ivanov | Belgrade, Serbia | 20-November-2023 |
-| [VMware Explore](https://www.vmware.com/explore/eu.html) |  | Antoni Ivanov | Barcelona, Spain | 6-November-2023 |
+| [DSC Europe](https://datasciconference.com/) | Productionizing Jupyter Notebooks | Antoni Ivanov, Duygu Hasan | Belgrade, Serbia | 20-November-2023 |
+| [DSC Europe](https://datasciconference.com/) | Make data central feature | Antoni Ivanov | Belgrade, Serbia | 20-November-2023 |
+| [VMware Explore](https://www.vmware.com/explore/eu.html) | Centralized Control and Flexibility in Machine Learning Operations | Antoni Ivanov | Barcelona, Spain | 6-November-2023 |
+| [VMware Explore](https://www.vmware.com/explore/eu.html) | A Case Study in creating maintainable datasets for AI/ML | Antoni Ivanov | Barcelona, Spain | 6-November-2023 |
+| [VMware Explore](https://www.vmware.com/explore/eu.html) | Productionizing Jupyter notebooks  | Antoni Ivanov | Barcelona, Spain | 6-November-2023 |
 
 
 ### Upcoming Blogs
