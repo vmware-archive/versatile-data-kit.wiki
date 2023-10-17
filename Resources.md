@@ -97,7 +97,7 @@ For all YouTube videos visit the [Versatile Data Kit channel](https://www.youtub
 |-------------------------------|--------------------------------------|--------------|----------|-------------|
 | [DSC Europe](https://datasciconference.com/) | Productionizing Jupyter Notebooks | Duygu Hasan | Belgrade, Serbia | 20-November-2023 |
 | [DSC Europe](https://datasciconference.com/) | Make data central feature | Antoni Ivanov | Belgrade, Serbia | 20-November-2023 |
-| [VMware Explore](https://www.vmware.com/explore/eu.html) | Centralized Control and Flexibility in Machine Learning Operations | Paul Murphy | Barcelona, Spain | 6-November-2023 |
+| [VMware Explore](https://www.vmware.com/explore/eu.html) | Centralized Control and Flexibility in Machine Learning Operations | Antoni Ivanov | Barcelona, Spain | 6-November-2023 |
 | [VMware Explore](https://www.vmware.com/explore/eu.html) | A Case Study in creating maintainable datasets for AI/ML | Paul Murphy | Barcelona, Spain | 6-November-2023 |
 | [VMware Explore](https://www.vmware.com/explore/eu.html) | Productionizing Jupyter notebooks  | Duygu Hasan | Barcelona, Spain | 6-November-2023 |
 
