@@ -47,6 +47,7 @@ Examples use cases solved with Versatile Data Kit:
 
 ## Jupyter tutorials
 - [[Create a Data Job through the Jupyter UI]]
+- [[Develop a Data Job through the Jupyter UI]]
 - [[Deploy Data Job through the Jupyter UI]]
 - [[Convert Data Job to Jupyter Notebook]]
 
