@@ -1,4 +1,6 @@
-# Learn How to Convert a VDK Job with .sql and .py Steps into a Job with Notebook Steps using VDK Jupyter Notebook UI
+# Convert Data Job to Jupyter Notebook
+
+Learn How to Convert a VDK Job with .sql and .py Steps into a Job with Notebook Steps using VDK Jupyter Notebook UI
 
 Time Commitment: About 5-10 minutes.
 
