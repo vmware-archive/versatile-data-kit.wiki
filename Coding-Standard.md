@@ -48,6 +48,8 @@ The documentation must specify clearly:
 * For each argument what are the preconditions 
 * Example usages 
 
+Anything not in vdk.api.* is considered internal, with exceptions made fo modules under vdk.internal.core and vdk.internal.plugin which may be used in plugin development only.
+
 ## Helm Charts 
 
 Versatile Data Kit Helm Charts aim to be part of Bitnami Application Catalog. 
