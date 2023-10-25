@@ -1,4 +1,4 @@
-# Next meeting - 25th of October 16:00 CET
+# 25th of October 16:00 CET
 
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
@@ -12,6 +12,7 @@ _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
 1. Latest Release (Antoni)
 2. Streamlining Dataset Creation and Debugging in AI/Data Models (Antoni)
 3. Data Makers Fest (Agi)
+4. Thank yous, ⭐ and next meeting - 29th of Nov. 
 
 ### Streamlining Dataset Creation and Debugging in AI/Data Models
 
