@@ -12,7 +12,7 @@ _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
 2. 
 
 
-### Streamlining Dataset Creation and Debugging in AI/Data Models - [Watch Recording](https://youtu.be/WPH3FbgOA_8)
+## Streamlining Dataset Creation and Debugging in AI/Data Models - [Watch Recording](https://youtu.be/WPH3FbgOA_8)
 
 ## Agenda
 0. quick intro of VDK, the team, and people who have been working/using VDK
