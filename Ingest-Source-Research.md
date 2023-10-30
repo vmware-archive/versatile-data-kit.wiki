@@ -1,5 +1,4 @@
-The purpose of the page is to specify the requirements for a Data Source Ingestion in VDK, outlining the functionalities needed to serve the needs of Plugin Developers, Data Users, and Operators. It serves as a guide for generating ideas, for development. The absence of robust data metrics tracking can lead to data drift, contamination, and errors, which can negatively impact model performance. Current systems lack the transparency to understand the journey of data and what code produced it. This opacity complicates debugging, data anomaly tracing.
-
+The purpose of the page is to specify the requirements for a Data Source Ingestion in VDK, outlining the functionalities needed to serve the needs of Plugin Developers, Data Users, and Operators. It serves as a guide for generating ideas, for development. 
 
 
 # Motivation 
