@@ -50,6 +50,25 @@ The documentation must specify clearly:
 
 Anything not in vdk.api.* is considered internal, with exceptions made fo modules under vdk.internal.core which may be used in plugin development only.
 
+### Deprecations 
+
+This policy applies to all public-facing APIs, modules, classes, methods, and any other public functionalities.
+
+- *Versioning*: Packages (and plugins) follow [semantic versioning](https://semver.org) (MAJOR.MINOR.PATCH)
+- *Announcement*: Deprecation notices must be included in both the application's changelog and documentation. 
+- *Alternative Features*: Always provide information about alternative methods, classes, or modules if available.
+- *Time Frame* The old version and new version must exist in the same time so users can migrate.
+- *Warnings*: Use Python's warnings standard library to issue a DeprecationWarning during runtime.
+```python
+import warnings
+
+def deprecated_function():
+    warnings.warn("deprecated_function is deprecated and will be removed in version 2.0.0. Use new_function instead.", DeprecationWarning)
+```
+- *Deprecation Review*: Before final removal, review the usage statistics if available. Delay removal if a large portion of the user base still relies on the deprecated feature.
+
+
+
 ## Helm Charts 
 
 Versatile Data Kit Helm Charts aim to be part of Bitnami Application Catalog. 
