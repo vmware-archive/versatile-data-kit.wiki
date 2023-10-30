@@ -57,7 +57,7 @@ This policy applies to all public-facing APIs, modules, classes, methods, and an
 - *Versioning*: Packages (and plugins) follow [semantic versioning](https://semver.org) (MAJOR.MINOR.PATCH)
 - *Announcement*: Deprecation notices must be included in both the application's changelog and documentation. 
 - *Alternative Features*: Always provide information about alternative methods, classes, or modules if available.
-- *Time Frame* The old version and new version must exist in the same time so users can migrate.
+- *Time Frame*: The old version and new version must exist in the same time so users can migrate (feature flags can be helpful here).
 - *Warnings*: Use Python's warnings standard library to issue a DeprecationWarning during runtime.
 ```python
 import warnings
