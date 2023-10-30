@@ -130,6 +130,14 @@ The Data Source Payload is a data structure that encapsulates the actual data al
 - State: Contains the state of the data soruce stream as of this payload. For example in case of incremental ingestion from a database table it would contain the value of a incremental key columns (le.g updated_time column in teh table) which can be used to restart/continue the ingestion later.
 
  
+# TODOs
+
+- Install singer taps in separate environments . Singer taps conflict a lot and they need to be each in separate env to be sure to work 
+- Simplify data sources creation APIs. Create ipython magics that can make it easier to create new datasets 
+- Test and simplify data sources creation reusability. Extending another data source is a bit clumsy. SOmething with vdk-ipython perhaps
+- Add ability for IIngester plugins to be more configurable. Currently one one configuration is possible per plugin but we may need multiple instances of the same type (e.g multiple postgres instances) 
+
+
 # References
 - https://docs.airbyte.com/understanding-airbyte/airbyte-protocol
 - https://github.com/singer-io/getting-started/blob/master/docs/SPEC.md
