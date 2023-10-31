@@ -212,13 +212,13 @@ to="auto-dest"
 ```
 
 
-# Other ideas and important improvements (TODOs)
+# Gaps and TODOs 
 
 - Install singer taps in separate environments . Singer taps conflict a lot and they need to be each in separate env to be sure to work 
 - Simplify data sources creation APIs. Create ipython magics that can make it easier to create new datasets 
 - Test and simplify data sources creation reusability. Extending another data source is a bit clumsy. SOmething with vdk-ipython perhaps
 - Add ability for IIngester plugins to be more configurable. Currently one one configuration is possible per plugin but we may need multiple instances of the same type (e.g multiple postgres instances) 
-
+- IINgester framework doesn't work with non-json serializable data making it hard to send bytes/binary data 
 
 # References
 - https://docs.airbyte.com/understanding-airbyte/airbyte-protocol
