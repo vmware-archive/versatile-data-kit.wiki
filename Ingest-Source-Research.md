@@ -147,8 +147,72 @@ The Data Source Payload is a data structure that encapsulates the actual data al
 - Metadata: A dictionary containing additional contextual information about the data (for example timestamps, environment specific metadata, etc.)
 - State: Contains the state of the data soruce stream as of this payload. For example in case of incremental ingestion from a database table it would contain the value of a incremental key columns (le.g updated_time column in teh table) which can be used to restart/continue the ingestion later.
 
+## Singer integration (vdk-singer plugin)
+
+https://www.singer.io/ is a open source framework providing over 100 different data sources implementations out of the box . In singer the data source is called a "tap".
  
-# TODOs
+This vdk-singer enables the integration of Singer Taps as data sources within the Versatile Data Kit (VDK) framework. It allows users to read data streams from Singer-compatible sources directly into VDK.
+
+### Configuration 
+
+tap_name is the name of the tap. The corresponding tap library (tap-xxx) need to be installed for example `pip install tap-gitlab`
+
+Here is an example of how singer data source configuration will look like
+```python
+config = SingerDataSourceConfiguration(
+        tap_name="tap-gitlab",
+        tap_config={
+            "api_url": "https://gitlab.com/api/v4",
+            "private_token": "",  # TODO
+            "groups": "vmware-analytics",
+            "projects": "vmware-analytics/versatile-data-kit",
+            "start_date": "2018-01-01T00:00:00Z",
+        },
+        tap_auto_discover_schema=True,
+    )
+```
+
+That's all it needs from user point of view. The Data Source frameowkr would read the tap and forward the data to configured target
+
+### Constraints and Limitations
+
+- Not all Singer Taps may be compatible with VDK as this is not extensively tested
+- Automatic schema discovery is dependent on the Singer Tap supporting this feature.
+- Incremetnal ingestion is dependent on the singer tap 
+ 
+
+## Data Flow Input API 
+
+The Data Sources API being used directly is not very user friendly and very verbose so a high level Flow API is introduced 
+
+The API supports configurations both programmatically within the pipeline code and externally via a TOML file.
+
+### Using Python Code
+
+In the data job, users define source and destination specifications:
+
+```python
+source = SourceDefinition(id="auto", name="source-name", config={})
+destination = DestinationDefinition(id="auto-dest", method="method-name")
+with DataFlowInput(job_input) as flow_input:
+    flow_input.start(source, destination)
+```
+
+### Using TOML File
+
+```toml
+[sources.auto]
+name="auto-generated-data"
+config={}
+[destinations.auto-dest]
+method="memory"
+[[flows]]
+from="auto"
+to="auto-dest"
+```
+
+
+# Other ideas and important improvements (TODOs)
 
 - Install singer taps in separate environments . Singer taps conflict a lot and they need to be each in separate env to be sure to work 
 - Simplify data sources creation APIs. Create ipython magics that can make it easier to create new datasets 
