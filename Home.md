@@ -47,7 +47,7 @@
 </details>
 
 <details align="center">
-<summary><h2>:arrow_right: Contacts</h1></summary>
+<summary><h2>:arrow_right: Support</h1></summary>
 <ul>
   <li><a href="https://github.com/vmware/versatile-data-kit/issues/new/choose">Open an issue</a></li>
   <li><a href="https://github.com/vmware/versatile-data-kit/discussions/new">Ask a question</a></li>
