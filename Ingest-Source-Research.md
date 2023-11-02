@@ -102,24 +102,21 @@ The data to be extracted can be divided into logical partitions that can be proc
 
 ## Rate limitting and back pressure
 
-Parallel ingestion can place a lot of load on both the source and target systems, so it's important to also include  monitoring and managing system performance, such as rate limiting and backpressure mechanisms
+Parallel ingestion can place a lot of load on both the source and target systems, so it's important to also include  monitoring and managing system performance, such as rate limiting and backpressure mechanisms. (Note: The ingestion framework uses limit size quues which block when full which may act as back pressure mechanism but needs to be tested)
 
 ## Operability  and troubleshoot ability 
  
 ### Monitoring and Logging
-API should expose essential metrics and logs for real-time and post-analysis.
+API should expose essential metrics and logs for real-time and post-analysis for each data source. 
 
 ### Audit Trails
 API should keep logs for activities like data extraction, errors, and access records.
 
 ### Alerting Mechanisms
-Facilitate real-time alerts for high error rates or resource overuse.
-
-### Rollback and Versioning
-Support for rollbacks and versioning for data and configurations should be present.
+Facilitate real-time alerts for high error rates or resource overuse, number of failures to connect to sources, error messages for each source/stream failure.
 
 ### Self-Healing
-Auto-recovery for transient errors should be possible to be built in.
+Auto-recovery for transient errors should be possible to be built in but not necessarily in first versions
 
 ### Documentation
 Provide concise operator-specific documentation for troubleshooting and best practices.
