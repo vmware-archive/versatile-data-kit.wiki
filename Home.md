@@ -1,10 +1,12 @@
+<br>
+
 <p align="center">
-  <span> One framework to🧑‍💻 Develop </span> <span> ▶️ Deploy </span> <span>and 📊 Operate </span> <br>
+  <span> Versatile Data Kit - one framework to🧑‍💻 Develop </span> <span> ▶️ Deploy </span> <span>and 📊 Operate </span> <br>
    <span>data workflows with Python and SQL<span>
+</p>
 
 
-
-<details>
+<details align="center">
 <summary><h2>:arrow_right: Introduction</h1></summary>
 
   - [[Getting Started]]
@@ -15,7 +17,7 @@
 
 </details>
 
-<details>
+<details align="center">
 <summary><h2>:arrow_right: User Guide</h1></summary>
 
 - [[Overview | User-Guide#overview]]
@@ -32,9 +34,9 @@
 - [[Resiliency | User-Guide#resiliency]]
 - [[Data Jobs Development Workflow | User-Guide#data-jobs-development-workflow]]
 
-</details>
+</details align="center">
 
-<details>
+<details align="center">
 <summary><h2>:arrow_right: Community</h1></summary>
 <ul>
   <li>[[Community Meetings]]</li>  
@@ -44,7 +46,7 @@
 
 </details>
 
-<details>
+<details align="center">
 <summary><h2>:arrow_right: Contacts</h1></summary>
 <ul>
   <li><a href="https://github.com/vmware/versatile-data-kit/issues/new/choose">Open an issue</a></li>
