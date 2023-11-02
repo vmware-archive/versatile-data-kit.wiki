@@ -1,10 +1,10 @@
 Welcome to the Versaile Data Kit wiki!
 
-Versatile Data Kit (VDK) is a data framework that enables Data Engineers to
+Versatile Data Kit (VDK) is a one framework to
 
  🧑‍💻 develop,<br>
- ▶️ run,<br>
- 📊 and manage data workloads, aka [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job)<br>
+ ▶️ deploy,<br>
+ 📊 and operate [data jobs](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job)<br>
 
 # What Problem Does Versatile Data Kit Solve?
 
