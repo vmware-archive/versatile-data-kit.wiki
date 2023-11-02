@@ -1,3 +1,11 @@
+# What Problem Does Versatile Data Kit Solve?
+
+* Ingest data from different sources.
+* Use Python/SQL and VDK templates to transform data.
+* Package, version, and deploy data applications while dealing with credentials, retries, and reconnects.
+* Provide built-in monitoring and smart notification capabilities.
+* Track code and data modifications for quicker troubleshooting and version rollback.
+
 # Installation 
 ➡️ See the [[Installation]] for more details.
 
