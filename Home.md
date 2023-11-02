@@ -1,7 +1,7 @@
 <p align="center">
   <span> One framework to🧑‍💻 Develop </span> <span> ▶️ Deploy </span> <span>and 📊 Operate </span> <br>
    <span>data workflows with Python and SQL<span>
-</p>
+
 
 
 <details>
