@@ -41,7 +41,7 @@
 <ul>
   <li>[[Community Meetings]]</li>  
   <li>[[All Resources | Resources]]</li>
-  <li><a href="https://www.youtube.com/@versatiledatakit8891/playlists">Youtube playlists</a></li>
+  <li><a href="https://www.youtube.com/@versatiledatakit/playlists">Youtube playlists</a></li>
 </ul>
 
 </details>
