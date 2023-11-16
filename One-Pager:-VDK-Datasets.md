@@ -87,7 +87,7 @@ But we if we can move first we can corner small segment.
 
 # Risks 
 
-* A lot of ML projects are still very immature so likelihood people still struggle with finding GPU servers , setting up the training algorithms, so while dataset prep and creation is important it may not be a priority for them yet. 
+* A lot of ML projects are still very immature so likelihood organization still struggle with finding GPU servers and setting them up, learning how to do the training itself (what algorithms, setup), so while dataset prep and creation is important it may not be a priority for them yet. 
 
 
 # Summary 
