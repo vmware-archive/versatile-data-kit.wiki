@@ -12,6 +12,9 @@ The ideal solution would meet the following requirements
 4. Must support distributed training to handle training larger models
 5. Visibility into running job
 6. Sensible configuration out of the box
+7. I write the code in intellij/pycharm like I am used to. I use git like I am use to. I have many classes, way to many to fix in a notebook.
+8. Auditable
+9. Reproducible
 
 
 # Existing solutions 🔍
