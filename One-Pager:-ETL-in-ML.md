@@ -63,7 +63,7 @@ The datasets and job are rarely deployed sitting in a notebook server (be it clo
 
 * Automation: This reduces manual intervention, ensures consistency in data preparation, and saves time, making it easier to iterate and experiment with ML models.
   * Single click deploy
-  * Notebook productionization and automation 
+  * Notebook productionization and automation would mean ML protyping and exploraty data analysis can move to production very fast.
   * The Kubernetes-based architecture ensures that VDK can scale efficiently, handling growing data demands typical in AI and ML projects
 
 ## Monitoring and Maintenance phase
