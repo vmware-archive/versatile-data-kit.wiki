@@ -60,6 +60,7 @@ But we if we can move first we can corner small segment.
 * Standardized Data Extraction (provide by Data Source Plugins)
   * VDK's plugin architecture enables standardized extraction from diverse data sources. 
     This approach simplifies the integration of all kinds of data, mitigating the challenge of data format diversity.
+    This enables to use standard(open source) way for extracting data while the data itself is kept entirely private. 
 * Adaptability to Evolving Sources
   * The ability to rapidly develop and integrate new plugins allows VDK to adapt to evolving data sources, 
     This ensures that the datasets remain relevant and up-to-date.
