@@ -114,4 +114,9 @@ This really provides the customer with the best of both worlds and a great solut
    2. Traffic to the project will jump
    3. Customer interest will jump
 4. as a by product VDK becomes more than just the platform to run ETL tasks on. It becomes a tool to run complex python/k8s projects on which is 100 times more powerful. It positions it well for the future.
-   5. We could even do stuff like install the spark operator on the cluster and then handle spark jobs in a similar manner
+5. We could even do stuff like install the spark operator on the cluster and then handle spark jobs in a similar manner
+
+
+
+'In the middle of difficulty lies opportunity.' - Albert Einstein. 
+
