@@ -73,12 +73,13 @@ But we if we can move first we can corner small segment.
 * Incremental Extraction:
   * Through plugins, VDK supports incremental data extraction, which is crucial for managing large volumes of data efficiently.
    This feature helps in minimizing data redundancy and optimizing resource usage.
-* Notebook integration and the ability to directly write the ingestion flow in a notebook cell would speed up initial dataset creation 
+* ETL in a Notebook:
+  * The ability to directly write the (near codeless) ingestion flow in a notebook cell would speed up initial dataset creation 
   The user then can get a data frame with the data and further manipulate it (clean it, filter it for their specific use case)
 
 ## Improving Data Quality
 * Quick error triaging
-  * VDK's mechanims and hooks for automatic error recovery and error categorization streamlines first error triaging routing to correct channel if it cannot self-heal.
+  * VDK's mechanisms and hooks for automatic error recovery and error categorization streamlines first error triaging routing to correct channel if it cannot self-heal.
 * Error Detection and Handling:
   * By identifying and addressing errors early in the data pipeline, VDK ensures the creation of high-quality datasets.
 * Metadata and Metrics Integration: 
