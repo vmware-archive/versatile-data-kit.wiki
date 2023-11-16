@@ -5,8 +5,7 @@ With the Versatile Data Kit (VDK), we propose an innovative solution that stream
 ensuring data integrity and providing transparency and traceability. 
 
 Data platforms like HuggingFace offer a plethora of ready-to-use datasets, but there is a glaring gap in facilitating user-generated datasets. 
-Users encounter multiple hurdles in creating and managing datasets that can come from diverse sources like traditional databases, streaming platforms, cloud storage, or REST APIs. V
-DK aims to simplify and streamline the ingestion process with a Data Source Ingestion feature.
+Users encounter multiple hurdles in creating and managing datasets that can come from diverse sources like traditional databases, streaming platforms, cloud storage, or REST APIs. VDK aims to simplify and streamline the ingestion process with a Data Source Ingestion feature.
 
 # Personas
 * Extension (Plugin) Developer . The developers building different data source plugins
