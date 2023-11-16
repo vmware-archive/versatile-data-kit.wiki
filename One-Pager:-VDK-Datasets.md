@@ -68,11 +68,13 @@ But we if we can move first we can corner small segment.
 ## Streamlining Inefficient ETL Processes:
 
 * Automated ETL Workflow:
-  * VDK reduces the manual effort in ETL processes by automating data extraction, transformation, and loading. 
+  * VDK reduces the manual effort in ETL processes by automating data extraction, and loading. 
     This automation reduces human error and speeds up the ETL process, leading to more efficient dataset creation.
 * Incremental Extraction:
   * Through plugins, VDK supports incremental data extraction, which is crucial for managing large volumes of data efficiently.
    This feature helps in minimizing data redundancy and optimizing resource usage.
+* Notebook integration and the ability to directly write the ingestion flow in a notebook cell would speed up initial dataset creation 
+  The user then can get a data frame with the data and further manipulate it (clean it, filter it for their specific use case)
 
 ## Improving Data Quality
 * Quick error triaging
