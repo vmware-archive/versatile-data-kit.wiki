@@ -85,6 +85,11 @@ But we if we can move first we can corner small segment.
   * A capability to generate detailed reports for each data import enhances the traceability of the data journey
 
 
+# Risks 
+
+* A lot of ML projects are still very immature so likelihood people still struggle with finding GPU servers , setting up the training algorithms, so while dataset prep and creation is important it may not be a priority for them yet. 
+
+
 # Summary 
 
 * For Plugin Developers The Data Sources Plugin API should allow developers to create versatile data source plugins with built-in features for secure connections and data filtering.
