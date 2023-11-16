@@ -1,5 +1,5 @@
 
-# The problem
+# The problem 🧩
 
 Users don't know where or how to run their machine learning jobs, this problem is particularly exacerbated when it comes to distribution jobs.
 At the moment there are multiple solutions.
@@ -14,14 +14,14 @@ The ideal solution would meet the following requirements
 6. Sensible configuration out of the box
 
 
-# Existing solutions
+# Existing solutions 🔍
 
 ## Manually provision GPUs
 
 This is the approach that most teams will use to get started. Its messy and manual but it doesn't require deep knowledge of any extra frameworks tools etc and is guaranteed to work
 
 
-### Drawbacks
+### Drawbacks ⚠️
 1. Messy 
 2. Manual 
 3. Ad hoc
@@ -32,7 +32,7 @@ This is the approach absolutely massive teams will go with.
 Ray is extremely efficient. great support. great docs etc..
 
 
-### Drawbacks
+### Drawbacks ⚠️
 1. Ray require a cluster to be setup on your behalf
 2. Code needs to be custom written for Ray
 3. Has its own domain terminology which is actually quite complicated because the problems they are tackling are complicated. 
@@ -76,7 +76,7 @@ We also need to create a docker image and submit these to the cluster.
 Even for those with k8s experience this will be tedious. 
 For those without k8s experience this will be impossible.
 
-### Drawbacks
+### Drawbacks ⚠️
 1. Onus is on ML engineer to package yaml and docker for k8s deployment. Very far from single click deployments
 
 
@@ -101,12 +101,12 @@ This really provides the customer with the best of both worlds and a great solut
 
 
 
-# Risks
+# Risks 🚧
 1. Despite what the docs say we aren't able to get Kubeflow operators running without the rest of kubeflow. The installation would become to complex if we needed to install kubeflow as part of VDK. it needs to be optional
 2. VDK control plane is set up to run cron jobs. To support a different type of job definition could require an enormous amount of work.
 3. It deviates too much from our skill set. Issues arise that we aren't able to support because of a lack of distributed training knowledge on the team
 
-# Rewards
+# Rewards 🏆
 1. There is real value in this. Being able to run your ML training on your existing k8s infra is a game changer. In previous companies I would certainly have installed VDK if i had this feature
 2. It a unique situation where we can provide massive value from only a small amount of work. The reason being that kubeflow have built the operators handling all the complexity. It would seem crazy not to try capitalise on this
 3. From a VDK marketing perspective it will make our jobs much easier
