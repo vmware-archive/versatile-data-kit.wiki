@@ -37,8 +37,9 @@ Slightly adapted (merges the first two steps in CRISP-DM and adds Monitoringing/
 
 When it comes to data collection and preparation there not a lot of tools that can help make this efficiently. 
 Extracting and loading data is still semi manuial process where users use libraries like BeautifulSoup or requests or other and have to write the extraction logic themselves. 
-Those datasets are created using adhoc manual scripts that are hard to reproduce later, may not even be versioned controlled with few testing practices. 
+Those datasets are curated and transformed using adhoc manual scripts that are hard to reproduce later, may not even be versioned controlled with few testing practices. 
 This naturally leads to poor quality data used in a data modeling later. 
+The datasets and job are rarely deployed sitting in a notebook server (be it cloud or local). 
  
 # Needed capabilities from ETL tool like VDK can provide
 
