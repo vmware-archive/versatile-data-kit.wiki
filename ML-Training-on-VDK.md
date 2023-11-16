@@ -6,15 +6,15 @@ At the moment there are multiple solutions.
 
 The ideal solution would meet the following requirements
 
-1. Easy to run a simple ML job. when I make changes to my code or dataset I should be able to start a new training with one or two commands 
+1. Easy to run a simple ML job. 🚀 when I make changes to my code or dataset I should be able to start a new training with one or two commands 
 2. Huggingface/Pytorch tutorials can be run as is. We don't need to make modifications to the code for it to run on the solution
-3. The team don't need to learn about a new product and its terminology and there should be no vendor lock in
-4. Must support distributed training to handle training larger models
-5. Visibility into running job
-6. Sensible configuration out of the box
-7. I write the code in intellij/pycharm like I am used to. I use git like I am use to. I have many classes, way to many to fix in a notebook.
-8. Auditable
-9. Reproducible
+3. The team don't need to learn about a new product and its terminology and there should be no vendor lock in 🚫🤯
+4. Must support distributed training to handle training larger models 🌐 
+5. Visibility into running job 👁️‍🗨️
+6. Sensible configuration out of the box 📦✅
+7. I write the code in intellij/pycharm like I am used to. I use git like I am use to. I have many classes, way to many to fix in a notebook. 💻🔧
+8. Auditable 🔍
+9. Reproducible 🔄 
 
 
 # Existing solutions 🔍
