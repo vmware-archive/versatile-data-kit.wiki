@@ -111,7 +111,7 @@ This really provides the customer with the best of both worlds and a great solut
 
 # Rewards 🏆
 1. There is real value in this. Being able to run your ML training on your existing k8s infra is a game changer. In previous companies I would certainly have installed VDK if i had this feature
-2. It a unique situation where we can provide massive value from only a small amount of work. The reason being that kubeflow have built the operators handling all the complexity. It would seem crazy not to try capitalise on this
+2. Its a unique situation where we can provide massive value from only a small amount of work. The reason being that kubeflow have built the operators handling all the complexity. It would seem crazy not to try capitalise on this
 3. From a VDK marketing perspective it will make our jobs much easier
    1. Blogs in distributed training will be much more interesting
    2. Traffic to the project will jump
