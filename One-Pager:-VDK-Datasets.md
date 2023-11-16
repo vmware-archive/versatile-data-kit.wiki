@@ -90,7 +90,8 @@ But we if we can move first we can corner small segment.
 # Risks 
 
 * A lot of ML projects are still very immature so likelihood organization still struggle with finding GPU servers and setting them up, learning how to do the training itself (what algorithms, setup), so while dataset prep and creation is important it may not be a priority for them yet. 
-
+* The POC gather metadata but where would metrics and metadata be stored and how report would be generated is not decided yet
+* The debugging workflow. It's important to be able to capture data frame of the source and allow users to either build new data source on top of the original easily with their own business logic for filtering/cleaning. 
 
 # Summary 
 
