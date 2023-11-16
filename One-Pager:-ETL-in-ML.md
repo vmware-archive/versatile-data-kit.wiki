@@ -78,3 +78,4 @@ The datasets and job are rarely deployed sitting in a notebook server (be it clo
 * Most of the data is binary type of data (text files, audio/video files) expect associated metadata which is record structure (think json). While VDK focus is on relational/record-structure data ingestion and transformation.
 * Transformations on that type of data are more frequently done with pandas or pyspark or similar tool. VDK focus is on SQL
 * Lineage and Data Sources are still POC
+* For Deployment/Monitoring parts VDK Control Service is not effortless to install on Cloud (it's not single click which cloud users are accustomed to). 
