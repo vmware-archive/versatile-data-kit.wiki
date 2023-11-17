@@ -126,4 +126,5 @@ This really provides the customer with the best of both worlds and a great solut
 4. Have VDK deploy this docker image and a custom yaml to the cluster. Make sure everything runs correct.
 5. Update control plane to be able to find this type of job and monitor its health.
 
-
+# Final Quote
+'In the middle of difficulty lies opportunity.' - Albert Einstein.
