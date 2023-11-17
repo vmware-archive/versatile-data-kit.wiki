@@ -119,7 +119,12 @@ This really provides the customer with the best of both worlds and a great solut
 4. as a by product VDK becomes more than just the platform to run ETL tasks on. It becomes a tool to run complex python/k8s projects on which is 100 times more powerful. It positions it well for the future.
 5. We could even do stuff like install the spark operator on the cluster and then handle spark jobs in a similar manner
 
-
+# Next steps
+1. Package a job and run it on kubeflow
+2. Run that same job on an k8s installation with only the operators
+3. Have VDK control plane package a pytoch job for us into a docker image. 
+4. Have VDK deploy this docker image and a custom yaml to the cluster. Make sure everything runs correct.
+5. Update control plane to be able to find this type of job and monitor its health.
 
 # Final Quote
 
