@@ -41,7 +41,8 @@ This page assumes you have already created a job both locally and in the cloud a
 
 - From the menu bar at the top, open the VDK section and select the 'Deploy' option.
 
-![VDK dropdown menu](https://github.com/vmware/versatile-data-kit/assets/45939426/1e09db38-2f15-42c5-886a-fd4104fce8e0)
+![VDK dropdown menu](https://github.com/vmware/versatile-data-kit/assets/36246462/97339c10-7a54-4d45-a8d0-84b7ec021f13)
+
 
 ### 2. Filling Deployment Information
 
