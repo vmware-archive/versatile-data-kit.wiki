@@ -60,6 +60,6 @@ This is a significant step in your journey with the Versatile Data Kit, and we h
 ## What's Next?
 
 If you're just starting out, don’t stop here!
-Proceed to [Develop a Job from Jupyter Guide](tutorial.md) to continue developing your newly created job!
+Proceed to [Develop a Job from Jupyter Guide](https://github.com/vmware/versatile-data-kit/wiki/Develop-a-Data-Job-through-the-Jupyter-UI) to continue developing your newly created job!
 
 Explore further with the [VDK Examples list](https://github.com/vmware/versatile-data-kit/wiki/Examples).
