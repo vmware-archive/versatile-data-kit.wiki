@@ -56,15 +56,21 @@ Use Case Example:
 - Plugin Github API Extractor: Extends httpExtractor to tailor the request and response specifically for GitHub APIs.
 
 
-### Parsing 
+### Data Format 
 
 #### Diverse Data Format Support
 
-The API should support extraction in various data formats (JSON, CSV, XML, etc.).
+The API should support extraction in various data formats (JSON, CSV, XML, paruqet, video, audio, text etc.).
 
 Considering that we can have multiple data sources that are pared the same - E.g Twitter Source, Salesforce source, and many more web apps as sources would likely be json. So this should be decoupled.
 
-## Data Source User API 
+This is an important requirement because the data sources must be suitable for ML and LLM pipelines where data tends to be non-relational / binary type of data. This is also differentiating with existing solutions like Airbyte or Stitch which are focused on "record" (or relational) type of data (rows and columns). 
+
+#### Easy to integrate with existing open source data ingestion solutions 
+
+Airbyte and singer.io provide a pletoria of data sources for BI use cases. So people should continue being able to use them. 
+
+## Data Source User facing APIs 
 
 Target Persona: Data user
 
