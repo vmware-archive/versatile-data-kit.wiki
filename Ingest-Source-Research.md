@@ -204,14 +204,36 @@ with DataFlowInput(job_input) as flow_input:
 ### Using TOML File
 
 ```toml
-[sources.auto]
-name="auto-generated-data"
-config={}
-[destinations.auto-dest]
-method="memory"
+
+# Data Source Configuration
+[sources.yourSourceId]
+## Data Source Name. Installed dta sources can be seen using vdk data-sources --list
+name = "<data-source-name>"
+## The singer tap we will use
+config = {
+    ## Set the configuration for the data source. 
+    ## You can see what config options are supported with vdk data-sources --config <data-source-name>
+}
+
+# repeat this for as many sources you want
+
+
+# Data Destination Configuration. 
+## Ingestion methods and targets are the same one as those accepted by send_object_for_ingestion
+## See https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py#L183
+[destinations.yourDestinationId]
+## the only required filed is method
+method = "<method-name>"
+## Optionally specify target 
+## target =
+
+
+# repeat this for as many destinations you want
+
+# Data Flows from Source to Destination
 [[flows]]
-from="auto"
-to="auto-dest"
+from = "yourSourceId"
+
 ```
 
 
