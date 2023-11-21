@@ -9,13 +9,13 @@ Examples use cases solved with Versatile Data Kit:
 
 ### Ingestion using Flow API (Alpha)
 
-Simple Flow based API where you can ingest using only configuration 
+> Simple Flow based API where you can ingest using only configuration 
 
 - [VDK Ingest Tutorial Notebook](https://bit.ly/vdk-ingest)
 
 ### Ingestion using Python Ingester send APIs
 
-This is more "low" level and advanced API but provides more power
+> This is a more "low" level and advanced API but provides more power
 
 - [[Ingesting data from REST API into Database]]
 - [[Ingesting data from DB into Database]]
