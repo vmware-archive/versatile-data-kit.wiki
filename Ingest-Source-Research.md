@@ -127,7 +127,7 @@ Auto-recovery for transient errors should be possible to be built in but not nec
 ### Documentation
 Provide concise operator-specific documentation for troubleshooting and best practices.
 
-# Ideas
+# Design
 
 ## Concepts 
 
