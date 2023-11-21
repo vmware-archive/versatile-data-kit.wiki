@@ -9,7 +9,7 @@ Examples use cases solved with Versatile Data Kit:
 
 ### Ingestion using Flow API (Alpha)
 
-> Simple Flow based API where you can ingest using only configuration 
+> Simple Flow-based API where you can ingest using only configuration. It's an alpha so it's not stable, yet.
 
 - [VDK Ingest Tutorial Notebook](https://bit.ly/vdk-ingest)
 
