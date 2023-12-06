@@ -1,4 +1,4 @@
-# Next Meeting - 29th of November 16:00 CET
+# Next Meeting - 6thth of December 16:00 CET
 
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
@@ -8,8 +8,11 @@ _Please don't hesitate to start a conversation.<br>_
 _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
 
 0. quick intro of VDK, the team, and people who have been working/using VDK
-1. Latest Release (Antoni)
-2. 
+1. Latest Release? (Stanley)
+2. VDK Roadmap for ML Projects
+
+In this community meeting, [Paul Murphy](https://www.linkedin.com/in/paul-murphy-0278a83a/) will present how VDK will be able to help with all aspects of ML workflows.
+We'll discuss the benefits of running your data creation and model training on the platform and all the benefits you will get!!
 
 
 ## Streamlining Dataset Creation and Debugging in AI/Data Models - [Watch Recording](https://youtu.be/WPH3FbgOA_8)
