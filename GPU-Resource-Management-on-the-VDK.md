@@ -48,7 +48,7 @@ The ideal pod layout would look like
 |Node name| pod state|resource state | has resources to run team 2s job |
 |--------| ------|-------|------| 
 | Node 1 |Running 3 Team 1 jobs |(9 cores in use, 1 free) | ❌ |
-| Node 2 |Running 2 Team 1 jobs | (6 cores in use, 1 free) | ❌ |
+| Node 2 |Running 3 Team 1 jobs | (9 cores in use, 1 free) | ❌ |
 |Node 3 | Empty, this is able to take a job from team 2 | (0 cores in use, 10 free)| ✅ |
 | Node 4|Empty, this is able to take a job from team 2|(0 cores in use, 10 free)| ✅ |
 
