@@ -73,6 +73,8 @@ Some of this functionality could be build by a k8s admin.
 For example they could assign namespaces to teams and create a resourceQuote per namespace. 
 This addresses problem 1. But it doesn't address fragmentation issues or allowing over quota. 
 
+**This solution will cost your company a lot of money holding onto extra resources because of fragementation and not supporting over quota **
+
 
 
 # Why is VDK well positioned?
