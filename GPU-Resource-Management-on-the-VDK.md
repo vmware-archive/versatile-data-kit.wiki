@@ -12,27 +12,27 @@ We want to ensure the following:
 ## Teams are only using their fare share of the available resources 🤝
 
 ### Problem Scenario 1: The greedy team 🐷🖥️ 
-There are 4 GPU nodes with 10 cores each on your k8s cluster. The total available GPU cores is 40. 
+There are 4 GPU nodes with 10 cuda devices each on your k8s cluster. The total available GPU cuda devices is 40. 
 
-There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
+There are 2 teams sharing this cluster. you tell them to only use 20 cuda devices each.
 
-However team A consumes 30 cores leaving team B to only be able to access 10 of its allocated 20. 
+However team A consumes 30 cuda devices leaving team B to only be able to access 10 of its allocated 20. 
 
-This is really frustrating for Team B and there is no automated or obvious recourse they can take to reclaim the 10 cores the are missing
+This is really frustrating for Team B and there is no automated or obvious recourse they can take to reclaim the 10 cuda devices the are missing
 
 
 ## Available GPU don't become fragmented across nodes 💻🧩
 
 ### Problem Scenario 2: Fragmentation hell 😵‍💫 
-There are 4 GPU nodes with 10 cores each on your k8s cluster. The total available GPU cores is 40. 
+There are 4 GPU nodes with 10 cuda devices each on your k8s cluster. The total available GPU cuda devices is 40. 
 
-There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
+There are 2 teams sharing this cluster. you tell them to only use 20 cuda devices each.
 
 Both teams are respectful of this. Team A works with smaller models and team B works with bigger models. 
 
-Team A deploy 6 training each using 3 cores for a total of 18 consumed cores. 
+Team A deploy 6 training each using 3 cuda devices for a total of 18 consumed cuda devices. 
 
-Team B goes to deploy a model which needs 8 cores. Of course they expect this to be able to run. Officially they have 20 cores free. 
+Team B goes to deploy a model which needs 8 cuda devices. Of course they expect this to be able to run. Officially they have 20 cuda devices free. 
 However this job fails to start. 
 
 
@@ -43,10 +43,10 @@ When we look at the pod layout on the nodes we see
 
 |Node name| pod state|resource state | has resources to run team Bs job | 
 |--------| ------|-------|----------| 
-| Node 1 |Running 2 Team A jobs | (6 cores in use, 4 free)| ❌  |
-| Node 2 |Running 2 Team A jobs| (6 cores in use, 4 free) | ❌ |
-| Node 3 | Running 1 Team A job| (3 cores in use, 7 free) | ❌ |
-| Node 4 |Running 1 Team A job | (3 cores in use, 7 free) | ❌ |
+| Node 1 |Running 2 Team A jobs | (6 cuda devices in use, 4 free)| ❌  |
+| Node 2 |Running 2 Team A jobs| (6 cuda devices in use, 4 free) | ❌ |
+| Node 3 | Running 1 Team A job| (3 cuda devices in use, 7 free) | ❌ |
+| Node 4 |Running 1 Team A job | (3 cuda devices in use, 7 free) | ❌ |
 
 
 
@@ -55,18 +55,18 @@ The ideal pod layout would look like
 
 |Node name| pod state|resource state | has resources to run team B's job |
 |--------| ------|-------|------| 
-| Node 1 |Running 3 Team A jobs |(9 cores in use, 1 free) | ❌ |
-| Node 2 |Running 3 Team A jobs | (9 cores in use, 1 free) | ❌ |
-|Node 3 | Empty, this is able to take a job from team B | (0 cores in use, 10 free)| ✅ |
-| Node 4|Empty, this is able to take a job from team B|(0 cores in use, 10 free)| ✅ |
+| Node 1 |Running 3 Team A jobs |(9 cuda devices in use, 1 free) | ❌ |
+| Node 2 |Running 3 Team A jobs | (9 cuda devices in use, 1 free) | ❌ |
+|Node 3 | Empty, this is able to take a job from team B | (0 cuda devices in use, 10 free)| ✅ |
+| Node 4|Empty, this is able to take a job from team B|(0 cuda devices in use, 10 free)| ✅ |
 
 
 ## Resources should never sit idle if there is actual demand for them 🚫 🏭
 
 ### Problem Scenario 3: Blocked from using available resources
-There are 4 GPU nodes with 10 cores each on your k8s cluster. The total available GPU cores is 40. 
+There are 4 GPU nodes with 10 cuda devices each on your k8s cluster. The total available GPU cuda devices is 40. 
 
-There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
+There are 2 teams sharing this cluster. you tell them to only use 20 cuda devices each.
 
 Team A has used up all of its GPUs on training. 
 
