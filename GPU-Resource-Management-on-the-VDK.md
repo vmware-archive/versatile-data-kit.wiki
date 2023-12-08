@@ -16,9 +16,9 @@ There are 4 GPU nodes with 10 cores each on your k8s cluster. The total availabl
 
 There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
 
-However team 1 consumes 30 cores leaving team 2 to only be able to access 10 of its allocated 20. 
+However team A consumes 30 cores leaving team B to only be able to access 10 of its allocated 20. 
 
-This is really frustrating for Team 2 and there is no automated or obvious recourse they can take to reclaim the 10 cores the are missing
+This is really frustrating for Team B and there is no automated or obvious recourse they can take to reclaim the 10 cores the are missing
 
 
 ## Available GPU don't become fragmented across nodes 💻🧩
@@ -28,11 +28,11 @@ There are 4 GPU nodes with 10 cores each on your k8s cluster. The total availabl
 
 There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
 
-Both teams are respectful of this. Team 1 works with smaller models and team 2 works with bigger models. 
+Both teams are respectful of this. Team A works with smaller models and team B works with bigger models. 
 
-Team 1 deploy 6 training each using 3 cores for a total of 18 consumed cores. 
+Team A deploy 6 training each using 3 cores for a total of 18 consumed cores. 
 
-Team 2 goes to deploy a model which needs 8 cores. Of course they expect this to be able to run. Officially they have 20 cores free. 
+Team B goes to deploy a model which needs 8 cores. Of course they expect this to be able to run. Officially they have 20 cores free. 
 However this job fails to start. 
 
 
@@ -41,24 +41,24 @@ Why does it fail to start?
 When we look at the pod layout on the nodes we see 
 
 
-|Node name| pod state|resource state | has resources to run team 2s job | 
+|Node name| pod state|resource state | has resources to run team Bs job | 
 |--------| ------|-------|----------| 
-| Node 1 |Running 2 Team 1 jobs | (6 cores in use, 4 free)| ❌  |
-| Node 2 |Running 2 Team 1 jobs| (6 cores in use, 4 free) | ❌ |
-| Node 3 | Running 1 Team 1 job| (3 cores in use, 7 free) | ❌ |
-| Node 4 |Running 1 Team 1 job | (3 cores in use, 7 free) | ❌ |
+| Node 1 |Running 2 Team A jobs | (6 cores in use, 4 free)| ❌  |
+| Node 2 |Running 2 Team A jobs| (6 cores in use, 4 free) | ❌ |
+| Node 3 | Running 1 Team A job| (3 cores in use, 7 free) | ❌ |
+| Node 4 |Running 1 Team A job | (3 cores in use, 7 free) | ❌ |
 
 
 
-This is really frustrating because we want it to pack jobs onto the same nodes where possible so that there is a single block of 8 GPUs free for Team 2 to consume. 
+This is really frustrating because we want it to pack jobs onto the same nodes where possible so that there is a single block of 8 GPUs free for Team B to consume. 
 The ideal pod layout would look like 
 
-|Node name| pod state|resource state | has resources to run team 2s job |
+|Node name| pod state|resource state | has resources to run team B's job |
 |--------| ------|-------|------| 
-| Node 1 |Running 3 Team 1 jobs |(9 cores in use, 1 free) | ❌ |
-| Node 2 |Running 3 Team 1 jobs | (9 cores in use, 1 free) | ❌ |
-|Node 3 | Empty, this is able to take a job from team 2 | (0 cores in use, 10 free)| ✅ |
-| Node 4|Empty, this is able to take a job from team 2|(0 cores in use, 10 free)| ✅ |
+| Node 1 |Running 3 Team A jobs |(9 cores in use, 1 free) | ❌ |
+| Node 2 |Running 3 Team A jobs | (9 cores in use, 1 free) | ❌ |
+|Node 3 | Empty, this is able to take a job from team B | (0 cores in use, 10 free)| ✅ |
+| Node 4|Empty, this is able to take a job from team B|(0 cores in use, 10 free)| ✅ |
 
 
 ## Resources should never sit idle if there is actual demand for them 🚫 🏭
@@ -68,13 +68,13 @@ There are 4 GPU nodes with 10 cores each on your k8s cluster. The total availabl
 
 There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
 
-Team 1 has used up all of its GPUs on training. 
+Team A has used up all of its GPUs on training. 
 
-Team 2 are focusing on one model at the moment and often aren't using most of their allocated resources. 
+Team B are focusing on one model at the moment and often aren't using most of their allocated resources. 
 
 
 
-It is senseless to leave the GPU sitting idle. Team 1 should be able to consume the resources that belong to the other team under the knowledge that they could be pushed off them at anytime. As long as they are checkpointing the training often this shouldn't be an issue. 
+It is senseless to leave the GPU sitting idle. Team A should be able to consume the resources that belong to the other team under the knowledge that they could be pushed off them at anytime. As long as they are checkpointing the training often this shouldn't be an issue. 
 
 
 
