@@ -13,7 +13,9 @@ We want to ensure the following:
 
 ### Problem Scenario 1: The greedy team 🐷🖥️ 
 There are 4 GPU nodes with 10 cores each on your k8s cluster. The total available GPU cores is 40. 
+
 There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
+
 However team 1 consumes 30 cores leaving team 2 to only be able to access 10 of its allocated 20. 
 
 This is really frustrating for Team 2 and there is no automated or obvious recourse they can take to reclaim the 10 cores the are missing
@@ -23,11 +25,17 @@ This is really frustrating for Team 2 and there is no automated or obvious recou
 
 ### Problem Scenario 2: Fragmentation hell 😵‍💫 
 There are 4 GPU nodes with 10 cores each on your k8s cluster. The total available GPU cores is 40. 
+
 There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
+
 Both teams are respectful of this. Team 1 works with smaller models and team 2 works with bigger models. 
+
 Team 1 deploy 6 training each using 3 cores for a total of 18 consumed cores. 
+
 Team 2 goes to deploy a model which needs 8 cores. Of course they expect this to be able to run. Officially they have 20 cores free. 
 However this job fails to start. 
+
+
 Why does it fail to start? 
 
 When we look at the pod layout on the nodes we see 
@@ -57,9 +65,15 @@ The ideal pod layout would look like
 
 ### Problem Scenario 3: Blocked from using available resources
 There are 4 GPU nodes with 10 cores each on your k8s cluster. The total available GPU cores is 40. 
+
 There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
+
 Team 1 has used up all of its GPUs on training. 
+
 Team 2 are focusing on one model at the moment and often aren't using most of their allocated resources. 
+
+
+
 It is senseless to leave the GPU sitting idle. Team 1 should be able to consume the resources that belong to the other team under the knowledge that they could be pushed off them at anytime. As long as they are checkpointing the training often this shouldn't be an issue. 
 
 
@@ -73,7 +87,7 @@ Some of this functionality could be build by a k8s admin.
 For example they could assign namespaces to teams and create a resourceQuote per namespace. 
 This addresses problem 1. But it doesn't address fragmentation issues or allowing over quota. 
 
-**This solution will cost your company a lot of money holding onto extra resources because of fragementation and not supporting over quota **
+**This solution will cost your company a lot of money holding onto extra resources because of fragementation and not supporting over quota**
 
 
 
