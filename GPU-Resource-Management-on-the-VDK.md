@@ -78,10 +78,13 @@ This addresses problem 1. But it doesn't address fragmentation issues or allowin
 
 
 # Why is VDK well positioned?
-VDK control plane is a system that monitors your kubernetes cluster. 
-When it is deploying a job it dynamically builds the k8s yaml files. This allows it to dynamically deal with fragmentation.
-At deploy time we can look at which nodes have free resources and select the most appropriate node by dynamically adding node affinity to the job right before it is deployed.  
-The same is true for over quota. If there are free resources we can let a team run extra work. 
+Current VDK control plane impl: 
+1. Currently it is a system that monitors your kubernetes cluster. It listens for jobs created, finished etc..
+2. When it is deploying a job it dynamically builds the k8s yaml files
+
+These is powerful functionality to build on:
+1. This allows it to dynamically deal with fragmentation. At deploy time we can look at which nodes have free resources and select the most appropriate node by dynamically adding node affinity to the job right before it is deployed.  
+2. The same is true for over quota. If there are free resources we can let a team run extra work. 
 When a team which has free resources goes to deploy a job and there are no free resources on the cluster we can scan the cluster and kill a job of a team which is over quota. 
 
 
