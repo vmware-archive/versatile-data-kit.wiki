@@ -55,7 +55,7 @@ The ideal pod layout would look like
 
 ## Resources should never sit idle if there is actual demand for them 🚫 🏭
 
-### Problem Scenario 2: Blocked from using available resources
+### Problem Scenario 3: Blocked from using available resources
 There are 4 GPU nodes with 10 cores each on your k8s cluster. The total available GPU cores is 40. 
 There are 2 teams sharing this cluster. you tell them to only use 20 cores each.
 Team 1 has used up all of its GPUs on training. 
