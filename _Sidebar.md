@@ -1,12 +1,52 @@
 [**HOME**](Home)
 
-SDK - Develop data jobs
+SDK - Develop Data Jobs
 - [[Getting Started]]
 - [[Installation]]
 - [[First Data Job]]
 - [[Examples]]
-- [[Key Concepts]]
 - [[Dictionary]]
+<details>
+<summary>[[SDK Key Concepts]]</summary>
+
+- [[Data Job]]
+- [[Ingestion]]
+- [[Transformation]]
+- [[Managed DB Connections]]
+- [[Properties]]
+- [[Templates]]
+- [[Configuration]]
+
+</details>
+
+Control Service - Deploy Data Jobs
+- [[Overview]]
+- [[Installation]]
+- [[Getting Started]]
+<details>
+<summary>[[Operations UI]]</summary>
+
+- [[UI Overview]]
+- [[UI Installation]]
+- [[UI Getting Started]]
+
+</details>
+<details>
+<summary>[[Control Service - Key Concepts]]</summary>
+
+- [[Execution]]
+- [[Deployment]]
+- [[Production]]
+
+</details>
+
+Plugins
+- [[Overview]]
+- [[Installation]]
+- [[Develop Plugins]]
+- [[DAGs]]
+- [[Lineage]]
+- [[Jupyter]]
 
 User Guide
 <details>
