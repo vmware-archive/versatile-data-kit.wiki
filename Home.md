@@ -1,23 +1,40 @@
-<br>
+*** 
 
 <p align="center">
   <span> Versatile Data Kit - one framework to🧑‍💻 Develop </span> <span> ▶️ Deploy </span> <span>and 📊 Operate </span> <br>
    <span>data workflows with Python and SQL<span>
 </p>
 
+***
 
-<details align="center">
-<summary><h2>:arrow_right: Introduction</h1></summary>
 
-  - [[Getting Started]]
-  - [[Installation]]
-  - [[First Data Job]]
-  - [[Examples]]
-  - [[Dictionary]]
+<details>
+<summary><h2>:arrow_right: SDK - develop your data jobs</h1></summary>
+
+- [[Getting Started]]
+- [[Installation]]
+- [[First Data Job]]
+- [[Examples]]
+- [[Key Concepts]]
+- [[Dictionary]]
 
 </details>
 
-<details align="center">
+
+<details>
+<summary><h2>:arrow_right: Control Service - deploy your data jobs</h1></summary>
+
+
+</details>
+
+<details>
+
+<summary><h2>:arrow_right: Plugins</h1></summary>
+
+
+</details>
+
+<details>
 <summary><h2>:arrow_right: User Guide</h1></summary>
 
 - [[Overview | User-Guide#overview]]
@@ -34,9 +51,9 @@
 - [[Resiliency | User-Guide#resiliency]]
 - [[Data Jobs Development Workflow | User-Guide#data-jobs-development-workflow]]
 
-</details align="center">
+</details>
 
-<details align="center">
+<details>
 <summary><h2>:arrow_right: Community</h1></summary>
 <ul>
   <li>[[Community Meetings]]</li>  
@@ -44,9 +61,10 @@
   <li><a href="https://www.youtube.com/@versatiledatakit/playlists">Youtube playlists</a></li>
 </ul>
 
+
 </details>
 
-<details align="center">
+<details>
 <summary><h2>:arrow_right: Support</h1></summary>
 <ul>
   <li><a href="https://github.com/vmware/versatile-data-kit/issues/new/choose">Open an issue</a></li>
