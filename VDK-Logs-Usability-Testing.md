@@ -32,8 +32,10 @@ Data processing job within VDK that is intentionally designed to fail due to a c
 
 ## Task for Participants:
 1. **Run the Job**: Instruct participants to execute the data job.
-2. **Identify the Error**: Participants should use the logs to identify what caused the job to fail.
-3. **Attempt to Fix**: After identifying the error, participants should try to fix it based on their understanding and available resources.
+2. **Assess the Logs**: Participants should closely examine the logs generated during the job execution to gain insights into the job's behavior and error specifics.
+3. **Identify the Error**: Participants should use their assessment of the logs to identify the specific cause of the job failure.
+4. **Attempt to Fix**: After identifying the error, participants are tasked with implementing a solution based on their understanding and available resources.
+5. **Re-run the Job**: Once the fix is applied, participants should re-run the job to verify if their solution successfully resolved the issue.
 
 ## Usability Testing Process:
 * **Introduction**: Briefly introduce participants to the testing environment and the task at hand.
