@@ -17,8 +17,8 @@
 ](https://github.com/vmware/versatile-data-kit/blob/main/events/data-sources/README.md)
 
 ## Ingestion Videos
-➡ [Data Ingestion Intro](https://youtu.be/JRV_5cxVQDU?si=aeecfMTgiIrl0Xk8)
-➡ [Incremental Ingestion](https://youtu.be/0ZmDz23BLMY?si=PuFvaWn50xTfnSkg)
+▶️ [Data Ingestion Intro](https://youtu.be/JRV_5cxVQDU?si=aeecfMTgiIrl0Xk8)<br>
+▶️ [Incremental Ingestion](https://youtu.be/0ZmDz23BLMY?si=PuFvaWn50xTfnSkg)
 
 ## All VDK Examples
 
