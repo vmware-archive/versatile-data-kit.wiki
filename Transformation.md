@@ -10,10 +10,10 @@
 ➡ [Processing data using Kimball warehousing templates](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples)
 
 ## VDK Templates
-VDK provides [SQL Data Processing Templates](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples):
-➡ [Slowly Changing Dimension Type 1](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#overwrite-strategy-slowly-changing-dimension-type-1)
-➡ [Slowly Changing Dimension Type 2](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#versioned-strategy--slowly-changing-dimension-type-2)
-➡ [Append Strategy](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#append-strategy-fact)
+VDK provides [SQL Data Processing Templates](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples):<br>
+➡ [Slowly Changing Dimension Type 1](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#overwrite-strategy-slowly-changing-dimension-type-1)<br>
+➡ [Slowly Changing Dimension Type 2](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#versioned-strategy--slowly-changing-dimension-type-2)<br>
+➡ [Append Strategy](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#append-strategy-fact)<br>
 ➡ [Insert Strategy](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#insert-strategy-fact)
 
 
