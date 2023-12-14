@@ -9,11 +9,16 @@
 ➡ [Ingesting data from DB into Database](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-DB-into-Database)<br>
 ➡ [Ingesting local CSV file into Database](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-local-CSV-file-into-Database)<br>
 ➡ [Incremental ingestion using Job Properties](https://github.com/vmware/versatile-data-kit/blob/main/examples/incremental-ingest-from-db-example/README.md)<br>
+➡ [Ingesting data from an authenticated REST API using Secrets](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-a-authenticated-REST-API-using-Job-Secret)
 
 ## Jupyter Ingestion Tutorial 
 
 ➡ [VDK Ingestion Tutorial with Jupyter Notebooks
 ](https://github.com/vmware/versatile-data-kit/blob/main/events/data-sources/README.md)
+
+## Ingestion Videos
+➡ [Data Ingestion Intro](https://youtu.be/JRV_5cxVQDU?si=aeecfMTgiIrl0Xk8)
+➡ [Incremental Ingestion](https://youtu.be/0ZmDz23BLMY?si=PuFvaWn50xTfnSkg)
 
 ## All VDK Examples
 
