@@ -1,4 +1,8 @@
 ## Overview
+VDK is Versatile Data Kit SDK.
+
+It provides standard functionality for data ingestion and processing and CLI for managing the lifecycle of a Data Job. 
+
 **Data Job** is a **Data processing unit** that allows data engineers to implement automated pull ingestion (E in ELT) or batch data transformation into Data Warehouse (T in ELT). At the core of it, it is a directory with different scripts and inside of it.
 
 ## Data Job Steps
