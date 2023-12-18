@@ -1,7 +1,7 @@
-**VDK Ingestion** is the process of 
-- **extracting data from various sources** (HTTP APIs, Databases, CSV, etc.).
-- Ensuring data fidelity with minimal transformations.
-- **Loading** data to your preferred destination (database, cloud storage).
+A typical Ingestion job:
+- **Extracts data** from various sources** (HTTP APIs, Databases, CSV, etc.).
+- Does NOT do any transformations on the data (besides formating the payload to be accepted by target (e.g json serialization)). 
+- **Loads** the data to your preferred Ingestion target (database, cloud storage)
 
 ## Ingestion examples:
 
