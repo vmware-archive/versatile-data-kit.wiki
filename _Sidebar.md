@@ -48,7 +48,7 @@ Plugins
 
 User Guide
 <details>
-<summary>[[User Guide]]</summary>
+<summary>User Guide</summary>
 
 - [[Overview | User-Guide#overview]]
 - [[VDK Components | User-Guide#components]]
