@@ -10,7 +10,6 @@
 - [Data Job Properties](#data-job-properties)
 - [Data Job Configuration](#data-job-configuration)
 - [Python dependencies (requirements.txt)](#python-dependencies--requirementstxt-)
-- [Data Job Execution](#data-job-execution)
 - [Resiliency](#resiliency)
 - [Data Jobs Development Workflow](#data-jobs-development-workflow)
 
@@ -221,14 +220,6 @@ requirements.txt file follows a specific format that is described here: https://
 
 We recommend to explicitly specify the versions of the dependencies and to use fixed versions. This makes the Data Job builds much more stable and reproducible.
 Do not override VDK version, all jobs are automatically running the same (maybe latest) version of VDK thus ensure better quality and reproducibility.
-
-# Data Job Execution
-See [[Getting Started]] on how to run a Data Job.
-
-When scheduled in Control Service Cloud, jobs run in a container.
-They have a couple of Gigabytes of local storage which is available only during the execution of the job. Then the container is deleted.
-
-Those resources can be configured per job during deployment.
 
 # Resiliency
 
