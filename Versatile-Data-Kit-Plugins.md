@@ -1,5 +1,17 @@
-
 A plugin is a Python module or distribution that enhances or changes the behavior of a Versatile Data Kit.
 Through plugins, functionalities like notebook development of jobs, automatic lineage detection, control service CLI commands and more can be added. 
+
+Plugins are: 
+* Modular: use only what you need. Extensible: build what you miss.
+* Easy to install any plugins as python packages using pip.
+* Used in enhancing data processing, ingestion, job execution, command-line lifecycle
+
+Get started with using some VDK plugins:
+
+➡ [Browse available plugins](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins)
+➡ Interesting plugins to check out:
+       [Track Lineage of your jobs using vdk-lineage](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage#vdk-lineage)
+       [Import/Ingest or Export CSV files using vdk-csv](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-csv#versatile-data-kit-csv-plugin)
+➡ [Write your own plugin](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#write-your-own-plugin)
 
 ### Next Section: [[Install VDK Plugins]]
