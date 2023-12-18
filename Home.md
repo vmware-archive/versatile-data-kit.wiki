@@ -15,7 +15,7 @@
 - [[Installation]]
 - [[First Data Job]]
 - [[Examples]]
-- [[Key Concepts]]
+- [[SDK Key Concepts]]
 - [[Dictionary]]
 
 </details>
