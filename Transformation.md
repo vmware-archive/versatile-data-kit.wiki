@@ -1,3 +1,12 @@
+A typical Processing job:
+
+- Creates a materialized view
+- Data comes from a source database
+- Data goes to a target database
+- Data in the target database is in a star schema
+- Schema is populated using standard fact/dimension loading strategies (relevant ones are implemented in the platform, so it is 1-liner in terms of Data Job code)
+
+
 ## VDK provides: 
 * SQL and Python parameterized transformations.
 * Extensible templates for data modeling.
