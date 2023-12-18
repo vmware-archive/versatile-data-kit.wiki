@@ -42,7 +42,7 @@ Operations UI
 <summary>Plugins</summary>
 
 - [[Overview]]
-- [[Installation]]
+- [[Installation | Versatile Data Kit Plugins]]
 - [[Develop Plugins]]
 - [[DAGs]]
 - [[Lineage]]
