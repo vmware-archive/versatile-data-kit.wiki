@@ -40,6 +40,7 @@ Operations UI
 
 <details>
 <summary>Plugins</summary>
+
 - [[Overview | Plugins Overview]]
 - [[Installation | Versatile Data Kit Plugins]]
 - [[Develop Plugins]]
