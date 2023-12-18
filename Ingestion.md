@@ -26,7 +26,7 @@ For real-life production examples, you can check the following examples.
 ➡ [VDK Ingestion Tutorial with Jupyter Notebooks
 ](https://github.com/vmware/versatile-data-kit/blob/main/events/data-sources/README.md)
 
-## Ingestion Videos
+## Videos
 ▶️ [Data Ingestion Intro](https://youtu.be/JRV_5cxVQDU?si=aeecfMTgiIrl0Xk8)<br>
 ▶️ [Incremental Ingestion](https://youtu.be/0ZmDz23BLMY?si=PuFvaWn50xTfnSkg)
 
