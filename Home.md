@@ -24,7 +24,12 @@
 
 <details>
 <summary><h2>:arrow_right: Control Service - deploy your data jobs</h1></summary>
-- [[Data Jobs Development Workflow | User-Guide#data-jobs-development-workflow]]
+- [[Overview]]
+- [[Installation | Versatile-Data-Kit-Control-Service]]
+- [[Control Service Key Concepts]]
+- [[Execution]]
+- [[Deployment]]
+- [[Production]]
 </details>
 
 <details>
