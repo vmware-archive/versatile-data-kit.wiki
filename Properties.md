@@ -19,3 +19,5 @@ or using CLI
 ```bash
 vdk properties --help
 ```
+
+### ➡️ Next Section: Templates
