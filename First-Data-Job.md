@@ -152,4 +152,5 @@ Now you can jump on more interesting examples like
 * [Ingest data into a local database using REST API](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database)
 * [Process data using SQL and local database](https://github.com/vmware/versatile-data-kit/wiki/Processing-data-using-SQL-and-local-database)
 
-Find a list of all Versatile Data Kit examples [here](https://github.com/vmware/versatile-data-kit/wiki/Examples).
+
+### ➡️ Next Section: [[Examples]]
