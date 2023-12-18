@@ -9,7 +9,7 @@
 
 
 <details>
-<summary><h2>:arrow_right: SDK - Develop</h1></summary>
+<summary><h2> SDK - Develop</h1></summary>
 
 - [[Overview]]
 - [[Getting Started]]
@@ -23,7 +23,7 @@
 
 
 <details>
-<summary><h2>:arrow_right: Control Service - Deploy</h1></summary>
+<summary><h2> Control Service - Deploy</h1></summary>
 
 - [[Overview]]
 - [[Installation | Versatile-Data-Kit-Control-Service]]
@@ -36,13 +36,13 @@
 
 <details>
 
-<summary><h2>:arrow_right: Plugins</h1></summary>
+<summary><h2> Plugins</h1></summary>
 
 
 </details>
 
 <details>
-<summary><h2>:arrow_right: User Guide</h1></summary>
+<summary><h2>  User Guide</h1></summary>
 
 - [[Overview | User-Guide#overview]]
 - [[VDK Components | User-Guide#components]]
@@ -60,7 +60,7 @@
 </details>
 
 <details>
-<summary><h2>:arrow_right: Community</h1></summary>
+<summary><h2> Community</h1></summary>
 <ul>
   <li>[[Community Meetings]]</li>  
   <li>[[All Resources | Resources]]</li>
@@ -71,7 +71,7 @@
 </details>
 
 <details>
-<summary><h2>:arrow_right: Support</h1></summary>
+<summary><h2> Support</h1></summary>
 <ul>
   <li><a href="https://github.com/vmware/versatile-data-kit/issues/new/choose">Open an issue</a></li>
   <li><a href="https://github.com/vmware/versatile-data-kit/discussions/new">Ask a question</a></li>
