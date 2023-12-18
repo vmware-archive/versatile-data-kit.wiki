@@ -7,12 +7,7 @@ A typical Ingestion job:
 As usual - it is a one-liner, e.g.:
 
 Example: send any JSON-able Python object for ingestion
-```python
-
-job_input.send_object_for_ingestion(
-    {'some number': 4098, 'some text': "hi!"},
-    "name_of_table_that_receives_the_data" ) 
-    # Every Python object is a dictionary, so we are showing an example with a dictionary here.
+```python job_input.send_object_for_ingestion( {'some number': 4098, 'some text': "hi!"}, "name_of_table_that_receives_the_data" ) # Every Python object is a dictionary, so we are showing an example with a dictionary here.
 ```
 For real-life production examples, you can check the following examples.
 
