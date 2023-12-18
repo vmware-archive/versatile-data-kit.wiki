@@ -7,9 +7,6 @@
 
 These can be achieved by running parameterized SQL queries and Python scripts in an automated manner on top of Kubernetes infrastructure in the form of Data Ingestion and Data Processing Jobs.
 
-This user guide is primarily focused on Data Developers of Data Jobs.
-For Operators operating Control Service, see [[Operator Guide]]
-
 ## Versatile Data Kit consists of two main components: 
 
 - **VDK SDK** provides automation for developing your data workflows with Python and/or SQL.<br>
