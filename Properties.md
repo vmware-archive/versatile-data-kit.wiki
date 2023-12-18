@@ -20,4 +20,4 @@ or using CLI
 vdk properties --help
 ```
 
-### ➡️ Next Section: Templates
+### ➡️ Next Section: [[Templates]]
