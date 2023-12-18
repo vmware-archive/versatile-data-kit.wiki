@@ -26,6 +26,7 @@
 
 
 </details>
+- [[Data Jobs Development Workflow | User-Guide#data-jobs-development-workflow]]
 
 <details>
 
@@ -49,7 +50,6 @@
 - [[Python dependencies (requirements.txt) | User-Guide#python-dependencies-requirementstxt]]
 - [[Data Job Execution | User-Guide#data-job-execution]]
 - [[Resiliency | User-Guide#resiliency]]
-- [[Data Jobs Development Workflow | User-Guide#data-jobs-development-workflow]]
 
 </details>
 
