@@ -71,4 +71,4 @@ _(If enabled by Control Service operators)<br>_
 Specifies the time interval (in minutes) that job execution is allowed to be delayed from its scheduled time before a notification email is sent. These emails are sent to the addresses configured in the notified_on_job_failure_platform_error property. The default value is 240 (i.e. 4 hours).
 
 
-### Next Section: [[Overview]]
+### ➡️ Next Section: [[Overview]]
