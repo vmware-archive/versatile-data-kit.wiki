@@ -11,4 +11,4 @@ Available connections:
 You can always develop your own plugins and contribute them to our repository so other people can reuse your code. 
 
 
-### Next Section: [[Properties]]
+### ➡️ Next Section: [[Properties]]
