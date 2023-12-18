@@ -1,5 +1,3 @@
-## Install VDK Plugins
-
 VDK comes with a number of plugins that can be installed to change or extend its behavior. 
 ```bash
 pip install <vdk-plugin-name>
