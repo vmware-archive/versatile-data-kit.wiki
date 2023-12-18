@@ -1,4 +1,4 @@
 
 
 
-### ➡️ Next Section: Configuration
+### ➡️ Next Section: [[Configuration]]
