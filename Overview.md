@@ -7,12 +7,10 @@
 
 ## Versatile Data Kit consists of two main components: 
 
-**SDK and Control Service**
+- **VDK SDK** provides automation for developing your data workflows with Python and/or SQL.<br>
+- **VDK Control Service** provides automation for deploying your data workflows. 
 
-SDK provides automation for developing your data workflows with Python and/or SQL.<br>
-The Control Service provides automation for deploying your data workflows. 
-
-This documentation is split into these components for you to find the information on your use case.
+This documentation is split into these components so you can find the information based on the need.
 
 ![versatile-data-kit-components-non-transparent](https://github.com/vmware/versatile-data-kit/assets/11227374/a0c55c56-3bab-49b5-866b-70c63a661ff7)
 
