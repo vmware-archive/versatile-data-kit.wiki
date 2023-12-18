@@ -41,8 +41,8 @@ Operations UI
 <details>
 <summary>Plugins</summary>
 
-- [[Overview | Plugins Overview]]
-- [[Installation | Versatile Data Kit Plugins]]
+- [[Overview | Versatile Data Kit Plugins]]
+- [[Installation | Install VDK Plugins]]  
 - [[Develop Plugins]]
 - [[DAGs]]
 - [[Lineage]]
