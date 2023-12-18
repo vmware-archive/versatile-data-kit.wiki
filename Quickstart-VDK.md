@@ -1,9 +1,8 @@
 
 
-Versatile Data Kit SDK (VDK) is the go to tool for developing and running Data Jobs locally. 
-It's lego-like extensibility allows for creating different distributions with different plugins installed providing different functionalities. 
+Versatile Data Kit SDK is the go-to tool for developing and running Data Jobs **locally**. 
 
-But if you are just starting, Quickstart VDK is a good distribution to use for getting started with VDK.
+If you are starting, Quickstart VDK is a good distribution for getting started with VDK.
 
 ## Prerequisites
 Versatile Data Kit CLI requires Python 3.7+. If you're new to Python, we recommend [Anaconda](https://docs.anaconda.com/anaconda/install/index.html).
@@ -18,7 +17,7 @@ pip install -U pip setuptools wheel
 ```bash
 pip install quickstart-vdk
 ```
-This will install VDK with support for some common databases and job lifecycle management operations.
+This will install VDK with support for common databases and job lifecycle management operations.
 
 To upgrade an already existing installation of quickstart-vdk, use: 
 ```bash
