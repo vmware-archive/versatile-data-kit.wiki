@@ -69,3 +69,6 @@ Examples use cases solved with Versatile Data Kit:
 - [[Configuring Hashicorp Vault Instance for storing Secrets]]
 
 _The source code for the examples can be found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
+
+
+### ➡️ Next Section: [[SDK Key Concepts]]
