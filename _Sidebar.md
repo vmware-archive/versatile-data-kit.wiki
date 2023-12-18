@@ -21,7 +21,7 @@ SDK - Develop Data Jobs
 
 Control Service - Deploy Data Jobs
 - [[Overview]]
-- [[Installation]]
+- [[Installation | Versatile-Data-Kit-Control-Service]]
 - [[Getting Started]]
 - [[Control Service Key Concepts]]
 - [[Execution]]
