@@ -53,7 +53,6 @@ Operations UI
 <summary>User Guide</summary>
 
 - [[Overview | User-Guide#overview]]
-- [[VDK Components | User-Guide#components]]
 - [[Installation | User-Guide#installation]]
 - [[Data Job Types | User-Guide#data-job-types]]
 - [[Data Job Structure | User-Guide#data-job-structure]]
