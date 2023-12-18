@@ -4,7 +4,7 @@
 
 - [[Overview]]
 - [[Getting Started]]
-- [[Installation]]
+- [[SDK Installation | Quickstart-VDK]]
 - [[First Data Job]]
 - [[Examples]]
 - [[Dictionary]]
