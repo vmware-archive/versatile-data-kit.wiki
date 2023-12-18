@@ -24,6 +24,7 @@ SDK Key Concepts
 
 - [[Overview]]
 - [[Installation | Versatile-Data-Kit-Control-Service]]
+- [[Install VDK Control Service with custom SDK]]
 
 Control Service Key Concepts
 - [[Execution]]
