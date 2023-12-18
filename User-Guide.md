@@ -23,11 +23,6 @@ Versatile Data Kit feature allows you to implement automated pull ingestion and 
 - refresh or aggregate data on a scheduled basis;
 - reuse/expose a simplified / use-case-specific / cleaned-up schema to third parties.
 
-These can be achieved by running parameterized SQL queries and Python scripts in an automated manner on top of Kubernetes infrastructure in the form of Data Ingestion and Data Processing Jobs.
-
-This user guide is primarily focused on Data Developers of Data Jobs.
-For Operators operating Control Service, see [[Operator Guide]]
-
 
 
 # Installation
