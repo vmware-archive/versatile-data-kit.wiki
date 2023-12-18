@@ -58,8 +58,6 @@ Operations UI
 - [[Data Job Structure | User-Guide#data-job-structure]]
 - [[Python steps (.py) | User-Guide#python-steps-py]]
 - [[Ingesting data | User-Guide#ingesting-data]]
-- [[Data Job Properties | User-Guide#data-job-properties]]
-- [[Data Job Configuration | User-Guide#data-job-configuration]]
 - [[Python dependencies (requirements.txt) | User-Guide#python-dependencies-requirementstxt]]
 - [[Data Job Execution | User-Guide#data-job-execution]]
 - [[Resiliency | User-Guide#resiliency]]
