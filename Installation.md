@@ -3,7 +3,7 @@
 ### ➡️ [Install Versatile Data Kit SDK: Quickstart VDK](https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK)
 if you want to get started ingesting data or transforming data. 🔄
 
-### ➡️ [Install VDK Plugins](https://github.com/vmware/versatile-data-kit/wiki/Versatile-Data-Kit-Plugins)
+### ➡️ [Install VDK Plugins](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Plugins)
 if you want to extend the functionality of Versatile Data Kit SDK. 🧩
 
 ### ➡️ [Install Control Service](https://github.com/vmware/versatile-data-kit/wiki/Versatile-Data-Kit-Control-Service)
