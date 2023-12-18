@@ -23,6 +23,10 @@ Control Service - Deploy Data Jobs
 - [[Overview]]
 - [[Installation]]
 - [[Getting Started]]
+- [[Control Service Key Concepts]]
+- [[Execution]]
+- [[Deployment]]
+- [[Production]]
 <details>
 <summary>[[Operations UI]]</summary>
 
