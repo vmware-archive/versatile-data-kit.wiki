@@ -23,10 +23,8 @@
 
 <details>
 <summary><h2>:arrow_right: Control Service - deploy your data jobs</h1></summary>
-
-
-</details>
 - [[Data Jobs Development Workflow | User-Guide#data-jobs-development-workflow]]
+</details>
 
 <details>
 
