@@ -70,6 +70,11 @@ def run(job_input: IJobInput):
 
 See the [documentation of the job_input object methods](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py) for details about the capabilities.
 
+Only scripts which have implemented run(job_input) method will be executed.<br>
+VDK will not execute any other Python files and can be used to store common code (libraries) to be reused in job steps.
+
+Note: Query parameter substitution works similarly for SQL scripts and Python: job_input.execute_query() method.
+
 
 # Create Your First Data Job
 
