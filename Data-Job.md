@@ -38,6 +38,6 @@ To execute your data job you need to:
 
 Local executions always comprise a single attempt.
 
-### Next section: [[Ingestion]]
+### ➡️ Next section: [[Ingestion]]
 
 
