@@ -3,6 +3,15 @@ A typical Ingestion job:
 - Does NOT do any transformations on the data (besides formating the payload to be accepted by target (e.g json serialization)). 
 - **Loads** the data to your preferred Ingestion target (database, cloud storage)
 
+# Ingesting data  
+As usual - it is a one-liner, e.g.:
+
+Example: send any JSON-able Python object for ingestion
+```python
+job_input.send_object_for_ingestion( {'some number': 4098, 'some text': "hi!"}, "name_of_table_that_receives_the_data" ) # Every Python object is a dictionary, so we are showing an example with a dictionary here.
+```
+For real-life production examples, you can check the following examples.
+
 ## Ingestion examples:
 
 ➡ [Ingesting data from REST API into Database](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database)<br>
