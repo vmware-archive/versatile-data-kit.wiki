@@ -26,8 +26,6 @@ Versatile Data Kit feature allows you to implement automated pull ingestion and 
 
 These can be achieved by running parameterized SQL queries and Python scripts in an automated manner on top of Kubernetes infrastructure in the form of Data Ingestion and Data Processing Jobs.
 
-Versatile Data Kit supports querying multiple databases using its [Plugin framework](https://github.com/vmware/versatile-data-kit/wiki/dictionary#vdk-plugins). You can see supported plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins). [Open a new ticket](https://github.com/vmware/versatile-data-kit/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) if your database is missing.
-
 This user guide is primarily focused on Data Developers of Data Jobs.
 For Operators operating Control Service, see [[Operator Guide]]
 
