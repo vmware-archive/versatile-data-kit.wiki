@@ -10,6 +10,7 @@
 
 <details>
 <summary><h2>:arrow_right: SDK - Develop</h1></summary>
+
 - [[Overview]]
 - [[Getting Started]]
 - [[Installation]]
@@ -17,17 +18,20 @@
 - [[Examples]]
 - [[SDK Key Concepts]]
 - [[Dictionary]]
+
 </details>
 
 
 <details>
 <summary><h2>:arrow_right: Control Service - Deploy</h1></summary>
+
 - [[Overview]]
 - [[Installation | Versatile-Data-Kit-Control-Service]]
 - [[Control Service Key Concepts]]
 - [[Execution]]
 - [[Deployment]]
 - [[Production]]
+
 </details>
 
 <details>
