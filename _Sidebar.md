@@ -40,6 +40,7 @@ Operations UI
 
 <details>
 <summary>Plugins</summary>
+
 - [[Overview]]
 - [[Installation]]
 - [[Develop Plugins]]
@@ -47,6 +48,7 @@ Operations UI
 - [[Lineage]]
 - [[Jupyter]]
 
+</details>
 <details>
 <summary>User Guide</summary>
 
