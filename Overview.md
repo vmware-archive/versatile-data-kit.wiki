@@ -12,9 +12,9 @@ These can be achieved by running parameterized SQL queries and Python scripts in
 - **VDK SDK** provides automation for developing your data workflows with Python and/or SQL.<br>
 - **VDK Control Service** provides automation for deploying your data workflows. 
 
-This documentation is split into these components so you can find the information based on the need.
-SDK - for Data Developers of Data Jobs.
-Control Service - For Operators operating Control Service.
+This documentation is split into these components so you can find the information based on the need.<br>
+[[SDK | Quickstart-VDK]] - for Data Developers of Data Jobs.
+[[Control Service | Versatile-Data-Kit-Control-Service]] - For Operators operating Control Service.
 
 ![versatile-data-kit-components-non-transparent](https://github.com/vmware/versatile-data-kit/assets/11227374/a0c55c56-3bab-49b5-866b-70c63a661ff7)
 
