@@ -12,7 +12,8 @@ job_input.send_object_for_ingestion( {'some number': 4098, 'some text': "hi!"}, 
 ```
 For real-life production examples, you can check the following examples.
 
-## Ingestion examples:
+
+# Ingestion examples:
 
 ➡ [Ingesting data from REST API into Database](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-REST-API-into-Database)<br>
 ➡ [Ingesting data from DB into Database](https://github.com/vmware/versatile-data-kit/wiki/Ingesting-data-from-DB-into-Database)<br>
