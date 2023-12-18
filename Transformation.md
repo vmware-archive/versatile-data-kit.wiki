@@ -17,4 +17,4 @@ VDK provides [SQL Data Processing Templates](https://github.com/vmware/versatile
 ➡ [Insert Strategy](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples#insert-strategy-fact)
 
 
-### Next Section: [[Managed DB Connections]]
+### ➡️ Next Section: [[Managed DB Connections]]
