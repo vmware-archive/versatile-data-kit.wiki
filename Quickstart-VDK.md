@@ -30,5 +30,5 @@ See help to see what you can do:
 vdk --help
 ```
 
-### ➡️ Next Section: [[First-Data-Job]]
+### ➡️ Next Section: [[First Data Job]]
 
