@@ -8,10 +8,12 @@ Plugins are:
 
 Get started with using some VDK plugins:
 
-➡ [Browse available plugins](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins)
-➡ Interesting plugins to check out:
-       [Track Lineage of your jobs using vdk-lineage](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage#vdk-lineage)
-       [Import/Ingest or Export CSV files using vdk-csv](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-csv#versatile-data-kit-csv-plugin)
-➡ [Write your own plugin](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#write-your-own-plugin)
+1. [Browse available plugins](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins)
 
-### Next Section: [[Install VDK Plugins]]
+2. Interesting plugins to check out:
+- [Track Lineage of your jobs using vdk-lineage](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage#vdk-lineage)
+- [Import/Ingest or Export CSV files using vdk-csv](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-csv#versatile-data-kit-csv-plugin)
+
+3. [Write your own plugin](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#write-your-own-plugin)
+
+### ➡ Next Section: [[Install VDK Plugins]]
