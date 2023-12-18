@@ -24,4 +24,4 @@
 
 [All VDK examples can be found here](https://github.com/vmware/versatile-data-kit/wiki/Examples)
 
-### Next section: [[Transformation]]
+### ➡️ Next section: [[Transformation]]
