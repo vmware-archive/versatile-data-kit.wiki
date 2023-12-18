@@ -1,15 +1,15 @@
 [**HOME**](Home)
+<details>
+<summary>SDK - Develop Data Jobs</summary>
 
-SDK - Develop Data Jobs
 - [[Overview]]
 - [[Getting Started]]
 - [[Installation]]
 - [[First Data Job]]
 - [[Examples]]
 - [[Dictionary]]
-<details>
-<summary>[[SDK Key Concepts]]</summary>
 
+SDK Key Concepts
 - [[Data Job]]
 - [[Ingestion]]
 - [[Transformation]]
@@ -17,31 +17,24 @@ SDK - Develop Data Jobs
 - [[Properties]]
 - [[Templates]]
 - [[Configuration]]
-
 </details>
 
-Control Service - Deploy Data Jobs
+<details>
+<summary>Control Service - Deploy Data Jobs</summary>
+
 - [[Overview]]
 - [[Installation | Versatile-Data-Kit-Control-Service]]
 - [[Getting Started]]
-- [[Control Service Key Concepts]]
+
+Control Service Key Concepts
 - [[Execution]]
 - [[Deployment]]
 - [[Production]]
-<details>
-<summary>[[Operations UI]]</summary>
 
+Operations UI
 - [[UI Overview]]
 - [[UI Installation]]
 - [[UI Getting Started]]
-
-</details>
-<details>
-<summary>[[Control Service - Key Concepts]]</summary>
-
-- [[Execution]]
-- [[Deployment]]
-- [[Production]]
 
 </details>
 
