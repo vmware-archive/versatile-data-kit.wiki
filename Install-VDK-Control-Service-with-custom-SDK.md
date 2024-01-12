@@ -134,6 +134,9 @@ If you are familiar with python packaging using setuptools, you will find these 
 
 <img width="333" alt="custom-sdk-process" src="https://user-images.githubusercontent.com/2536458/174633735-8572f0c8-864d-42e3-b759-1b53c528093a.png">
 
+>NOTE:
+>You can skip this if you do not want to create custom SDK. [Quickstart VDK](https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK) is a such custom SDK which can be used to start quickly.
+
 
 ### 1. Create a directory for our SDK
 ```
