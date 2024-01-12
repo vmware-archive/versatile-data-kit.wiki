@@ -110,6 +110,7 @@ You can define some more advanced monitoring rules. The Helm chart comes with pr
 ### 5. SSO Support 
 
 It supports Oauth2-based authorization of all operations enabling easy to integrate with company SSO.
+Authorization using claims is also supported. 
 
 See more in [security section of Control Service Helm chart](https://github.com/vmware/versatile-data-kit/blob/361b258f3bab93f55e7e1a71e646357e24652c9c/projects/control-service/projects/helm_charts/pipelines-control-service/values.yaml#L313)
 
