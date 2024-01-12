@@ -52,3 +52,6 @@ vdk --help
 # for example create a new job:
 vdk create -u <URI-YOU-GOT-FROM-helm-install-OUTPUT>
 ```
+
+
+For more advanced deployment options with custom VDK SDK see [here](https://github.com/vmware/versatile-data-kit/wiki/Install-VDK-Control-Service-with-custom-SDK)
