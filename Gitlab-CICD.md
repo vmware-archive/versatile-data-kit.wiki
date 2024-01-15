@@ -19,7 +19,7 @@ CICD deploys (automatically) on each change the latest version of Control Servic
 
 # How to connect to CICD Kubernetes 
 
-- Get KUBECONFIG from either LastPass (if you have access ask the team) or from Gitlab Variables. 
+- Get KUBECONFIG from either LastPass (if you have access ask the team) or from Gitlab Variables
 - You need to also install [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 - And set the following variables (see CICD Variables below for definitions - their values can be taken from Gitlab Variables or LastPass)
 ```
