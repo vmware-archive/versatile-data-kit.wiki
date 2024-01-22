@@ -75,3 +75,12 @@ Those are injected as environment variables in Gitlab CI. Actual values can be s
 | VDK_CONTROL_SERVICE_REST_API_URL | Control Service API URI deployed in demo/cicd environment | https://iaclqhm5xk.execute-api.us-west-1.amazonaws.com/data-jobs/swagger-ui.html#  |
 | CICD_VDK_TRINO_HOST | Trino database hostname deployed in our demo/cicd env ; use kubectl port-forward service/test-trino 8080:8080 to access locally | test-trino |
 | CICD_VDK_TRINO_PORT | Trino database port on which is deployed in our demo/cicd env | 8080 |
+
+## Accessing PostgreSQL in a PSQL Pod
+To connect to a PostgreSQL instance within a PSQL pod, it's essential to use a password for authentication.
+
+ This password can be retrieved through Kubernetes secrets:
+
+`kubectl get secret psql-postgresql -o jsonpath="{.data.postgres-password}" | base64 --decode`
+
+Once you have the password, use it to access the PostgreSQL instance from within the PSQL pod.
