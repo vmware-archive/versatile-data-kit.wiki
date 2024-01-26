@@ -1,6 +1,11 @@
 TODO: add description
 
 ## For the POC with Confluence and Langchain:
+ 
+For https://github.com/vmware/versatile-data-kit/tree/main/examples/confluence-data-retrieval-example there are two easy ways to mimic the thing we want to achieve with this initiative: 
+1. Using the "when" value in metadata
+
+
 
 TODO: add the ideas
 
