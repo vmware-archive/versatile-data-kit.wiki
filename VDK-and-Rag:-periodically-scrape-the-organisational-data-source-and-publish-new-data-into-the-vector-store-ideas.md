@@ -15,3 +15,12 @@ The Atlassian Python API provides a way to interact programmatically with Atlass
  
 To learn more about CQL refer to: 
 https://developer.atlassian.com/server/confluence/cql-field-reference/
+
+#### Tracking: 
+* Deleted Confluence pages:
+
+The Atlassian Python API does not directly provide a feature for tracking deleted files in Confluence. In Confluence, once a page or attachment is deleted, it's typically not easily traceable through the standard API. However, there might be indirect ways to monitor deletions.
+
+* Updated Confluence pages:
+
+You can use this API to retrieve information about recently updated content, such as pages and attachments. It supports methods to fetch a list of content that has been updated within a specified time frame. 
