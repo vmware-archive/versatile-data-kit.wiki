@@ -25,4 +25,4 @@ The Atlassian Python API does not directly provide a feature for tracking delete
 
 You can use this API to retrieve information about recently updated content, such as pages and attachments. It supports methods to fetch a list of content that has been updated within a specified time frame. 
 
-Note: Another idea here is to directly use Langchain since it uses this API as well. 
+Note: Another idea here is to directly use Langchain since it uses this API as well. However, with Langchain we cannot make use of CQL.
