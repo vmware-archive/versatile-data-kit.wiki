@@ -1,7 +1,10 @@
-TODO: add description
+This wiki page is dedicated to outlining and discussing a method for periodically scraping organizational data sources and publishing the new data into a vector store, using Versatile Data Kit (VDK).
+
+Make sure you know about the initiative before continuing reading: https://github.com/vmware/versatile-data-kit/tree/main/specs/vep-milestone-25-vector-database-ingestion
+
+Initially, we'll outline the tools and methods that closely align with the core concept of our proof of concept (POC). Following this, we'll introduce additional tools and resources that could further aid in the development and enhancement of the desired functionalities.
 
 ## For the POC with Confluence and Langchain:
- 
 
 To replicate the desired functionality using the [example](https://github.com/vmware/versatile-data-kit/tree/main/examples/confluence-data-retrieval-example) for Confluence data retrieval, there are two main strategies:
 
