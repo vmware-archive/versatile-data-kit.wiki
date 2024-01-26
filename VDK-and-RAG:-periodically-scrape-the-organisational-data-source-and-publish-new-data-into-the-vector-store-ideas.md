@@ -4,7 +4,7 @@ TODO: add description
 
 TODO: add the ideas
 
-## Generally useful ideas for further development
+## Tools that can be useful for further development
 
 * One of the tools found that can be used is the **Atlassian Python API** : 
 
