@@ -7,16 +7,16 @@ To replicate the desired functionality using the [example](https://github.com/vm
 
 * Tracking updated files using metadata timestamps: 
 
-By saving the timestamp of the last data job in a file and updating it with each run, you can identify updated files. This is done by comparing the "when" value in the file's metadata against the timestamp of the last job run. If the "when" value is more recent, the file is marked as updated.
+By saving the timestamp of the last data job in a file and updating it with each run, you can identify updated files. This is done by comparing the "when" value in the file's metadata against the timestamp of the last job run. If the "when" value is more recent, the file is marked as updated. 
 
 <img width="1057" alt="Screenshot 2024-01-26 at 15 49 29" src="https://github.com/vmware/versatile-data-kit/assets/87015481/2a7cf8e2-8d95-4f12-ac11-e9f5c110ce80">
 
+Utilize the ConfluenceLoader to load only the pages that have been updated since the last check. This can be done by using the cql parameter in the loader to query for pages updated after a certain date
 
 
 * Identifying deleted files through database comparison: 
 
-To detect deletions, compare the current database contents with a recorded state. If a previously existing file is no longer found in Confluence, it can be flagged as deleted. This approach raises a decision point on whether to actually delete these flagged entries or just mark them for reference.
-
+ Regularly take snapshots of the Confluence content using the ConfluenceLoader and compare the snapshots to identify missing pages, which could indicate deletions. (Snapshot comparison).
 
 ## Tools that can be useful for further development
 
