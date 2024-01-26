@@ -1,5 +1,9 @@
-# VDK and Rag: periodically scrape the organisational data source and publish new data into the vector store ideas
+TODO: add description
 
 ## For the POC with Confluence and Langchain:
 
+TODO: add the ideas
+
 ## Generally useful ideas for further development
+
+TODO: add the ideas
