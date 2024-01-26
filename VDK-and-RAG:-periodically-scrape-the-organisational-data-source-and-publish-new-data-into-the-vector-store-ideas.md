@@ -2,12 +2,21 @@ TODO: add description
 
 ## For the POC with Confluence and Langchain:
  
-For https://github.com/vmware/versatile-data-kit/tree/main/examples/confluence-data-retrieval-example there are two easy ways to mimic the thing we want to achieve with this initiative: 
-1. Using the "when" value in metadata
+
+To replicate the desired functionality using the [example](https://github.com/vmware/versatile-data-kit/tree/main/examples/confluence-data-retrieval-example) for Confluence data retrieval, there are two main strategies:
+
+* Tracking updated files using metadata timestamps: 
+
+By saving the timestamp of the last data job in a file and updating it with each run, you can identify updated files. This is done by comparing the "when" value in the file's metadata against the timestamp of the last job run. If the "when" value is more recent, the file is marked as updated.
+
+<img width="1057" alt="Screenshot 2024-01-26 at 15 49 29" src="https://github.com/vmware/versatile-data-kit/assets/87015481/2a7cf8e2-8d95-4f12-ac11-e9f5c110ce80">
 
 
 
-TODO: add the ideas
+* Identifying deleted files through database comparison: 
+
+To detect deletions, compare the current database contents with a recorded state. If a previously existing file is no longer found in Confluence, it can be flagged as deleted. This approach raises a decision point on whether to actually delete these flagged entries or just mark them for reference.
+
 
 ## Tools that can be useful for further development
 
