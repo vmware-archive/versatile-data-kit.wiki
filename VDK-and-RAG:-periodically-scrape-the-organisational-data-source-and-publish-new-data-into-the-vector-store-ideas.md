@@ -4,7 +4,7 @@ Make sure you know about the initiative before continuing reading: https://githu
 
 Initially, we'll outline the tools and methods that closely align with the core concept of our proof of concept (POC). Following this, we'll introduce additional tools and resources that could further aid in the development and enhancement of the desired functionalities.
 
-## For the POC with Confluence and Langchain:
+## For the POC with Confluence and Langchain
 
 To replicate the desired functionality using the [example](https://github.com/vmware/versatile-data-kit/tree/main/examples/confluence-data-retrieval-example) for Confluence data retrieval, there are two main strategies:
 
