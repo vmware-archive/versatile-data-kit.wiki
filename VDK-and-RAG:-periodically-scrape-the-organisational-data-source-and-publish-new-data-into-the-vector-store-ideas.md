@@ -19,7 +19,7 @@ Utilize the ConfluenceLoader to load only the pages that have been updated since
 
 * Identifying deleted files through database comparison: 
 
- Regularly take snapshots of the Confluence content using the ConfluenceLoader and compare the snapshots to identify missing pages, which could indicate deletions. (Snapshot comparison).
+ Regularly take snapshots of the Confluence content using the ConfluenceLoader and compare the snapshots to identify missing pages, which could indicate deletions. (Snapshot comparison)
 
 ## Tools that can be useful for further development
 
