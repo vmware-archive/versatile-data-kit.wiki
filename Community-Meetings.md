@@ -8,6 +8,9 @@ _Please don't hesitate to start a conversation.<br>_
 _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
 
 ## WORKSHOP
+![YT Thumb](https://github.com/vmware/versatile-data-kit/assets/11227374/b6f85968-cb77-4f82-9181-4ecdba67513c)
+
+
 ### Agenda
 0. quick intro of VDK, the team, and people who have been working/using VDK (Agi)
 1. Latest Release? (Antoni)
