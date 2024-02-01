@@ -1,10 +1,10 @@
-## Current state
+# Current state
 
-## Problem statement
+# Problem statement
 
-## Proposed solutions
+# Proposed solutions
 
-### Execute whole SQL scripts as VDK steps
+## Execute whole SQL scripts as VDK steps
 
 10_backup_data.sql
 ```sql
@@ -41,9 +41,9 @@ DROP TABLE Products_Backup;
 DROP TABLE Users_Backup;
 ```
 
-### Use available database plugins for fetching data
+## Use available database plugins for fetching data
 
-#### SQL
+### SQL
 
 10_select_all_users.sql
 ```sql
@@ -65,7 +65,7 @@ config.ini
 sql_step_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers"], "oracle": ["20_select_all_products.sql"]]
 ```
 
-#### SQL in Python
+### SQL in Python
 
 10_run_queries_from_python.py
 ```python
@@ -75,7 +75,7 @@ def run(job_input: IJobInput):
     suppliers = job_input.execute_query("SELECT * from Suppliers", driver="oracle")
 ```
 
-### Pass data between steps
+## Pass data between steps
 
 10_run_sql.py
 ```sql
