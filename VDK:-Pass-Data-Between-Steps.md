@@ -4,7 +4,7 @@
 
 ## Proposed solutions
 
-``asdf`python
+```python
 
 import logging
 from vdk.api.job_input import IJobInput
