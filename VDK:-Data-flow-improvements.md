@@ -32,6 +32,14 @@ sql_step_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers
 
 #### SQL in Python
 
+10_run_queries_from_python.py
+```python
+def run(job_input: IJobInput):
+    users = job_input.execute_query("SELECT * from Users", driver="impala")
+    products = job_input.execute_query("SELECT * from Products", driver="impala")
+    suppliers = job_input.execute_query("SELECT * from Suppliers", driver="oracle")
+```
+
 ### Pass data between steps
 
 10_run_sql.py
