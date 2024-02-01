@@ -6,6 +6,41 @@
 
 ### Execute whole SQL scripts
 
+10_backup_data.sql
+```sql
+CREATE TABLE Products_Backup (
+    id int,
+    ProductID int,
+    ProductName varchar(255),
+    CategoryName varchar(255),
+    Count
+);
+
+CREATE TABLE Users_Backup (
+    id int,
+    Name varchar(255),
+    Location varchar(255),
+    Email varchar(255),
+);
+
+INSERT INTO Users_Backup SELECT * FROM Users;
+INSERT INTO Products_Backup SELECT * FROM Products;
+```
+
+20_python_processing.py
+
+```python
+def run(job_input: IJobInput):
+    log.info("Doing some fancy stuff to the original tables")
+    # Do the fancy stuff
+```
+
+30_clean_up.sql
+```sql
+DROP TABLE Products_Backup;
+DROP TABLE Users_Backup;
+```
+
 ### Use available database plugins for fetching data
 
 #### SQL
