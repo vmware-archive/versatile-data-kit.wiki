@@ -46,7 +46,7 @@ Operations UI
 - [[Develop Plugins]]
 - [DAGs](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-dag)
 - [Lineage](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage)
-- [[Jupyter]]
+- [[Notebooks]]
 
 </details>
 <details>
