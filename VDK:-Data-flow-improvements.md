@@ -6,6 +6,10 @@
 
 ## Execute whole SQL scripts as VDK steps
 
+### Overview
+
+### Example
+
 10_backup_data.sql
 ```sql
 CREATE TABLE Products_Backup (
@@ -40,6 +44,8 @@ def run(job_input: IJobInput):
 DROP TABLE Products_Backup;
 DROP TABLE Users_Backup;
 ```
+
+### Pro-Con Analysis
 
 ## Use available database plugins for fetching data
 
