@@ -21,12 +21,9 @@ CREATE TABLE Products (
     Count int DEFAULT 0
 );
 
-INSERT INTO Products (ProductID, ProductName, CategoryName)
 SELECT ProductID, ProductName, CategoryName
 FROM Products
 INNER JOIN Categories ON Products.CategoryID = Categories.CategoryID;
-
-SELECT * FROM Products;
 ```
 
 20_run_python.py
