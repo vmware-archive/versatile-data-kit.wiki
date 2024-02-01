@@ -10,12 +10,15 @@
 
 ### Pass data between steps
 
+
+10_run_sql.py
 ```sql
 
 SELECT name, job_title, city, email from users;
 
 ```
 
+20_run_python.py
 ```python
 
 import logging
