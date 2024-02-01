@@ -26,7 +26,7 @@ from vdk.api.job_input import IJobInput
 
 log = logging.getLogger(__name__)
 
-
-def run(job_input: IJobInput):
+@use_data(steps=[10_sql.py])
+def run(job_input: IJobInput, data_cache: IDataCache):
     pass
 ```
