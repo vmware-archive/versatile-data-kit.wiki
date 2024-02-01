@@ -13,9 +13,20 @@
 
 10_run_sql.py
 ```sql
+CREATE TABLE Products (
+    id int NOT NULL AUTO_INCREMENT,
+    ProductID int,
+    ProductName varchar(255),
+    CategoryName varchar(255),
+    Count int DEFAULT 0
+);
 
-SELECT name, job_title, city, email from users;
+INSERT INTO Products (ProductID, ProductName, CategoryName)
+SELECT ProductID, ProductName, CategoryName
+FROM Products
+INNER JOIN Categories ON Products.CategoryID = Categories.CategoryID;
 
+SELECT * FROM Products;
 ```
 
 20_run_python.py
