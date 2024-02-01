@@ -49,7 +49,7 @@ DROP TABLE Users_Backup;
 
 ## Use available database plugins for fetching data
 
-### SQL
+### Example SQL Steps
 
 10_select_all_users.sql
 ```sql
@@ -71,7 +71,7 @@ config.ini
 sql_step_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers"], "oracle": ["20_select_all_products.sql"]]
 ```
 
-### SQL in Python
+### Example SQL in Python Steps
 
 10_run_queries_from_python.py
 ```python
