@@ -26,7 +26,8 @@ SELECT * from Suppliers;
 ```
 config.ini
 ```ini
-sql_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers"], "oracle": ["20_select_all_products.sql"]]
+[vdk]
+sql_step_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers"], "oracle": ["20_select_all_products.sql"]]
 ```
 
 #### SQL in Python
