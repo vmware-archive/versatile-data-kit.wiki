@@ -4,6 +4,18 @@
 
 ## Proposed solutions
 
+### Execute whole SQL scripts
+
+### Use available plugins for fetching data
+
+### Pass data between steps
+
+```sql
+
+SELECT name, job_title, city, email from users;
+
+```
+
 ```python
 
 import logging
