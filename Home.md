@@ -6,73 +6,30 @@
 </p>
 
 ***
+<p align="center">
+To get started with VDK:
 
+<table align="center">
+<tr>
+<th> <a href="https://github.com/vmware/versatile-data-kit/wiki/First-Data-Job">Develop Your First Data Job</a>  </th>
+<th> <a href="https://github.com/vmware/versatile-data-kit/wiki/Examples"> See all VDK Examples</a> </th>
+</tr>
+<tr>
+<td>
 
-<details>
-<summary><h2> SDK - Develop</h1></summary>
+- ```"Hello world!"``` guide 
+- Install VDK
+- Create a data job
+- Run your data job
 
-- [[Overview]]
-- [[Getting Started]]
-- [[Installation]]
-- [[First Data Job]]
-- [[Examples]]
-- [[SDK Key Concepts]]
-- [[Dictionary]]
+</td>
+<td>
 
-</details>
+Complete collection of documented <br>
+step-by-step guides
 
+</td>
+</tr>
+</table>
 
-<details>
-<summary><h2> Control Service - Deploy</h1></summary>
-
-- [[Overview]]
-- [[Installation | Versatile-Data-Kit-Control-Service]]
-- [[Control Service Key Concepts]]
-- [[Execution]]
-- [[Deployment]]
-- [[Production]]
-
-</details>
-
-<details>
-
-<summary><h2> Plugins</h1></summary>
-
-
-</details>
-
-<details>
-<summary><h2>  User Guide</h1></summary>
-
-- [[Overview | User-Guide#overview]]
-- [[VDK Components | User-Guide#components]]
-- [[Installation | User-Guide#installation]]
-- [[Data Job Types | User-Guide#data-job-types]]
-- [[Data Job Structure | User-Guide#data-job-structure]]
-- [[Python steps (.py) | User-Guide#python-steps-py]]
-- [[Ingesting data | User-Guide#ingesting-data]]
-- [[Python dependencies (requirements.txt) | User-Guide#python-dependencies-requirementstxt]]
-- [[Data Job Execution | User-Guide#data-job-execution]]
-- [[Resiliency | User-Guide#resiliency]]
-
-</details>
-
-<details>
-<summary><h2> Community</h1></summary>
-<ul>
-  <li>[[Community Meetings]]</li>  
-  <li>[[All Resources | Resources]]</li>
-  <li><a href="https://www.youtube.com/@versatiledatakit/playlists">Youtube playlists</a></li>
-</ul>
-
-
-</details>
-
-<details>
-<summary><h2> Support</h1></summary>
-<ul>
-  <li><a href="https://github.com/vmware/versatile-data-kit/issues/new/choose">Open an issue</a></li>
-  <li><a href="https://github.com/vmware/versatile-data-kit/discussions/new">Ask a question</a></li>
-</ul>
-
-</details>
+</p>
