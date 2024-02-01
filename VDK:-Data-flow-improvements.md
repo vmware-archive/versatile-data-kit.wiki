@@ -4,7 +4,7 @@
 
 ## Proposed solutions
 
-### Execute whole SQL scripts
+### Execute whole SQL scripts as VDK steps
 
 10_backup_data.sql
 ```sql
