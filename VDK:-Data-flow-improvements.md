@@ -70,7 +70,7 @@ SELECT * from Suppliers;
 config.ini
 ```ini
 [vdk]
-sql_step_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers"], "oracle": ["20_select_all_products.sql"]]
+sql_step_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers.sql"], "oracle": ["20_select_all_products.sql"]]
 ```
 
 ### Example SQL in Python Steps
