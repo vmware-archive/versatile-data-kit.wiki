@@ -6,7 +6,7 @@
 
 ### Execute whole SQL scripts
 
-### Use available plugins for fetching data
+### Use available database plugins for fetching data
 
 ### Pass data between steps
 
