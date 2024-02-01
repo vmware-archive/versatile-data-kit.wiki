@@ -44,8 +44,8 @@ Operations UI
 - [[Overview | Versatile Data Kit Plugins]]
 - [[Installation | Install VDK Plugins]]  
 - [[Develop Plugins]]
-- [[DAGs]]
-- [[Lineage]]
+- [DAGs](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-dag)
+- [Lineage](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-lineage)
 - [[Jupyter]]
 
 </details>
