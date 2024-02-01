@@ -36,5 +36,11 @@ log = logging.getLogger(__name__)
 
 @use_data(steps=[10_sql.py])
 def run(job_input: IJobInput, data_cache: IDataCache):
-    pass
+    products = data_cache["10_sql.py"]
+    for product in products:
+        prod_id = product["ProductID"]
+        response = requests.get(f'https://api.productcount.com/inv/{prod_id}')
+        inv_count = response.json().get("count", 0)
+        product["Count"] = inv_count
+        job_input.send_object_for_ingestion(payload=product, destination_table="Products", method="oracle")
 ```
