@@ -87,6 +87,10 @@ def run(job_input: IJobInput):
 
 ## Pass data between steps
 
+### Overview
+
+### Example SQL to Python
+
 10_run_sql.py
 ```sql
 CREATE TABLE Products (
@@ -120,3 +124,7 @@ def run(job_input: IJobInput, data_cache: IDataCache):
         product["Count"] = inv_count
         job_input.send_object_for_ingestion(payload=product, destination_table="Products", method="oracle")
 ```
+
+### Example Python to Python
+
+### Pro-Con Analysis
