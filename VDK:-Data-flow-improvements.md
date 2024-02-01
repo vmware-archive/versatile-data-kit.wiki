@@ -8,8 +8,30 @@
 
 ### Use available database plugins for fetching data
 
-### Pass data between steps
+#### SQL
 
+10_select_all_users.sql
+```sql
+SELECT * from Users;
+```
+
+20_select_all_products.sql
+```sql
+SELECT * from Products;
+```
+
+30_select_all_suppliers.sql
+```sql
+SELECT * from Suppliers;
+```
+config.ini
+```ini
+sql_drivers=["impala": ["10_select_all_users.sql", "30_select_all_suppliers"], "oracle": ["20_select_all_products.sql"]]
+```
+
+#### SQL in Python
+
+### Pass data between steps
 
 10_run_sql.py
 ```sql
