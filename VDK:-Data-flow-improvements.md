@@ -140,6 +140,8 @@ DROP TABLE Users_Backup;
 
 ## Use available database plugins for fetching data
 
+We should have a way to specify the database driver to use for the specific SQL file in config.ini. In case of executing SQL from python, we should be able to specify the driver in the function call. This way, we can configure multiple databases as data sources and query all of them, provided that the correct plugin is installed.
+
 ### Overview
 
 ### Example SQL Steps
@@ -174,7 +176,10 @@ def run(job_input: IJobInput):
     suppliers = job_input.execute_query("SELECT * from Suppliers", driver="oracle")
 ```
 
-### Pro-ConAnalysis
+### Pro-Con Analysis
+
+**PRO:** Users don't have to write extra code for fetching data from non-default databases
+**CON:** Increased job complexity, e.g. we can have 10 SQL steps, each with a different data source
 
 ## Pass data between steps
 
