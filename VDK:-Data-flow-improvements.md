@@ -134,8 +134,8 @@ DROP TABLE Users_Backup;
 
 ### Pro-Con Analysis
 
-**PRO:** Running SQL becomes a full feature. We can have more complex SQL-only jobs, for example. 
-**PRO:** In mixed jobs, SQL that is not interpolated can be separated into it's own steps   
+**PRO:** Running SQL becomes a full feature. We can have more complex SQL-only jobs, for example.  
+**PRO:** In mixed jobs, SQL that is not interpolated can be separated into it's own steps.  
 **CON:** Implementing this efficiently might not be trivial for some python-sql libraries. Some libraries might not support executing whole scripts in one go.  
 
 ## Use available database plugins for fetching data
