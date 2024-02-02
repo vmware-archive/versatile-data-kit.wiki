@@ -65,6 +65,8 @@ def run(job_input: IJobInput):
 
 ### Can't re-use data that was already fetched
 
+In the below example, we fetch data from an API and want to cross-reference it with data we fetch from a database. We can't split this up in two different steps. We can't pass the data we fetched from the API to a different step.
+
 10_process_data.py
 ```python
 def run(job_input: IJobInput):
