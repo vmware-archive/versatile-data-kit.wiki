@@ -185,6 +185,8 @@ def run(job_input: IJobInput):
 
 ### Overview
 
+If an SQL step ends with a SELECT query, then the result of this query should be available to other steps. If a python step returns a value, that value should be available to other steps. Python steps should be able to specify which data they need from which previous steps and then access it through a shared object, e.g. a data cache that's available in each step.
+
 ### Example SQL to Python
 
 10_run_sql.py
@@ -224,3 +226,8 @@ def run(job_input: IJobInput, data_cache: IDataCache):
 ### Example Python to Python
 
 ### Pro-Con Analysis
+
+**PRO:** Users can front-load expensive operations.  
+**PRO:** Different types of data processing can be decoupled.  
+**PRO:** Easier to understand where data is coming from and how it flows through the system.  
+**CON:** Memory constraints.  
