@@ -32,7 +32,7 @@ And then have the following step
 import sqlite3
 
 def run(job_input: IJobInput):
-    con = sqlite3.connect("tutorial.db")
+    con = sqlite3.connect("company.db")
     cur = con.cursor()
     qres = cur.execute("SELECT * FROM Users")
     rows = qres.fetchall()
