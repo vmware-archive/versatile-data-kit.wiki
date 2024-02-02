@@ -1,5 +1,16 @@
 # Current state
 
+## SQL files
+
+SQL files can only contain a single query. For longer scripts with multiple queries, you have to use python.
+
+```python
+def run(job_input: IJobInput):
+    users = job_input.execute_query("SELECT * from Users");
+    job_input.execute_query("ALTER TABLE Users ADD Email varchar(255);");
+    # something else here    
+```
+
 # Problem statement
 
 # Proposed solutions
