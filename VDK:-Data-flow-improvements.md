@@ -178,8 +178,8 @@ def run(job_input: IJobInput):
 
 ### Pro-Con Analysis
 
-**PRO:** Users don't have to write extra code for fetching data from non-default databases
-**CON:** Increased job complexity, e.g. we can have 10 SQL steps, each with a different data source
+**PRO:** Users don't have to write extra code for fetching data from non-default databases.  
+**CON:** Increased job complexity, e.g. we can have 10 SQL steps, each with a different data source.  
 
 ## Pass data between steps
 
