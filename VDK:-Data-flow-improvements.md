@@ -38,7 +38,9 @@ def run(job_input: IJobInput):
     rows = qres.fetchall()
     # do something fancy with the data
     job_input.send_tabular_data_for_ingestion(rows=rows, column_names=["id", "username", "email"], destination_table="Users")
-``` 
+```
+
+This works fine. The only problem is **VDK already has an SQLite plugin**. It even contains similar code to the one used in the example step. We're asking users to re-implement part of VDK every time they want to connect to a different database. They should just be able to use the existing SQLite plugin.
 
 # Problem statement
 
