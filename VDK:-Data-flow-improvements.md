@@ -13,6 +13,23 @@ def run(job_input: IJobInput):
 
 SQL and python code is not decoupled. This makes it hard to maintain different versions of the data job. For one, checking diffs between versions in source control becomes more challenging. It also goes against the supposed modularity of vdk data jobs. You can't pluck out and SQL step and replace it with something else, for example. Your SQL code leaks into your python code for longer scripts unless you decide to have multiple SQL files with one query each. VDK users should be given an option to keep SQL code separate from python code.
 
+## Pulling data from one database and ingesting into another
+
+Let's say we have an SQLite database and an Oracle database. We'd like to pull data from the SQLite database into Oracle. The VDK data job would have a step like
+
+```python
+
+```
+
+```ini
+[vdk]
+ingest_method_default=ORACLE
+db_default_type=oracle
+oracle_use_secrets=True
+oracle_user=username
+oracle_connection_string=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=myhost.hostme.com)(PORT=1521))(CONNECT_DATA=(SID=mysid)))
+```
+
 # Problem statement
 
 # Proposed solutions
