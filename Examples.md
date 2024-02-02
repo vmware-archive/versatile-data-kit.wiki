@@ -33,6 +33,7 @@ Examples use cases solved with Versatile Data Kit:
 
 ## Job development: debugging and testing 
 - [[Debug Data Job in IDE|example-using-debugger]]
+- [Testing VDK Jobs with Pytest](https://github.com/vmware/versatile-data-kit/wiki/Test-VDK-Data-Jobs-with-pytest)
 
 
 ## Deployment examples 
