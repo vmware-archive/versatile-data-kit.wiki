@@ -11,9 +11,7 @@ def run(job_input: IJobInput):
     # something else here    
 ```
 
-1. Can't have a full SQL script
-2. SQL and python code is not separate. This makes it hard to maintain different version of the data job. Checking diffs between versions in source control becomes more challanging.
-3. Ruins the supposed modularity of vdk data jobs. You can't pluck out and SQL step and replace it with something else, for example.
+SQL and python code is not decoupled. This makes it hard to maintain different versions of the data job. For one, checking diffs between versions in source control becomes more challenging. It also goes against the supposed modularity of vdk data jobs. You can't pluck out and SQL step and replace it with something else, for example. Your SQL code leaks into your python code unless you decide to have multiple SQL files with one query each.
 
 # Problem statement
 
