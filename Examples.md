@@ -30,6 +30,11 @@ Examples use cases solved with Versatile Data Kit:
 - [[Processing data using SQL and local database]]
 - [Processing data using Kimball warehousing templates and a Big Data database (Presto/Trino)](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples)
 
+
+## Job development: debugging and testing 
+- [[Debug Data Job in IDE|example-using-debugger]]
+
+
 ## Deployment examples 
 - [[Scheduling a Data Job for automatic execution]]
 - [Deploying using different python versions](https://github.com/vmware/versatile-data-kit/tree/main/examples/supported-python-versions-example/multiple-python-version-usage)
@@ -44,16 +49,13 @@ Examples use cases solved with Versatile Data Kit:
 
 - [Installation and Getting Started with Operations UI](https://youtu.be/DLRGCCGUp0U?t=111)
 - [VDK Operations User Interface Walkthrough](https://www.youtube.com/watch?v=9BkAOSvXuUg)
+- [[Using Data Job Properties vs Secrets]]
 
 ## Scenarios 
 
 - [Ingest, process, and publish using VDK & Streamlit Vincent Van Gogh's paintings](https://github.com/vmware/versatile-data-kit/tree/main/examples/online-exhibition)
 - [Ingest, process, and publish using VDK & Streamlit American states life expectancy](https://github.com/vmware/versatile-data-kit/tree/main/examples/life-expectancy)
 - [Ingest, process, and publish using VDK & Streamlit analysis of relationship between Natural Gas prices and the temperature](https://github.com/vmware/versatile-data-kit/tree/main/examples/energy)
-
-## Job development examples 
-- [[Debug Data Job in IDE|example-using-debugger]]
-- [[Using Data Job Properties vs Secrets]]
 
 ## Jupyter tutorials
 - [[Create a Data Job through the Jupyter UI]]
