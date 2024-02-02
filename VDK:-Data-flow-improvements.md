@@ -15,11 +15,7 @@ SQL and python code is not decoupled. This makes it hard to maintain different v
 
 ## Pulling data from one database and ingesting into another
 
-Let's say we have an SQLite database and an Oracle database. We'd like to pull data from the SQLite database into Oracle. The VDK data job would have a step like
-
-```python
-
-```
+Let's say we have an SQLite database and an Oracle database. We'd like to pull data from the SQLite database into Oracle. We configure the vdk data job to ingest into Oracle
 
 ```ini
 [vdk]
@@ -29,6 +25,20 @@ oracle_use_secrets=True
 oracle_user=username
 oracle_connection_string=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=myhost.hostme.com)(PORT=1521))(CONNECT_DATA=(SID=mysid)))
 ```
+
+And then have the following step
+
+```python
+import sqlite3
+
+def run(job_input: IJobInput):
+    con = sqlite3.connect("tutorial.db")
+    cur = con.cursor()
+    qres = cur.execute("SELECT * FROM Users")
+    rows = qres.fetchall()
+    # do something fancy with the data
+    job_input.send_tabular_data_for_ingestion(rows=rows, column_names=["id", "username", "email"], destination_table="Users")
+``` 
 
 # Problem statement
 
