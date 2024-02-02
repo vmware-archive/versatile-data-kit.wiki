@@ -63,6 +63,23 @@ def run(job_input: IJobInput):
 
 ### Can't re-use data that was already fetched
 
+10_process_data.py
+```python
+def run(job_input: IJobInput):
+    data = []
+    response = requests.get(f'https://api.someapi.com/users/active')
+    data = response.json()
+    data = process_data(data)
+    # Want to further enrich the data with data I have in a db
+    # Can't do it in a separate step, has to be this one again
+    con = sqlite3.connect("company.db")
+    cur = con.cursor()
+    qres = cur.execute("SELECT * FROM Users where Status='ACTIVE'")
+    sup_data = qres.fetchall()
+    data = cross_reference(data, sup_data)
+    # Send for ingestion
+```
+
 # Problem statement
 
 # Proposed solutions
