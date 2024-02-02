@@ -189,7 +189,7 @@ If an SQL step ends with a SELECT query, then the result of this query should be
 
 ### Example SQL to Python
 
-10_run_sql.py
+10_run_sql.sql
 ```sql
 CREATE TABLE Products (
     id int NOT NULL AUTO_INCREMENT,
@@ -212,9 +212,9 @@ from vdk.api.job_input import IJobInput
 
 log = logging.getLogger(__name__)
 
-@use_data(steps=[10_sql.py])
+@use_data(steps=[10_run_sql.sql])
 def run(job_input: IJobInput, data_cache: IDataCache):
-    products = data_cache["10_sql.py"]
+    products = data_cache["10_run_sql.sql"]
     for product in products:
         prod_id = product["ProductID"]
         response = requests.get(f'https://api.productcount.com/inv/{prod_id}')
@@ -225,9 +225,49 @@ def run(job_input: IJobInput, data_cache: IDataCache):
 
 ### Example Python to Python
 
+10_process_data.py
+```python
+def run(job_input: IJobInput):
+    data = []
+    response = requests.get(f'https://api.someapi.com/users/active')
+    data = response.json()
+    data = process_data(data)
+    return data
+```
+
+20_some_queries.sq
+
+```sql
+-- Do something in sql between the two python steps
+Select * from Products;
+```
+
+30_more_processing.py
+```python
+@use_data(steps=[10_process_data.py])
+def run(job_input: IJobInput, data_cache: IDataCache):
+    data = data_cache["10_process_data.py"]
+    con = sqlite3.connect("company.db")
+    cur = con.cursor()
+    qres = cur.execute("SELECT * FROM Users where Status='ACTIVE'")
+    sup_data = qres.fetchall()
+    data = cross_reference(data, sup_data)
+    # Send for ingestion
+    return data
+```
+
+40_something_else.py
+```python
+@use_data(steps=["20_some_queries.sql", "30_more_processing.py"])
+def run(job_input: IJobInput, data_cache: IDataCache):
+     data = data_cache["20_some_queries.sql.py"]
+     other_data = data_cache["30_more_processing.py"]
+```
+
 ### Pro-Con Analysis
 
 **PRO:** Users can front-load expensive operations.  
 **PRO:** Different types of data processing can be decoupled.  
 **PRO:** Easier to understand where data is coming from and how it flows through the system.  
+**CON:** Needs pre-processing of data job files to figure out which data to cache and which to discard.  
 **CON:** Memory constraints.  
