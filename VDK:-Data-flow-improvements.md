@@ -44,6 +44,8 @@ This works fine. The only problem is **VDK already has an SQLite plugin**. It ev
 
 ## Passing data between steps
 
+### Can't front-load expensive operations
+
 10_complicated_query.sql
 ```sql
 -- something complex that prepares the db for ingestion
@@ -58,6 +60,8 @@ def run(job_input: IJobInput):
     # processing logic for response.json
     job_input.send_tabular_data_for_ingestion(rows=data, column_names=["id", "something", "something_else"], destination_table="stuff")
 ```
+
+### Can't re-use data that was already fetched
 
 # Problem statement
 
