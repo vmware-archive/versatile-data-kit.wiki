@@ -72,6 +72,7 @@ def run(job_input: IJobInput):
     data = process_data(data)
     # Want to further enrich the data with data I have in a db
     # Can't do it in a separate step, has to be this one again
+    # The other option is to store it in a temp table and select it later
     con = sqlite3.connect("company.db")
     cur = con.cursor()
     qres = cur.execute("SELECT * FROM Users where Status='ACTIVE'")
