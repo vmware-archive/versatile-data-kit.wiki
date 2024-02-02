@@ -42,6 +42,23 @@ def run(job_input: IJobInput):
 
 This works fine. The only problem is **VDK already has an SQLite plugin**. It even contains similar code to the one used in the example step. We're asking users to re-implement part of VDK every time they want to connect to a different database. They should just be able to use the existing SQLite plugin.
 
+## Passing data between steps
+
+10_complicated_query.sql
+```sql
+-- something complex that prepares the db for ingestion
+```
+
+20_fetch_data.py
+```python
+def run(job_input: IJobInput):
+    # takes a long time to execute
+    data = []
+    response = requests.get(f'https://api.oldserver.com/fetchall')
+    # processing logic for response.json
+    job_input.send_tabular_data_for_ingestion(rows=data, column_names=["id", "something", "something_else"], destination_table="stuff")
+```
+
 # Problem statement
 
 # Proposed solutions
