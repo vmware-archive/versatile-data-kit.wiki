@@ -244,7 +244,7 @@ Select * from Products;
 
 30_more_processing.py
 ```python
-@use_data(steps=[10_process_data.py])
+@use_data(steps=["10_process_data.py"])
 def run(job_input: IJobInput, data_cache: IDataCache):
     data = data_cache["10_process_data.py"]
     con = sqlite3.connect("company.db")
