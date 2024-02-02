@@ -93,6 +93,8 @@ def run(job_input: IJobInput):
 
 ### Overview
 
+Executing SQL scripts as separate steps gives users the option to separate their SQL code from their python code. This way, it's much clearer what each step does, e.g. SQL steps always query a database.
+
 ### Example
 
 10_backup_data.sql
