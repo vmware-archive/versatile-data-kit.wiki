@@ -1,4 +1,4 @@
-# Python dependencies (requirements.txt)
+## Python dependencies (requirements.txt)
 This file is needed for a Data Job that uses external Python libraries. It only applies to Data Job runs over the Cloud (Kubernetes) infrastructure. The effect is the same as executing 'pip install -r requirements.txt'.
 For local runs of the job, you will need to install the requirements manually in your execution virtualenv.
 
