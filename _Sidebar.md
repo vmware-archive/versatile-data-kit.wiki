@@ -52,12 +52,6 @@ Operations UI
 </details>
 <details>
 <summary>User Guide</summary>
-
-- [[Overview | User-Guide#overview]]
-- [[Installation | User-Guide#installation]]
-- [[Data Job Types | User-Guide#data-job-types]]
-- [[Data Job Structure | User-Guide#data-job-structure]]
-- [[Python steps (.py) | User-Guide#python-steps-py]]
 - [[Ingesting data | User-Guide#ingesting-data]]
 - [[Python dependencies (requirements.txt) | User-Guide#python-dependencies-requirementstxt]]
 - [[Data Job Execution | User-Guide#data-job-execution]]
