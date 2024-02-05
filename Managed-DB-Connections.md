@@ -41,18 +41,7 @@ A relevant integration for data sources is `vdk-singer` which provides integrati
 - Workday Raas
 - Zoom
 - ...
-### [Targets](https://www.singer.io/#targets) consume data from taps and do something with it, like load it into a file, API, or database: 
-- CSV
-- Google BigQuery
-- Google Sheets
-- Keboola
-- Magneto BI
-- PostgreSQL
-- Rakam
-- ReSci
-- Stitch 
-- data.world
-- ...
+
 
 You can see all supported plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins). 
 
