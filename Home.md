@@ -33,7 +33,7 @@ Versatile Data Kit allows you to implement automated pull ingestion and batch da
 </td>
 <td>
 
-Complete collection of documented <br>
+Complete collection of <br>
 step-by-step tutorials
 
 </td>
