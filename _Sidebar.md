@@ -17,7 +17,6 @@ SDK Key Concepts
 - [[Properties]]
 - [[Templates]]
 - [[Configuration]]
-- [[Resiliency]]
 - [[Data jobs Development Workflow]]
 </details>
 
@@ -29,6 +28,7 @@ SDK Key Concepts
 - [[Install VDK Control Service with custom SDK]]
 - [Examples](https://github.com/vmware/versatile-data-kit/wiki/Examples#infrastructure-operators)
 - [[Python Dependencies]]
+- [[Resiliency]]
 
 Control Service Key Concepts
 - [[Execution]]
