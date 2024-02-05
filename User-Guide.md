@@ -1,7 +1,5 @@
 > :warning: IN PROGRESS
 
-- [Ingesting data](#ingesting-data)
-- [Data Job Properties](#data-job-properties)
 - [Data Job Configuration](#data-job-configuration)
 - [Python dependencies (requirements.txt)](#python-dependencies--requirementstxt-)
 - [Resiliency](#resiliency)
@@ -17,37 +15,6 @@ Only scripts which have implemented run(job_input) method will be executed.<br>
 VDK will not execute any other Python files and can be used to store common code (libraries) to be reused in job steps.
 
 Note: Query parameter substitution works the same way for SQL scripts and Python: job_input.execute_query() method.
-
-# Ingesting data  
-As usual - it is a one-liner, e.g.:
-
-Example: send any JSON-able Python object for ingestion
-```python
-job_input.send_object_for_ingestion( {'some number': 4098, 'some text': "hi!"}, "name_of_table_that_receives_the_data" ) # Every Python object is a dictionary, so we are showing an example with a dictionary here.
-```
-For real-life production examples you can check [[examples]], e.g. example-ingest-from-api.
-
-# Data Job Properties
-Data jobs support properties stored in Control Service API by default (plugins can extend this). Job properties serve to:
-
-- store credentials securely
-- store Data Job state
-- store job deployment configuration 
-
-The [IProperties](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-properties) interface in JobInput is used to manipulate the properties.
-
-To be able to use Data Jobs properties, You can then manipulate the properties using a code like this one:
-
-```python
-def run(job_input: IJobInput):
-    properties = job_input.get_all_properties()
-    properties["db_pass"] = "the password goes here"
-    job_input.set_all_properties(properties)
-```
-or using CLI 
-```bash
-vdk properties --help
-```
 
 # Data Job Configuration
 
