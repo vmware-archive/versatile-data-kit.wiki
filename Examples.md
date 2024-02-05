@@ -36,9 +36,11 @@ Examples use cases solved with Versatile Data Kit:
 - [Testing VDK Jobs with Pytest](https://github.com/vmware/versatile-data-kit/wiki/Test-VDK-Data-Jobs-with-pytest)
 
 <br>
-<br>
+
 
 ### ➡️ Next Section VDK SDK: [[SDK Key Concepts]]
+
+<br>
 
 ## Deployment examples 
 - [[Scheduling a Data Job for automatic execution]]
