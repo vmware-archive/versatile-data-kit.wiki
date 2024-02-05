@@ -26,7 +26,7 @@ In this community meeting, [Paul Murphy](https://www.linkedin.com/in/paul-murphy
 We'll discuss the benefits of running your data creation and model training on the platform and all the benefits you will get!!
 
 
-## Streamlining Dataset Creation and Debugging in AI/Data Models - [Watch Recording](https://youtu.be/WPH3FbgOA_8)
+## Streamlining Dataset Creation and Debugging in AI/Data Models - [recording](https://youtu.be/WPH3FbgOA_8)
 
 Agenda
 0. quick intro of VDK, the team, and people who have been working/using VDK
