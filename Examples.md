@@ -37,6 +37,7 @@ Examples use cases solved with Versatile Data Kit:
 
 <br>
 <br>
+
 ### ➡️ Next Section VDK SDK: [[SDK Key Concepts]]
 
 ## Deployment examples 
@@ -78,4 +79,5 @@ _The source code for the examples can be found in git at https://github.com/vmwa
 
 
 <br>
+
 ### ➡️ Next Section Control Service: [[Python Dependencies]]
