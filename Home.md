@@ -13,7 +13,7 @@ Versatile Data Kit allows you to implement automated pull ingestion and batch da
 - ingest data from another system, database, or API;
 - clean and transform ingested data into a schema convenient for reporting (such as a data warehouse model);
 - refresh or aggregate data on a scheduled basis;
-- reuse/expose a simplified / use-case-specific / cleaned-up schema to third parties.
+- reuse or expose a simplified / use-case-specific / cleaned-up schema to third parties.
 
 <br>
 
