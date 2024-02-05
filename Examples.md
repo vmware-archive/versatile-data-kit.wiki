@@ -1,5 +1,5 @@
 
-Examples of use cases solved with Versatile Data Kit: 
+Examples of use cases solved with **Versatile Data Kit SDK**: 
 
 # Data Engineering
 
