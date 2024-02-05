@@ -1,8 +1,8 @@
-Next Sections:
+### Next Sections:
 
 
-➡️ [[UI Overview]]
+### ➡️ [[UI Overview]]
 
-➡️ [[UI Installation]]
+### ➡️ [[UI Installation]]
 
-➡️ [[UI Getting Started]]
+### ➡️ [[UI Getting Started]]
