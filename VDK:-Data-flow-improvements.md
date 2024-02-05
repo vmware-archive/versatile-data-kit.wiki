@@ -44,9 +44,6 @@ This works fine. The only problem is **VDK already has an SQLite plugin**. It ev
 
 ## Passing data between steps
 
-1. SQL support in VDK is not fully-featured
-2. Users do not have full control of the data flow in VDK data jobs
-
 ### Can't front-load risky or expensive operations
 
 The below example prepares the database for ingestion in the first step. In the second step, it does a GET request that has a high chance to fail because it fetches a large amount of data. If the request fails, the job fails. However, if the job fails, the SQL step was for nothing. We'd like to execute the risky request before we run the SQL, but we can't. It would be nice if we could front-load risky or expensive operations and use that data in later steps. This way, the job fails fast and no unnecessary steps are executed in case of failure.
@@ -89,6 +86,8 @@ def run(job_input: IJobInput):
 ```
 
 # Problem statement
+1. SQL support in VDK is not fully-featured
+2. Users do not have full control of the data flow in VDK data jobs
 
 # Proposed solutions
 
