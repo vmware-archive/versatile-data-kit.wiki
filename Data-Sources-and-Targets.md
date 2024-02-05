@@ -1,4 +1,4 @@
-VDK provides Managed DB Connections via Plugins.
+VDK integrates Data Sources and Targets via Plugins.
 Versatile Data Kit supports querying multiple databases using its [Plugin framework](https://github.com/vmware/versatile-data-kit/wiki/dictionary#vdk-plugins). 
 
 # Data Source Plugin
