@@ -6,3 +6,5 @@ requirements.txt file follows a specific format that is described here: https://
 
 We recommend explicitly specifying the versions of the dependencies and using fixed versions. This makes the Data Job builds much more stable and reproducible.
 Do not override VDK version, all jobs are automatically running the same (maybe latest) version of VDK thus ensure better quality and reproducibility.
+
+### ➡️ Next Section: [[Resiliency]]
