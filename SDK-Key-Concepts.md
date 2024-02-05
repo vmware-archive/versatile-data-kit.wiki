@@ -2,7 +2,7 @@
 - [[Data-Job]]
 - [[Ingestion]]
 - [[Transformation]]
-- [[Managed DB Connections]]
+- [[Data Sources and Targets]]
 - [[Properties]]
 - [[Templates]]
 - [[Configuration]]
