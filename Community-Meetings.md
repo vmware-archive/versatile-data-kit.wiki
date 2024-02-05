@@ -18,6 +18,8 @@ _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
 
 ## VDK Machine Learning Roadmap - [recording](https://youtu.be/LtX-4XuNcAM?si=BjAhMe06Xmjo8wEO)
 
+### Agenda
+
 0. quick intro of VDK, the team, and people who have been working/using VDK
 1. Latest Release? (Stanley)
 2. VDK Roadmap for ML Projects
@@ -28,8 +30,7 @@ We'll discuss the benefits of running your data creation and model training on t
 
 ## Streamlining Dataset Creation and Debugging in AI/Data Models - [recording](https://youtu.be/WPH3FbgOA_8)
 
-Agenda
-0. quick intro of VDK, the team, and people who have been working/using VDK
+### Agenda
 1. Latest Release (Antoni)
 2. Streamlining Dataset Creation and Debugging in AI/Data Models (Antoni)
 3. Data Makers Fest (Agi)
