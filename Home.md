@@ -7,7 +7,15 @@
 
 ***
 <p align="center">
-To get started with VDK:
+
+Versatile Data Kit allows you to implement automated pull ingestion and batch data processing. Typical use cases are:
+
+- ingest data from another system, database, or API;
+- clean and transform ingested data into a schema convenient for reporting (such as a data warehouse model);
+- refresh or aggregate data on a scheduled basis;
+- reuse/expose a simplified / use-case-specific / cleaned-up schema to third parties.
+
+<br>
 
 <table align="center">
 <tr>
