@@ -13,8 +13,22 @@ There are can be different types of Data Jobs depending on what they do:
 - Processing jobs - jobs that process data from one database and populate another database
 - Publishing jobs - jobs that update and publish the end-user facing report or export data for user-facing app consumption
 
+You can read more about the differences in data between those at [[Business Intelligence journey|bi journey]]
 
-A typical Publishing Job 
+### A typical Ingestion job:
+- Reads from some API or database
+- Does NOT do any transformations on the data (besides formating the payload to be accepted by target (e.g json serialization)). 
+- Pushes the data to some Ingestion target
+
+### A typical Processing job:
+
+- Creates a materialised view
+- Data comes from a source database
+- Data goes to a target database
+- Data in the target database is in a star schema
+- Schema is populated using standard fact/dimension loading strategies (relevant ones are implemented in the platform, so it is 1-liner in terms of Data Job code)
+
+### A typical Publishing Job 
 - Pull data into memory and create (tableau) extract or publishes SQL query/view to a reporting system
 - Caches data into caching service so that it can be used by User facing UI (for example)
 
