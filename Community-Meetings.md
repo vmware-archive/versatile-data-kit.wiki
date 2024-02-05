@@ -1,4 +1,4 @@
-# Next Meeting - 31th of January 16:00 CET
+# Next Meeting - 28th of February 16:00 CET
 
 ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
@@ -7,7 +7,8 @@ _Meetings are recorded and available to the public.<br>_
 _Please don't hesitate to start a conversation.<br>_
 _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
 
-## WORKSHOP
+
+## Data Sources - Guided Workshop w/ Versatile Data Kit - [Watch Recording](https://youtu.be/vdc4FC1pj6w?si=MrLF8Crf6ZENgc6h)
 ![YT Thumb](https://github.com/vmware/versatile-data-kit/assets/11227374/b6f85968-cb77-4f82-9181-4ecdba67513c)
 
 
@@ -15,9 +16,6 @@ _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
 0. quick intro of VDK, the team, and people who have been working/using VDK (Agi)
 1. Latest Release? (Antoni)
 2. Workshop (Anotni)
-
-In this community meeting, [Paul Murphy](https://www.linkedin.com/in/paul-murphy-0278a83a/) will present how VDK will be able to help with all aspects of ML workflows.
-We'll discuss the benefits of running your data creation and model training on the platform and all the benefits you will get!!
 
 
 
