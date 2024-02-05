@@ -36,6 +36,8 @@ Examples use cases solved with Versatile Data Kit:
 - [Testing VDK Jobs with Pytest](https://github.com/vmware/versatile-data-kit/wiki/Test-VDK-Data-Jobs-with-pytest)
 
 
+### ➡️ Next Section VDK SDK: [[SDK Key Concepts]]
+
 ## Deployment examples 
 - [[Scheduling a Data Job for automatic execution]]
 - [Deploying using different python versions](https://github.com/vmware/versatile-data-kit/tree/main/examples/supported-python-versions-example/multiple-python-version-usage)
@@ -74,4 +76,5 @@ Examples use cases solved with Versatile Data Kit:
 _The source code for the examples can be found in git at https://github.com/vmware/versatile-data-kit/tree/main/examples_
 
 
-### ➡️ Next Section: [[SDK Key Concepts]]
+
+### ➡️ Next Section Control Service: [[Python Dependencies]]
