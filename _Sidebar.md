@@ -17,6 +17,9 @@ SDK Key Concepts
 - [[Properties]]
 - [[Templates]]
 - [[Configuration]]
+- [[Python Dependencies]]
+- [[Resiliency]]
+- [[Data jobs Development Workflow]]
 </details>
 
 <details>
