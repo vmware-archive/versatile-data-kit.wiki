@@ -28,14 +28,14 @@ We'll discuss the benefits of running your data creation and model training on t
 
 ## Streamlining Dataset Creation and Debugging in AI/Data Models - [Watch Recording](https://youtu.be/WPH3FbgOA_8)
 
-## Agenda
+Agenda
 0. quick intro of VDK, the team, and people who have been working/using VDK
 1. Latest Release (Antoni)
 2. Streamlining Dataset Creation and Debugging in AI/Data Models (Antoni)
 3. Data Makers Fest (Agi)
 4. Thank yous, ⭐ and next meeting - 29th of Nov. 
 
-### Streamlining Dataset Creation and Debugging in AI/Data Models
+Streamlining Dataset Creation and Debugging in AI/Data Models
 
 In an era where data is vital for machine learning models, efficient dataset creation and debugging mechanisms are the need of the hour. While platforms like HuggingFace offer a plethora of pre-existing datasets, they need more tools for easy dataset creation and management by end-users. Our presentation focuses on solving these challenges by extending the Versatile Data Kit (VDK), an open-source framework for developing and managing data pipelines.
 Key Challenges:
