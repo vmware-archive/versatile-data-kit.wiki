@@ -1,10 +1,5 @@
 > :warning: IN PROGRESS
 
-- [Overview](#overview)
-- [Installation](#installation)
-- [Data Job Types](#data-job-types)
-- [Data Job Structure](#data-job-structure)
-- [Python steps (.py)](#python-steps--py-)
 - [Ingesting data](#ingesting-data)
 - [Data Job Properties](#data-job-properties)
 - [Data Job Configuration](#data-job-configuration)
@@ -14,88 +9,12 @@
 
 <!-- Table of contents generated with markdown-toc: http://ecotrust-canada.github.io/markdown-toc -->
 
-# Overview 
 
-Versatile Data Kit feature allows you to implement automated pull ingestion and batch data processing. Typical use cases are:
-
-- ingest data from another system, database, or API;
-- clean and transform ingested data into a schema convenient for reporting (such as a data warehouse model);
-- refresh or aggregate data on a scheduled basis;
-- reuse/expose a simplified / use-case-specific / cleaned-up schema to third parties.
-
-
-
-# Installation
-See [[Installation]]
-
-# Data Job Types
-There are can be different types of Data Jobs depending on what they do:
-
-- Ingestion jobs - jobs that add data to a database
-- Processing jobs - jobs that process data from one database and populate another database
-- Publishing jobs - jobs that update and publish the end-user facing report or export data for user-facing app consumption
-
-
-
-You can read more about the differences in data between those at [[Business Intelligence journey|bi journey]]
-
-A typical Ingestion job:
-- Reads from some API or database
-- Does NOT do any transformations on the data (besides formating the payload to be accepted by target (e.g json serialization)). 
-- Pushes the data to some Ingestion target
-
-A typical Processing job:
-
-- Creates a materialised view
-- Data comes from a source database
-- Data goes to a target database
-- Data in the target database is in a star schema
-- Schema is populated using standard fact/dimension loading strategies (relevant ones are implemented in the platform, so it is 1-liner in terms of Data Job code)
-
-A typical Publishing Job 
-- Pull data into memory and create (tableau) extract or publishes SQL query/view to a reporting system
-- Caches data into caching service so that it can be used by User facing UI (for example)
-
-
-# Data Job Structure
-
-```
-example/
-├── 10_ensure_example_table_exists.sql (optional)
-├── 20_add_data_to_example_table.py (optional)
-├── 30_sql_step.sql (optional)
-├── config.ini
-├── requirements.txt (optional)
-example.keytab (optional)
-```
-
-## Data Job steps
-Data Job steps exist as .sql and/or .py files in a directory along with the job configuration. Scripts are executed in alphabetical order, e.g. if we have a Data Job that consists of file1.sql and file2.py , then file1.sql will be executed first, followed by file2.py.
-
-### SQL Steps
-
-SQL steps (.sql)
-SQL scripts are standard SQL scripts. They are executed against configured database. (run vdk config-help to see how to configure it)
-
-Common uses of SQL steps are:
-
-- aggregating data from other tables to a new one 
-- creating a table or a view that is needed for the python steps
-
-Queries in .sql files can be parametrised. A valid query parameter looks like → {parameter}. Parameters will be automatically replaced if there is a corresponding value existing in the [[Data Job properties|dictionary#data-job-properties]] or (if used) [[Data Job Arguments|dictionary#data-job-arguments]].
-
-# Python steps (.py)
-This is the structure of a python step:
-
-```python
-def run(job_input: IJobInput):
-    job_input.do_something()
-```
 
 See the [documentation of the job_input object methods](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/api/job_input.py) for details about the capabilities.
 
 Only scripts which have implemented run(job_input) method will be executed.<br>
-Any other python files will not be executed by VDK and can be used to store common code (libraries) to be reused in job steps.
+VDK will not execute any other Python files and can be used to store common code (libraries) to be reused in job steps.
 
 Note: Query parameter substitution works the same way for SQL scripts and Python: job_input.execute_query() method.
 
