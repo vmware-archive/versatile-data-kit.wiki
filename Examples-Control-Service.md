@@ -17,17 +17,8 @@ Examples of use cases solved with **Versatile Data Kit Control Service**:
 - [VDK Operations User Interface Walkthrough](https://www.youtube.com/watch?v=9BkAOSvXuUg)
 - [[Using Data Job Properties vs Secrets]]
 
-## Scenarios 
-
-- [Ingest, process, and publish using VDK & Streamlit Vincent Van Gogh's paintings](https://github.com/vmware/versatile-data-kit/tree/main/examples/online-exhibition)
-- [Ingest, process, and publish using VDK & Streamlit American states life expectancy](https://github.com/vmware/versatile-data-kit/tree/main/examples/life-expectancy)
-- [Ingest, process, and publish using VDK & Streamlit analysis of relationship between Natural Gas prices and the temperature](https://github.com/vmware/versatile-data-kit/tree/main/examples/energy)
-
-## Jupyter tutorials
-- [[Create a Data Job through the Jupyter UI]]
-- [[Develop a Data Job through the Jupyter UI]]
+## Jupyter tutorials 
 - [[Deploy Data Job through the Jupyter UI]]
-- [[Convert Data Job to Jupyter Notebook]]
 
 ## Infrastructure operators 
 
