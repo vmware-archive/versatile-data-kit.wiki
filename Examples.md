@@ -31,11 +31,27 @@ Examples of use cases solved with **Versatile Data Kit SDK**:
 - [Processing data using Kimball warehousing templates and a Big Data database (Presto/Trino)](https://github.com/vmware/versatile-data-kit/wiki/SQL-Data-Processing-templates-examples)
 
 
+## Jupyter tutorials
+- [[Create a Data Job through the Jupyter UI]]
+- [[Develop a Data Job through the Jupyter UI]]
+- [[Convert Data Job to Jupyter Notebook]]
+
+
 ## Job development: debugging and testing 
 - [[Debug Data Job in IDE|example-using-debugger]]
 - [Testing VDK Jobs with Pytest](https://github.com/vmware/versatile-data-kit/wiki/Test-VDK-Data-Jobs-with-pytest)
 
+
+## Scenarios 
+
+- [Ingest, process, and publish using VDK & Streamlit Vincent Van Gogh's paintings](https://github.com/vmware/versatile-data-kit/tree/main/examples/online-exhibition)
+- [Ingest, process, and publish using VDK & Streamlit American states life expectancy](https://github.com/vmware/versatile-data-kit/tree/main/examples/life-expectancy)
+- [Ingest, process, and publish using VDK & Streamlit analysis of relationship between Natural Gas prices and the temperature](https://github.com/vmware/versatile-data-kit/tree/main/examples/energy)
+
+
 <br>
 
 ### ➡️ Next Section: [[SDK Key Concepts]]
+
+### See also: [Control Service Examples](https://github.com/vmware/versatile-data-kit/wiki/Examples-Control-Service)
 
