@@ -33,3 +33,5 @@ _The source code for the examples can be found in git at https://github.com/vmwa
 <br>
 
 ### ➡️ Next Section Control Service: [[Python Dependencies]]
+
+### ➡️ See also: [Control Service Examples](https://github.com/vmware/versatile-data-kit/wiki/Examples-Control-Service)
