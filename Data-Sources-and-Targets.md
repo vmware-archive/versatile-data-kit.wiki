@@ -9,7 +9,7 @@ Versatile Data Kit supports querying multiple databases using its [Plugin framew
 A relevant integration for data sources is `vdk-singer` which provides integration with [singer.io](http://singer.io/) and provides connectors for a lot of APIs. It provides a separate command for listing the available sources with command `vdk singer --list`
 
 ## Available connections can be seen in Singer Taps: 
-### [Taps](https://www.singer.io/#taps) extract data from any source and write it to a standard stream in a JSON-based format: 
+[Taps](https://www.singer.io/#taps) extract data from any source and write it to a standard stream in a JSON-based format: 
 - 3PL Central
 - AdRoll
 - Amazon S3 CSV
