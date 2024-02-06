@@ -56,7 +56,7 @@ A relevant integration for data sources is `vdk-singer` which provides integrati
 - ...
 
 
-You can see all supported plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins). 
+You can see all supported plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins). 
 
 [Open a new ticket](https://github.com/vmware/versatile-data-kit/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) if your source/target is missing.
 
