@@ -8,7 +8,7 @@ Versatile Data Kit supports querying multiple databases using its [Plugin framew
 # Singer.io
 A relevant integration for data sources is `vdk-singer` which provides integration with [singer.io](http://singer.io/) and provides connectors for a lot of APIs. It provides a separate command for listing the available sources with command `vdk singer --list`
 
-## Available connections can be seen in Singer Taps and Targets: 
+## Available connections can be seen in Singer Taps: 
 ### [Taps](https://www.singer.io/#taps) extract data from any source and write it to a standard stream in a JSON-based format: 
 - 3PL Central
 - AdRoll
@@ -42,10 +42,23 @@ A relevant integration for data sources is `vdk-singer` which provides integrati
 - Zoom
 - ...
 
+## VDK Targets:
+- File
+- HTTP
+- Huggingface
+- PostgreSQL
+- Impala
+- Trino
+- Greenplum
+- SQLite 
+- Oracle 
+- DuckDB
+- ...
+
 
 You can see all supported plugins [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-core/plugins). 
 
-[Open a new ticket](https://github.com/vmware/versatile-data-kit/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) if your database is missing.
+[Open a new ticket](https://github.com/vmware/versatile-data-kit/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) if your source/target is missing.
 
 You can always develop your own plugins and contribute them to our repository so other people can reuse your code. 
 
