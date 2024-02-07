@@ -1,8 +1,8 @@
 ## Data Job Deployment
 
-Deployment takes both the build/code and the deployment-specific properties, builds and packages them and once a Data Job is deployed, it is ready for immediate execution in the execution environment. It can be scheduled to run periodically.
-
-To Deploy a job using Jupyter Notebooks, follow this [guide](https://github.com/vmware/versatile-data-kit/wiki/Deploy-Data-Job-through-the-Jupyter-UI).
+> Deployment takes both the build/code and the deployment-specific properties, builds and packages them and once a Data Job is deployed, it is ready for > immediate execution in the execution environment. It can be scheduled to run periodically.
+>
+> To Deploy a job using Jupyter Notebooks, follow this [guide](https://github.com/vmware/versatile-data-kit/wiki/Deploy-Data-Job-through-the-Jupyter-UI).
 
 
 ## Part 2: Deployment
