@@ -1,6 +1,8 @@
 ## Overview
 
-> This Guide includes information about **each of the stages for Scheduling and Executing Data Jobs** automatically and **an example**.
+> This Guide includes
+> - information about each stage for **Scheduling and Executing Data Jobs** automatically 
+> - and **an example**.
 >
 > We will use local installation of the Versatile Data Kit Control Service to create and schedule a continuously running [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). 
 >
