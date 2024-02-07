@@ -9,10 +9,7 @@
 
 # Interfaces
 ➡️ See [[Versatile Data Kit interfaces|interfaces]] for a list of interfaces.
- 
-# User Guide 
 
-➡️ [[User Guide]] is the most detailed documentation for data engineers and scientists wanting to use VDK. If you have a question and the answer is unclear, tell us (open an issue), and we will update it.
 
 # Operators Guide 
 
