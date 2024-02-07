@@ -1,19 +1,18 @@
 ## Data Job Execution
 
-An instance of a running Data Job deployment is called an execution.
-
-Data Job execution can run a Data Job one or more times. If a run (attempt) fails due to a platform error, the job can be automatically re-run (this is configurable by Control Service operators).
-
-This applies only to executions in the "Cloud" (Kubernetes). Local executions always comprise a single attempt.
-
-See [Data Job Attempt](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-attempt).
-See [opid-executionid-attemptid diagram](https://github.com/vmware/versatile-data-kit/wiki/dictionary#opid-executionid-attemptid). is triggered manually by user or when user is developing locally.
-
-When scheduled in **Control Service Cloud**, jobs run in a container. <br>
-They have a couple of Gigabytes of local storage, which is available only during the execution of the job. <br>
-Then, the container is deleted.
-
-Those resources can be configured per job during deployment.
+> An instance of a running Data Job deployment is called an execution.
+>
+> Data Job execution can run a Data Job one or more times. If a run (attempt) fails due to a platform error, the job can be automatically re-run (this is configurable by Control Service operators).
+>
+> This applies only to executions in the "Cloud" (Kubernetes). Local executions always comprise a single attempt.
+>
+> See [Data Job Attempt](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job-attempt).
+> See [opid-executionid-attemptid diagram](https://github.com/vmware/versatile-data-kit/wiki/dictionary#opid-executionid-attemptid). is triggered manually by user or when user is developing locally.
+>
+> When scheduled in **Control Service Cloud**, jobs run in a container. <br>
+> They have a couple of Gigabytes of local storage, which is available only during the execution of the job. <br>
+> Then, the container is deleted.
+> Those resources can be configured per job during deployment.
 
 ## Part 3: Execution
 
