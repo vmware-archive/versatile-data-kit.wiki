@@ -66,4 +66,6 @@ vdk execute --logs -n hello-world -t my-team --execution-id [execution-id-printe
 
 Keep in mind that logs are kept only for the last few executions of a Data Job so looking too far into the past is not possible.
 
-### Next Section: [[Production]]
+
+
+### ➡️ Next Section: [[Production]]
