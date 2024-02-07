@@ -31,8 +31,9 @@ SDK Key Concepts
 - [[Data jobs Development Workflow]]
 
 Control Service Key Concepts
-- [[Execution]]
+- [[Scheduling a Data Job for automatic execution]]
 - [[Deployment]]
+- [[Execution]]
 - [[Production]]
 
 Operations UI
