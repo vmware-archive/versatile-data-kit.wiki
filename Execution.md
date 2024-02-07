@@ -16,6 +16,8 @@
 
 ## Part 3: Execution
 
+> Part 2: [[Deployment]]
+
 After the deployment is complete, the Control Service will automatically go ahead and execute the job according to its schedule. The list of executions can be verified at any point by using the following command:
 ```sh
 vdk execute --list -n hello-world -t my-team
