@@ -4,45 +4,7 @@ In this example, we will use a local installation of the Versatile Data Kit Cont
 
 ## Prerequisites
 
-In order to install the Control Service of the Versatile Data Kit locally, the following products are required:
-- [helm](https://helm.sh/docs/intro/install)
-- [docker](https://docs.docker.com/get-docker)
-- [kind](https://kind.sigs.k8s.io/docs/user/quick-start/#installation) (version 0.11.1 or later)
-
-## Installation
-
-### Install SDK
-
-You can install Versatile Data Kit and the plugins required for this example by running the following commands from a terminal:
-```sh
-pip install quickstart-vdk
-```
-Note that Versatile Data Kit requires Python 3.7+. 
-See the [main guide](https://github.com/vmware/versatile-data-kit/blob/main/README.md#getting-started) for getting started with quickstart-vdk for more details.
-
-### Install and start the Control Service server
-
-Now you can install the Control Service in a local Kind cluster by running:
-```sh
-vdk server --install
-```
-This will install and start up the Versatile Data Kit Control Service.
-
-
-<details>
-<summary><i>For the curious: what is going on behind the scenes?</i></summary>
-
-> This will create a Kind cluster (called "vdk") and deploy the Control Service (with all necessary components) inside this cluster.
-<br> This will also create two docker containers locally (called "vdk-docker-registry" and "vdk-git-server" respectively) which are required for the Control Service to work.
-
-</details>
-
-
-Optionally, you can check the status of the Control Service installation by running:
-```sh
-vdk server --status
-```
-This should display the following message if the installation was successful: "The Versatile Data Kit Control Service is installed"
+In order to install the Control Service of the Versatile Data Kit locally, follow [[Installation guide|Versatile-Data-Kit-Control-Service#install-locally]]
 
 ## Data Job
 
