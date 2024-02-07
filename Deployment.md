@@ -7,7 +7,7 @@
 
 ## Part 2: Deployment
 
-### ➡️ Part 1: [[Scheduling a Data Job for automatic execution]].
+> Part 1: [[Scheduling a Data Job for automatic execution]].
 
 Now that we are done with the modifications to the Data Job, we will deploy it in the local Control Service by using the following command:
 ```sh
