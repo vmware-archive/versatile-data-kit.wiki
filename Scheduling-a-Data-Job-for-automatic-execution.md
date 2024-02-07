@@ -2,11 +2,17 @@
 
 In this example, we will use a local installation of the Versatile Data Kit Control Service to create and schedule a continuously running [Data Job](https://github.com/vmware/versatile-data-kit/wiki/dictionary#data-job). The job itself will merely print a message in the logs.
 
+This Guide consists of 3 parts: 
+### Part 1: [[Data Job|#part-1-data-job-1]]
+### Part 2: [[Deployment]]
+### Part 3: [[Execution]]
+
 ## Prerequisites
 
-In order to install the Control Service of the Versatile Data Kit locally, follow [[Installation guide|Versatile-Data-Kit-Control-Service#install-locally]]
+To follow this guide, you need to have Control Service installed. 
+To install the Control Service of the Versatile Data Kit locally, follow [[Installation guide|Versatile-Data-Kit-Control-Service#install-locally]]
 
-## Data Job
+## Part 1: Data Job
 
 After the Control Service is installed, you can create a new Data Job by running the `vdk create` command:
 
@@ -65,7 +71,7 @@ hello-world/
 
 
 
-## Execution
+## Part 3: Execution
 
 After the deployment is complete, the job will be automatically executed by the Control Service as per its schedule. The list of executions can be verified at any point by using the following command:
 ```sh
