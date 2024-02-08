@@ -1,4 +1,4 @@
-This Guide consists of 3 parts: 
+Data Job Cycle consists of of 3 parts: 
 - Part 1: [[Data Job|Scheduling-a-Data-Job-for-automatic-execution#part-1-data-job]]
 - Part 2: [[Deployment]]
 - Part 3: [[Execution]]
