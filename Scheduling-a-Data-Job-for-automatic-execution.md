@@ -1,3 +1,8 @@
+This Guide consists of 3 parts: 
+- Part 1: [[Data Job|Scheduling-a-Data-Job-for-automatic-execution#part-1-data-job-1]]
+- Part 2: [[Deployment]]
+- Part 3: [[Execution]]
+
 ## Overview
 
 > This Guide includes
@@ -8,10 +13,6 @@
 >
 > The job itself will merely print a message in the logs.
 
-This Guide consists of 3 parts: 
-- Part 1: [[Data Job|Scheduling-a-Data-Job-for-automatic-execution#part-1-data-job-1]]
-- Part 2: [[Deployment]]
-- Part 3: [[Execution]]
 
 ## Prerequisites
 
