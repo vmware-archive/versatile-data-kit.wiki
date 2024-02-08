@@ -46,7 +46,7 @@ vdk trino-query -q "show catalogs"
 
 </details>
 
-
+<br>
 
 # SQL Processing Templates
 
@@ -91,6 +91,7 @@ def run(job_input: IJobInput) -> None:
 
 For a full list of the required prerequisites and available template parameters, please consult the [scd1 template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/dimension/scd1).
 
+<br>
 
 ## Versioned Strategy  (Slowly changing dimension type 2)
 
@@ -180,6 +181,8 @@ The net result is the sum of the following actions:
 
 For a full list of the required prerequisites and available template parameters, please consult the [scd2 template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/dimension/scd2).
 
+<br>
+
 ## Append Strategy (Fact)
 
 The append strategy appends a snapshot of records observed between time t1 and t2 from the source view to the target table, truncating all present target table records observed after t1. This strategy can be used for updating [Periodic Snapshot Fact Tables](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/periodic-snapshot-fact-table/) or [transaction fact table](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/transaction-fact-table/) in data warehousing ETL jobs.
@@ -241,6 +244,8 @@ Upon execution, the target table will look as follows.
 |sddc03-r02 |5         |20.11.19   |20        |4            |20.11.19 9:00|
 
 For a full list of the required prerequisites and available template parameters, please consult the [snapshot template documentation](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins/vdk-trino/src/vdk/plugin/trino/templates/load/fact/periodic_snapshot).
+
+<br>
 
 ## Insert Strategy (Fact)
 This template can be used to load raw data from the Data Lake to the target Table in the Data Warehouse. It appends all records from the source view to the target table. Similar to all other SQL modeling templates, there is also schema validation, table refresh, and statistics are computed when necessary.
