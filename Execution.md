@@ -1,5 +1,9 @@
-## Data Job Execution
+## Part 3: Data Job Execution
 
+<br>
+
+> Previous Section: [[Deployment]]
+>
 > An instance of a running Data Job deployment is called an execution.
 >
 > Data Job execution can run a Data Job one or more times. If a run (attempt) fails due to a platform error, the job can be automatically re-run (this is configurable by Control Service operators).
@@ -14,9 +18,8 @@
 > Then, the container is deleted.
 > Those resources can be configured per job during deployment.
 
-## Part 3: Execution
+<br>
 
-> Part 2: [[Deployment]]
 
 After the deployment is complete, the Control Service will automatically go ahead and execute the job according to its schedule. The list of executions can be verified at any point by using the following command:
 ```sh
