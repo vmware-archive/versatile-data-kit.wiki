@@ -13,7 +13,7 @@ Data Jobs can instantiate Data Processing Templates that hide SQL (or Python) sp
 
 # Prerequisites 
 
-The example assumes you have finished [Getting Started](https://github.com/vmware/versatile-data-kit/wiki/Getting-Started)
+The example assumes you have VDK [installed](https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK) and [tried it](https://github.com/vmware/versatile-data-kit/wiki/First-Data-Job) out. 
 
 
 Data loading templates support depends on the database of choice. 
