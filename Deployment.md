@@ -1,13 +1,16 @@
-## Data Job Deployment
+## Part 2: Data Job Deployment
 
+<br>
+
+> Previous Section: [[Scheduling a Data Job for automatic execution]].
+>
 > Deployment takes both the build/code and the deployment-specific properties, builds and packages them and once a Data Job is deployed, it is ready for > immediate execution in the execution environment. It can be scheduled to run periodically.
 >
 > To Deploy a job using Jupyter Notebooks, follow this [guide](https://github.com/vmware/versatile-data-kit/wiki/Deploy-Data-Job-through-the-Jupyter-UI).
 
+<br>
 
-## Part 2: Deployment
 
-> Part 1: [[Scheduling a Data Job for automatic execution]].
 
 Now that we are done with the modifications to the Data Job, we will deploy it in the local Control Service by using the following command:
 ```sh
