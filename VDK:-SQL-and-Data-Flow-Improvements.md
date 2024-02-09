@@ -271,5 +271,6 @@ def run(job_input: IJobInput, data_cache: IDataCache):
 **PRO:** Users can front-load expensive operations.  
 **PRO:** Different types of data processing can be decoupled.  
 **PRO:** Easier to understand where data is coming from and how it flows through the system.  
+**PRO:** We could go one step further and order the job as a dependency graph. This way, steps that don't depend on each other can run in parallel.    
 **CON:** Needs pre-processing of data job files to figure out which data to cache and which to discard.  
 **CON:** Memory constraints.  
