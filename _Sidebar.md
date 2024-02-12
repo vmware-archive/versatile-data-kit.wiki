@@ -57,7 +57,7 @@ Operations UI
 
 Community
 - [[Community Meetings]]
-- [[Resources]]
+- [[External Resources]]
 - [Youtube playlists](https://www.youtube.com/@versatiledatakit8891/playlists)
 
 Contacts
