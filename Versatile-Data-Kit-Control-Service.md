@@ -58,4 +58,4 @@ For more advanced deployment options with custom VDK SDK see [here](https://gith
 
 
 
-### ➡️ Next Section: [[Install VDK Control Service with custom SDK]]
+### ➡️ Next Section: [[Examples]]
