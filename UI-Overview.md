@@ -15,5 +15,10 @@
 https://github.com/vmware/versatile-data-kit/assets/11227374/028c41ac-791a-4f05-a237-6ce8948b6b49
 
 
+# The UI interface preview:
+![Operations UI img](https://github.com/vmware/versatile-data-kit/blob/main/specs/vep-1507-vdk-operations-ui/images/home.png?raw=true)
+
+
+
 
 ### ➡️ Next Section: [[UI Installation]]
