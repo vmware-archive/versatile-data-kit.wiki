@@ -1,4 +1,4 @@
-### Next Sections:
+### Operations UI guide consists of:
 
 
 ### ➡️ [[UI Overview]]
