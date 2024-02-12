@@ -376,4 +376,4 @@ Both the VDK version and job version can be changed if needed with `vdk deploy -
 ---
 
 
-### ➡️ Next Section: [Examples](https://github.com/vmware/versatile-data-kit/wiki/Examples-Control-Service)
+### ➡️ Next Section: [[Operations UI]]
