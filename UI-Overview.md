@@ -16,11 +16,4 @@ https://github.com/vmware/versatile-data-kit/assets/11227374/028c41ac-791a-4f05-
 
 
 
-
-
-Get started with operating and monitoring data jobs: 
-<br>
-➡ [VDK Operations User Interface - Versatile Data Kit](https://youtu.be/9BkAOSvXuUg) <br>
-
-
 ### ➡️ Next Section: [[UI Installation]]
