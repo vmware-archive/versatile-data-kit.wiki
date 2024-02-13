@@ -8,9 +8,61 @@ Before continuing with the reading, you can check:
 
 ### LLamaIndex's data processing
 
-* **Query pipelines:** LLamaIndex features a declarative query API that enables chaining together different modules (like LLMs, prompts, retrievers, and other pipelines) to orchestrate workflows over data. This QueryPipeline abstraction facilitates the creation of simple-to-advanced workflows, improving code readability and integration with low-code/no-code solutions. It supports common RAG-related tasks such as query rewriting, retrieval, reranking, and response synthesis.
+_**Note:** In LLamaIndex, "pipeline" refers to a sequence of processes designed to handle data systematically._
+
+* **Query pipelines:** LLamaIndex features a declarative query API that enables chaining together different modules (like LLMs, prompts, retrievers, and other pipelines) to orchestrate workflows over data. This QueryPipeline abstraction facilitates the creation of simple-to-advanced workflows, improving code readability and integration with low-code/no-code solutions. It supports common RAG-related tasks such as query rewriting, retrieval, reranking, and response synthesis. For instance, in a customer service bot, it can reformulate user queries into formats better understood by LLMs, retrieve relevant information, and synthesize responses. 
 * **Ingestion pipeline:** The IngestionPipeline in LLamaIndex focuses on transforming input data and inserting it into a vector database, if available. It applies transformations to input data, and the resulting nodes are either returned for further processing or inserted into a vector database. This pipeline is designed to enhance data quality and efficiency by applying a series of transformations (e.g., sentence splitting, title extraction, embedding generation) to prepare data for indexing and retrieval tasks.
 
+Hypothetical scenario with LLamaIndex:
+```python
+from llama_hub.confluence import ConfluenceReader
+from llama_index.ingestion_pipeline import IngestionPipeline
+from llama_index.query_pipeline import QueryPipeline
+from your_transformations import YourSentenceSplitter, YourEmbeddingGenerator
+from your_query_modules import YourRetriever, YourResponseGenerator
+
+
+oauth2_dict = {
+    "client_id": "<client_id>",
+    "token": {
+        "access_token": "<access_token>",
+        "token_type": "<token_type>"
+    }
+}
+base_url = "https://yoursite.atlassian.com/wiki"
+cql = 'type="page" AND label="devops"'
+
+reader = ConfluenceReader(base_url=base_url, oauth2=oauth2_dict)
+documents = reader.load_data(cql=cql, max_num_results=5)
+
+# Initialize the Ingestion Pipeline with transformations
+ingestion_pipeline = IngestionPipeline(transformations=[
+    YourSentenceSplitter(),
+    YourEmbeddingGenerator(),
+])
+
+# Process the fetched documents
+processed_documents = [ingestion_pipeline.run(data=document['content']) for document in documents]
+
+# Assuming processed_documents are now indexed in a vector store for retrieval
+
+# Setting up a QueryPipeline for data retrieval and processing
+query_pipeline = QueryPipeline(modules=[
+    YourRetriever(),  # Custom module to retrieve documents based on a query
+    YourResponseGenerator(),  # Custom module to generate responses from retrieved documents
+])
+
+# Executing a query with the QueryPipeline
+query_result = query_pipeline.run(query="How to implement CI/CD in DevOps projects?")
+
+# Output the query result
+print(query_result)
+
+```
+
+_Note: LLamaIndex itself doesn't inherently solve the issue of retrieving only updated pages from Confluence since it focuses on data processing and indexing.  So if we add templated logic that does it in a data job it can be reused. However, the users might actually address this by themselves, too, they can add their own tracking logic. But would they use VDK for tracking the state??_
+
+TODO: Link a data job that uses LLamaIndex for retrieving Confluence data and putting it into vector database.
 
 **Concept:** While LLamaIndex excels at connecting and ingesting data from a multitude of sources, VDK can be employed to implement advanced data transformation, quality enhancement, and orchestration layers that preprocess data in complex ways before it's indexed by LLamaIndex. 
 
@@ -23,3 +75,15 @@ VDK can enhance the capabilities of LLamaIndex by providing advanced data pipeli
 * **Data quality and reliability:** With VDK's data quality checks and monitoring features, data pipelines can be configured to ensure that only data that meets specific quality criteria is indexed by LLamaIndex _(Data Jobs in case of DAG, Steps in case of single job, templates that check the quality can be added)_. This not only improves the reliability of the RAG application but also enhances the user experience by providing more accurate and relevant responses. VDK's monitoring capabilities also allow for real-time tracking of data pipeline health, enabling quick identification and resolution of any issues that may arise _(the job would fail because it would not pass the quality check)_.
 
 ### LLama packs
+
+Llama Packs are built on top of LlamaIndex. These packs leverage LlamaIndex's infrastructure to streamline the development of LLM apps, offering pre-configured modules that can be directly integrated into projects. For instance, a RAG pipeline template within Llama Packs would use LlamaIndex's data indexing and query processing features to facilitate efficient information retrieval and augmentation for LLMs.
+
+#### Limitations of Llama packs:
+* Llama Packs focus primarily on accelerating LLM application development with specific modules and templates, such as RAG pipelines, without offering broader data pipeline orchestration and automation.
+* They do not provide scheduling capabilities for automated data updates or workflows.
+* Llama Packs lack built-in features for data quality checks and governance across the data lifecycle.
+* They are not designed for infrastructure management, making them less suited for handling the deployment and scalability challenges of large-scale applications.
+
+
+
+ 
