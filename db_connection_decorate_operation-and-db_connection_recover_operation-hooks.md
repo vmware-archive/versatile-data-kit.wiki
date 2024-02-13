@@ -5,9 +5,9 @@ and used via the [ConnectionHookSpecFactory class](https://github.com/vmware/ver
 
 ### Decorate operation
 
-The registered hooks that decorate operations are called on every cursor execution.
+The registered hooks that decorate operations are called on every cursor execution.   
 https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/connection/managed_cursor.py#L92
-https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/connection/managed_cursor.py#L135
+https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/src/vdk/internal/builtin_plugins/connection/managed_cursor.py#L135    
 
 ### Recover operation
 
