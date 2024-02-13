@@ -25,4 +25,10 @@ From the [pluggy documentation](https://pluggy.readthedocs.io/en/stable/#call-ti
 
 > By default hooks are [called](https://pluggy.readthedocs.io/en/stable/#calling) in LIFO registered order, however, a hookimpl can influence its call-time invocation position using special attributes. If marked with a "tryfirst" or "trylast" option it will be executed first or last respectively in the hook call loop
 
+If you have more than one plugin, which has registered one of the hooks, all hooks will be called regardless of the code in the previous point. This issue was reproduced here https://github.com/vmware/versatile-data-kit/issues/2973
+
+Note: The same should be valid for the db_connection_execute_operation hook, but it's not implemented very often, so plugins just fall back to the default implementation, preventing problems. This should also be tested.
+
 ## Proposed solutions
+
+Move the functions to ManagedConnectionBase, make them abstract and remove anything pluggy-related.
