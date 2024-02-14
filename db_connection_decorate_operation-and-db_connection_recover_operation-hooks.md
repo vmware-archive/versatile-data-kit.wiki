@@ -32,3 +32,46 @@ Note: The same should be valid for the db_connection_execute_operation hook, but
 ## Proposed solutions
 
 Move the functions to ManagedConnectionBase, make them abstract and remove anything pluggy-related.
+
+```python
+class ManagedConnectionBase(PEP249Connection, IManagedConnection):
+
+    @abstractmethod
+    def _connect(self) -> PEP249Connection:
+        """
+        this method MUST be implemented by inheritors and should return PEP249 Connection object (unmanaged)
+        """
+        raise NotImplementedError
+
+    @abstractmethod
+    def _recover_operation(self):
+        """
+        this method MUST be implemented by inheritors and should return PEP249 Connection object (unmanaged)
+        """
+        raise NotImplementedError
+
+    @abstractmethod
+    def _validate_operation(self) -> PEP249Connection:
+        """
+        this method MUST be implemented by inheritors and should return PEP249 Connection object (unmanaged)
+        """
+        raise NotImplementedError
+
+    @abstractmethod
+    def _decorate_operation(self) -> PEP249Connection:
+        """
+        this method MUST be implemented by inheritors and should return PEP249 Connection object (unmanaged)
+        """
+        raise NotImplementedError
+
+    def cursor(self, *args, **kwargs):
+        if hasattr(self._db_con, "cursor"):
+            return ManagedCursor(
+                self._db_con.cursor(*args, **kwargs),
+                self._log,
+                self._validate_operation,
+                self._recover_operation,
+                self._decorate_operation,
+            )
+        return super().cursor()
+```
