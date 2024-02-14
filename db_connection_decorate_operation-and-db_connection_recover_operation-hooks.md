@@ -79,7 +79,7 @@ class ManagedConnectionBase(PEP249Connection, IManagedConnection):
         return super().cursor()
 ```
 
-There are plugins that don't actually use the DecorationCursor, but still decorate operations, e.g. vdk-lineage. Those plugins should still be allowed to have a decorator, provided they don't have access to the actual cursor and run SQL.
+There are plugins that don't actually use the DecorationCursor, but still decorate operations, e.g. vdk-lineage. Those plugins should still be allowed to have a decorator hook, provided they don't have access to the actual cursor and run SQL.
 
 https://github.com/search?q=repo%3Avmware%2Fversatile-data-kit+db_connection_decorate_operation+path%3A%2F%5Eprojects%5C%2Fvdk-plugins%5C%2F%2F&type=code
 
