@@ -44,34 +44,37 @@ class ManagedConnectionBase(PEP249Connection, IManagedConnection):
         raise NotImplementedError
 
     @abstractmethod
-    def _recover_operation(self):
-        """
-        this method MUST be implemented by inheritors and should return PEP249 Connection object (unmanaged)
-        """
-        raise NotImplementedError
+    def _db_connection_validate_operation(
+        self, operation: str, parameters: Optional[Container]
+    ) -> None:
+        pass
 
     @abstractmethod
-    def _validate_operation(self) -> PEP249Connection:
-        """
-        this method MUST be implemented by inheritors and should return PEP249 Connection object (unmanaged)
-        """
-        raise NotImplementedError
+    def _db_connection_decorate_operation(
+        self, decoration_cursor: DecorationCursor
+    ) -> None:
+        pass
+
+    # Note: maybe this can have a default implementation
+    @abstractmethod
+    def _db_connection_execute_operation(
+        self, execution_cursor: ExecutionCursor
+    ) -> Optional[ExecuteOperationResult]:
+        pass
 
     @abstractmethod
-    def _decorate_operation(self) -> PEP249Connection:
-        """
-        this method MUST be implemented by inheritors and should return PEP249 Connection object (unmanaged)
-        """
-        raise NotImplementedError
+    def _db_connection_recover_operation(self, recovery_cursor: RecoveryCursor) -> None:
+        pass
 
     def cursor(self, *args, **kwargs):
         if hasattr(self._db_con, "cursor"):
             return ManagedCursor(
                 self._db_con.cursor(*args, **kwargs),
                 self._log,
-                self._validate_operation,
-                self._recover_operation,
-                self._decorate_operation,
+                self._db_connection_validate_operation,
+                self._db_connection_decorate_operation,
+                self._db_connection_execute_operation,
+                self._db_connection_recover_operation,
             )
         return super().cursor()
 ```
