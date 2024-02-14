@@ -61,9 +61,11 @@ print(query_result)
 
 ```
 
-_Note: LLamaIndex itself doesn't inherently solve the issue of retrieving only updated pages from Confluence since it focuses on data processing and indexing.  So if we add templated logic that does it in a data job it can be reused. However, the users might actually address this by themselves, too, they can add their own tracking logic. But would they use VDK for tracking the state??_
+#### Problems found while exploring the above scenario: 
+* **Lack of direct change tracking:** When indexing content from Confluence, there's often no direct way to track changes in the documents. This is because the tool provides a way to index the documents at a specific point in time, and any changes made to the documents post-indexing might not be immediately reflected in the index. This can lead to discrepancies between the indexed content and the actual content. Solutions to this issue typically involve setting up periodic re-indexing to capture changes, but this can be resource-intensive and might not be suitable for environments where documents are updated frequently. (Here scheduled data jobs can be used to solve the issue)
+* **In-memory load:** Indexing tools often load significant portions of the data into memory to facilitate fast searching and retrieval. While this is great for performance, it can become a problem when dealing with a large number of documents. High memory usage can lead to increased costs for hardware or cloud services. Moreover, if the system runs out of memory, it can lead to performance degradation or even crashes, affecting availability and user experience.
+* Security: LLamaIndex offers modules to connect with other vector stores within indexes to store embeddings. It is worth noting that each vector store has its own privacy policies and practices, and LLamaIndex does not assume responsibility for how they handle or use your data. 
 
-TODO: add a list of problems that we see here in this scenario
 
 TODO: Link a data job that uses LLamaIndex for retrieving Confluence data and putting it into vector database.
 
