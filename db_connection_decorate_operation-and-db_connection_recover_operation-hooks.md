@@ -84,9 +84,9 @@ There are plugins that don't actually use the DecorationCursor, but still decora
 https://github.com/search?q=repo%3Avmware%2Fversatile-data-kit+db_connection_decorate_operation+path%3A%2F%5Eprojects%5C%2Fvdk-plugins%5C%2F%2F&type=code
 
 ```python
-    @hookspec
-    def db_connection_decorate_operation(
-        self, operation: ManagedOperation
-    ) -> None:
-        pass
+@hookspec
+def db_connection_decorate_operation(
+    self, operation: ManagedOperation
+) -> None:
+    pass
 ```
