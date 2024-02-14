@@ -3,6 +3,7 @@ Integrating Versatile Data Kit (VDK) with LLamaIndex can open up new possibiliti
 Before continuing with the reading, you can check: 
 * [LLamaIndex documentstion](https://www.llamaindex.ai/)
 * [10 min video: A deep dive into Retrieval-Augmented Generation with Llamaindex](https://www.youtube.com/watch?v=Y0FL7BcSigI)
+* [LLamaIndex important concepts](https://docs.llamaindex.ai/en/stable/getting_started/concepts.html#important-concepts-within-each-step)
 
  LLamaIndex's extensive integration capabilities with various data sources provide a robust foundation for data ingestion and indexing, which might make it seem that VDK's role in preprocessing and data pipeline management could be redundant. However, the integration of VDK with LLamaIndex can still offer significant value by enhancing data quality, efficiency, orchestration and operational scalability(Gabi will be checking it). 
 
