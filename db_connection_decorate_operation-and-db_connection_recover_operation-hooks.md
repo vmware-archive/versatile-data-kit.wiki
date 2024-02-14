@@ -31,7 +31,7 @@ Note: The same should be valid for the db_connection_execute_operation hook, but
 
 ## Proposed solutions
 
-Move the functions to ManagedConnectionBase, make them abstract and remove anything pluggy-related.
+Move the functions to ManagedConnectionBase, make them abstract and remove anything pluggy-related. Functions are passed into the ManagedCursor constructor and used the same way as before. Every time ManagedConnectionBase is extended for a database plugin, the functions will be overridden. They will still get called, but only if the plugin's connection is being used. They won't end up in pluggy's LIFO buffer.
 
 ```python
 class ManagedConnectionBase(PEP249Connection, IManagedConnection):
