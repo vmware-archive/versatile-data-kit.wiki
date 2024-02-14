@@ -63,6 +63,8 @@ print(query_result)
 
 _Note: LLamaIndex itself doesn't inherently solve the issue of retrieving only updated pages from Confluence since it focuses on data processing and indexing.  So if we add templated logic that does it in a data job it can be reused. However, the users might actually address this by themselves, too, they can add their own tracking logic. But would they use VDK for tracking the state??_
 
+TODO: add a list of problems that we see here in this scenario
+
 TODO: Link a data job that uses LLamaIndex for retrieving Confluence data and putting it into vector database.
 
 **Concept:** While LLamaIndex excels at connecting and ingesting data from a multitude of sources, VDK can be employed to implement advanced data transformation, quality enhancement, and orchestration layers that preprocess data in complex ways before it's indexed by LLamaIndex. 
