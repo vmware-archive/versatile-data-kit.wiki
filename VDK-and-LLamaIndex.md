@@ -66,8 +66,7 @@ print(query_result)
 * **In-memory load:** Indexing tools often load significant portions of the data into memory to facilitate fast searching and retrieval. While this is great for performance, it can become a problem when dealing with a large number of documents. High memory usage can lead to increased costs for hardware or cloud services. Moreover, if the system runs out of memory, it can lead to performance degradation or even crashes, affecting availability and user experience.
 * Security: LLamaIndex offers modules to connect with other vector stores within indexes to store embeddings. It is worth noting that each vector store has its own privacy policies and practices, and LLamaIndex does not assume responsibility for how they handle or use your data. 
 
-
-TODO: Link a data job that uses LLamaIndex for retrieving Confluence data and putting it into vector database.
+Check: [A data job that uses LLamaIndex for retrieving Confluence data and putting it into vector database](https://github.com/vmware/versatile-data-kit/pull/3118)
 
 **Concept:** While LLamaIndex excels at connecting and ingesting data from a multitude of sources, VDK can be employed to implement advanced data transformation, quality enhancement, and orchestration layers that preprocess data in complex ways before it's indexed by LLamaIndex. 
 
