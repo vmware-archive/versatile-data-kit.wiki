@@ -3,7 +3,6 @@
 <summary>SDK - Develop Data Jobs</summary>
 
 - [[Overview]]
-- [[Getting Started]]
 - [[SDK Installation | Quickstart-VDK]]
 - [[First Data Job]]
 - [[Examples]]
