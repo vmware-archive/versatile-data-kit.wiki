@@ -51,7 +51,7 @@ Examples of use cases solved with **Versatile Data Kit SDK**:
 
 <br>
 
-### ➡️ Next Section: [[SDK Key Concepts]]
+### ➡️ Next Section: [[Glossary | Dictionary ]]
 
 ### ➡️ See also: [Control Service Examples](https://github.com/vmware/versatile-data-kit/wiki/Examples-Control-Service)
 
