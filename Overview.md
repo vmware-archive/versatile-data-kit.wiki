@@ -20,7 +20,7 @@ This documentation is split into these components so you can find the informatio
 
 ### Next Sections: 
 
-### ➡️ [Install Versatile Data Kit SDK: Quickstart VDK](https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK)
+### ➡️ [Install VDK SDK](https://github.com/vmware/versatile-data-kit/wiki/Quickstart-VDK)
 if you want to get started ingesting data or transforming data. 🔄
 
 ### ➡️ [Install Control Service](https://github.com/vmware/versatile-data-kit/wiki/Versatile-Data-Kit-Control-Service)
