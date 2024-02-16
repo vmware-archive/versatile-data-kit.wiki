@@ -1,3 +1,7 @@
+VDK Operations UI is installed with VDK Control Service automatically. 
+After installation, to access the UI, go to: 
+`localhost`
+
 
 For installation, follow the video:
 
