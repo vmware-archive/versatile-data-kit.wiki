@@ -95,6 +95,6 @@ Versatile Data Kit provides a way to extend or change the behavior of any SDK co
 One can plugin into any stage of the job runtime. For a list of already developed plugins see [plugins directory here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins). For how to install and develop plugin see [plugin doc](https://github.com/vmware/versatile-data-kit/blob/main/projects/vdk-core/README_PLUGINS.md).
 
 
-### ➡️ Next Section: [[Data Job]]
+### ➡️ Next Section: [[SDK Key Concepts]]
 
 
