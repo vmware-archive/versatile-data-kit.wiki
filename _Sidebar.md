@@ -7,7 +7,7 @@
 - [[SDK Installation | Quickstart-VDK]]
 - [[First Data Job]]
 - [[Examples]]
-- [[Dictionary]]
+- [[Glossary | Dictionary]]
 
 SDK Key Concepts
 - [[Data Job]]
