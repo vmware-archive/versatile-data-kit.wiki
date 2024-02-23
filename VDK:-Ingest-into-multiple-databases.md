@@ -45,4 +45,17 @@ def run(job_input):
 
 ### Ingestion API
 
+```python
+def run(job_input):
+    obj = {"id": 1, "name": "Bob"}
+    job_input.send_object_for_ingestion(
+        payload=obj, destination_table="name_table", destination_db="oracle_1"
+    )
+    job_input.send_object_for_ingestion(
+        payload=obj, destination_table="another_table", destination_db="oracle_2"
+    )
+    job_input.send_object_for_ingestion(
+        payload=obj, destination_table="storage_table", destination_db="impala_1"
+    )
+```
 ### Ingestion implementation
