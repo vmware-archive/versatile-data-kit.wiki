@@ -96,8 +96,11 @@ def db_connection_decorate_operation(
 ```
 
 **PRO:** Ties the db-operations that run queries directly to the cursor implementation
+
 **PRO:** Separates logic that does SQL queries from logic that just analyzes SQL operations
+
 **CON:** Code duplication, i.e. you have two types of methods, hooks and non-hooks, that decorate SQL operations
+
 **CON:** Disruptive approach, you have to refactor all the plugins that use the hooks and ensure backwards compatibility
 
 ### Option 2
