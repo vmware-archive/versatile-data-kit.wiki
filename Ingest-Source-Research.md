@@ -36,10 +36,7 @@ As a plugin developer, I want to be able to build a plugin for a new type of dat
 
 The API should allow to handle connectivity to data sources in a secure, efficient way with minimum user intervention.
 The API should be able to handle a variety of data sources extensions such as relational databases, NoSQL databases, file systems, cloud storages, web APIs, and so on.
-
-### Filtering 
-
-The API should allow the data users to specify criteria to extract only certain data, such as a specific date range or where certain conditions are met. So the Plugin Developer should have a way to accept those and handle them in the plugin. This is the requirement by the plugin developer for such mechanism.
+ 
  
 ### Incremental Extraction
 
@@ -55,18 +52,8 @@ Use Case Example:
 - Plugin httpExtractor: Responsible for making HTTP requests and fetching data.
 - Plugin Github API Extractor: Extends httpExtractor to tailor the request and response specifically for GitHub APIs.
 
-
-### Data Format 
-
-#### Diverse Data Format Support
-
-The API should support extraction in various data formats (JSON, CSV, XML, paruqet, video, audio, text etc.).
-
-Considering that we can have multiple data sources that are pared the same - E.g Twitter Source, Salesforce source, and many more web apps as sources would likely be json. So this should be decoupled.
-
-This is an important requirement because the data sources must be suitable for ML and LLM pipelines where data tends to be non-relational / binary type of data. This is also differentiating with existing solutions like Airbyte or Stitch which are focused on "record" (or relational) type of data (rows and columns). 
-
-#### Easy to integrate with existing open source data ingestion solutions 
+ 
+### Easy to integrate with existing open source data ingestion solutions 
 
 Airbyte and singer.io provide a pletoria of data sources for BI use cases. So people should continue being able to use them. 
 
@@ -91,10 +78,7 @@ It should be optional and there should be default mapping.
 
 There should be Metric API that allow extension to define source-associated standard metrics and calculates these metrics for the corresponding data source
 
-#### Metadata Extraction
-Along with the actual data, users need access to metadata (like table schemas, attributes/columns, file sizes, etc.). Those stats could be very valuable for quality and data cleaning and troubleshooting
-
- 
+  
 ### Error Handling
 
 The API should be able to gracefully handle errors and provide informative error messages. It's also critical to handle failures gracefully, with capabilities for error detection, retrying, and recovery.
@@ -106,23 +90,11 @@ Target Persona: Operator
 
 The data to be extracted can be divided into logical partitions that can be processed independently, such as different tables in a database, different time ranges of data, or different geographical regions. The API could include parameters to specify the partitioning scheme for a given extraction job
 
-## Rate limitting and back pressure
-
-Parallel ingestion can place a lot of load on both the source and target systems, so it's important to also include  monitoring and managing system performance, such as rate limiting and backpressure mechanisms. (Note: The ingestion framework uses limit size quues which block when full which may act as back pressure mechanism but needs to be tested)
-
-## Operability  and troubleshoot ability 
- 
-### Monitoring and Logging
+## Monitoring and Logging
 API should expose essential metrics and logs for real-time and post-analysis for each data source. 
 
-### Audit Trails
+## Audit Trails
 API should keep logs for activities like data extraction, errors, and access records.
-
-### Alerting Mechanisms
-Facilitate real-time alerts for high error rates or resource overuse, number of failures to connect to sources, error messages for each source/stream failure.
-
-### Self-Healing
-Auto-recovery for transient errors should be possible to be built in but not necessarily in first versions
 
 ### Documentation
 Provide concise operator-specific documentation for troubleshooting and best practices.
