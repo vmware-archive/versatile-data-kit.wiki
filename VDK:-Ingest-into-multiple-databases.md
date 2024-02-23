@@ -38,9 +38,9 @@ user=impala_user
 
 ```python
 def run(job_input):
-    job_input.configure_ingestion_db(key="oracle_1", type="oracle", host="localhost", port="1521", sid="free")
-    job_input.configure_ingestion_db(key="oracle_2", type="oracle", host="http://some_host_whatever", port="1522", sid="not_free")
-    job_input.configure_ingestion_db(key="impala_1", type="impala", host="http://impala_host", database="mydatabase") # <- pass other db-specific properties here
+    job_input.register_ingestion_db(key="oracle_1", type="oracle", host="localhost", port="1521", sid="free")
+    job_input.register_ingestion_db(key="oracle_2", type="oracle", host="http://some_host_whatever", port="1522", sid="not_free")
+    job_input.register_ingestion_db(key="impala_1", type="impala", host="http://impala_host", database="mydatabase") # <- pass other db-specific properties here
 ```
 
 ### Ingestion API
