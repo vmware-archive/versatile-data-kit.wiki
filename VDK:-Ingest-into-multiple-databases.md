@@ -10,16 +10,26 @@
 
 ```ini
 [vdk]
+; general vdk config
 
-[vdk.ingestion]
+[vdk.ingest]
+; general ingestion config
 
-[vdk.ingestion.db0]
+[vdk.ingest.db0]
+type=oracle
+use_secrets=True
+user=myuser
+thick_mode=True
 
-[vdk.ingestion.db1]
+[vdk.ingest.db1]
+type=impala
+use_secrets=True
+user=impala_user
 
-[vdk.ingestion.db2]
+[vdk.ingest.db2]
+; some other database config
 
-[vdk.ingestion.db3]
+[vdk.ingest.db3]
 ```
 
 ### Ingestion API
