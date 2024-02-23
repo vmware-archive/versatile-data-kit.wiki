@@ -112,5 +112,7 @@ db_connection_xxx_operation(dbType, ...)
 ```
 
 **PRO:** Simpler and less disruptive approach
+
 **CON:** Relies on the plugin developer to "do the right thing" and check the db_type
+
 **CON:** Potential for abuse, e.g. you can pass the wrong db_type to hack something together
