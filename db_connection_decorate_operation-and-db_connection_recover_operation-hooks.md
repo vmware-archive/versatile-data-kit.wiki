@@ -29,7 +29,9 @@ If you have more than one plugin, which has registered one of the hooks, all hoo
 
 Note: The same should be valid for the db_connection_execute_operation hook, but it's not implemented very often, so plugins just fall back to the default implementation, preventing problems. This should also be tested.
 
-## Proposed solution
+## Proposed solutions
+
+### Option 1
 
 Move the functions to ManagedConnectionBase, make them abstract and remove anything pluggy-related. Functions are passed into the ManagedCursor constructor and used the same way as before. Every time ManagedConnectionBase is extended for a database plugin, the functions will be overridden. They will still get called, but only if the plugin's connection is being used. They won't end up in pluggy's LIFO buffer.
 
@@ -92,3 +94,23 @@ def db_connection_decorate_operation(
 ) -> None:
     pass
 ```
+
+**PRO:** Ties the db-operations that run queries directly to the cursor implementation
+**PRO:** Separates logic that does SQL queries from logic that just analyzes SQL operations
+**CON:** Code duplication, i.e. you have two types of methods, hooks and non-hooks, that decorate SQL operations
+**CON:** Disruptive approach, you have to refactor all the plugins that use the hooks and ensure backwards compatibility
+
+### Option 2
+
+Pass the db_type (if any) to these kinds of hooks
+
+```python
+@hookimpl
+db_connection_xxx_operation(dbType, ...)
+  if (dbType == "impala"):  
+     # impala logic
+```
+
+**PRO:** Simpler and less disruptive approach
+**CON:** Relies on the plugin developer to "do the right thing" and check the db_type
+**CON:** Potential for abuse, e.g. you can pass the wrong db_type to hack something together
