@@ -99,7 +99,7 @@ def db_connection_decorate_operation(
 
 **PRO:** Separates logic that does SQL queries from logic that just analyzes SQL operations
 
-**CON:** Code duplication, i.e. you have two types of methods, hooks and non-hooks, that decorate SQL operations
+**CON:** Code duplication, i.e. you have two types of methods, hooks and non-hooks, that decorate the same SQL operations
 
 **CON:** Disruptive approach, you have to refactor all the plugins that use the hooks and ensure backwards compatibility
 
