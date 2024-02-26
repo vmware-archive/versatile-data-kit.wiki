@@ -15,10 +15,22 @@
 [vdk.ingest]
 ; general ingestion config
 
+[vdk.ingest.default]
+type=oracle
+use_secrets=True
+user=defaultuser
+host=defaulthost.com
+port=1522
+service_name=default_service
+thick_mode=True
+
 [vdk.ingest.db0]
 type=oracle
 use_secrets=True
 user=myuser
+host=localhost
+port=1521
+sid=free
 thick_mode=True
 
 [vdk.ingest.db1]
@@ -44,6 +56,21 @@ def run(job_input):
 ```
 
 ### Ingestion API
+```python
+def run(job_input):
+    obj = {"id": 1, "name": "Bob"}
+    job_input.send_object_for_ingestion(
+        payload=obj, destination_table="name_table", destination_db="db0"
+    )
+    job_input.send_object_for_ingestion(
+        payload=obj, destination_table="another_table", destination_db="db1"
+    )
+    job_input.send_object_for_ingestion(
+        payload=obj, destination_table="storage_table", destination_db="db2"
+    )
+```
+
+or, for Option 2
 
 ```python
 def run(job_input):
