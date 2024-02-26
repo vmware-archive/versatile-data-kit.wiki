@@ -13,27 +13,17 @@ A relevant integration for data sources is `vdk-singer` which provides integrati
 
 ## Available connections can be seen in Singer Taps: 
 [Taps](https://www.singer.io/#taps) extract data from any source and write it to a standard stream in a JSON-based format: 
-- 3PL Central
-- AdRoll
 - Amazon S3 CSV
-- Amplitude
-- AppsFlyer
-- Autopilot
-- BigCommerce
-- Bing Ads
 - Google Ads
 - Facebook Ads
 - LinkedIn Ads
 - Ebay
-- Eloqua
-- Front
 - GitHub
 - GitLab
 - Google Analytics
 - Google Sheets
 - HubSpot
 - Jira
-- Looker
 - MySQL
 - ORACLE
 - PostgreSQL
@@ -41,7 +31,6 @@ A relevant integration for data sources is `vdk-singer` which provides integrati
 - Salesforce
 - Slack
 - Trello
-- Workday Raas
 - Zoom
 - ...
 
