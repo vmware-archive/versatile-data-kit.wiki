@@ -14,15 +14,11 @@ A relevant integration for data sources is `vdk-singer` which provides integrati
 ## Available connections can be seen in Singer Taps: 
 [Taps](https://www.singer.io/#taps) extract data from any source and write it to a standard stream in a JSON-based format: 
 - Amazon S3 CSV
-- Google Ads
-- Facebook Ads
-- LinkedIn Ads
+- LinkedIn/Google/Facebook Ads
 - Ebay
 - GitHub
-- GitLab
 - Google Analytics
 - Google Sheets
-- HubSpot
 - Jira
 - MySQL
 - ORACLE
