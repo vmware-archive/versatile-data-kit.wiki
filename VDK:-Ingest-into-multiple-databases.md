@@ -115,3 +115,17 @@ Register the managed connection classes for every database plugin
         """
         self._named_connection_builders[connection_name] = open_connection_func
 ```
+
+Add an abstract class method that instantiates ManagedConnectionBase from a dictionary
+
+
+`managed_connection_base.py`
+```python
+    @classmethod
+    @abstractmethod
+    def _from_dict(cls, **kwargs):
+        """
+        override this if you want to support multiple connections and ingestion operations
+        """
+        pass
+```
