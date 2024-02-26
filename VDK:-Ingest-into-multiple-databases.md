@@ -144,3 +144,8 @@ We then add a plugin in core that parses all the named configs and instantiates 
                     lambda: conn_class.from_dict(self._config.get_config_by_name(name)),
         )
 ```
+
+## Gaps
+
+SQL Files
+Config parsing
