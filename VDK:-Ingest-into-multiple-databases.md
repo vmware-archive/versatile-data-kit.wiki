@@ -145,8 +145,9 @@ We then add a plugin in core that parses all the named configs and instantiates 
     def initialize_job(self, context: JobContext):
         for conn_type, name in self._config.named_connections:
             if conn_type in context.connections.get_supported_conn_types():
+                conn_class = context.connections.get_conn_class(conn_type)
                 context.connections.add_open_named_connection_factory_method(
                     name,
-                    lambda: conn_type.from_dict(self._config.get_config_by_name(name)),
+                    lambda: conn_class.from_dict(self._config.get_config_by_name(name)),
         )
 ```
