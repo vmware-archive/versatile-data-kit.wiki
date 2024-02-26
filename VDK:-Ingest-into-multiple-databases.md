@@ -147,5 +147,5 @@ We then add a plugin in core that parses all the named configs and instantiates 
 
 ## Gaps
 
-SQL Files
-Config parsing
+1. SQL Files
+1. Config parsing
