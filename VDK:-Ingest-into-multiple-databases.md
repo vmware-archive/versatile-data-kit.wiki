@@ -24,7 +24,7 @@ port=1522
 service_name=default_service
 thick_mode=True
 
-[vdk.ingest.db0]
+[vdk.ingest.oracle1]
 type=oracle
 use_secrets=True
 user=myuser
@@ -33,15 +33,15 @@ port=1521
 sid=free
 thick_mode=True
 
-[vdk.ingest.db1]
+[vdk.ingest.impala1]
 type=impala
 use_secrets=True
 user=impala_user
 
-[vdk.ingest.db2]
+[vdk.ingest.duckdb1]
 ; some other database config
 
-[vdk.ingest.db3]
+[vdk.ingest.sqlite1]
 ```
 
 **Option 2: Configure ingestion databases in separate step**
@@ -50,8 +50,8 @@ user=impala_user
 
 ```python
 def run(job_input):
-    job_input.register_ingestion_db(key="oracle_1", type="oracle", host="localhost", port="1521", sid="free")
-    job_input.register_ingestion_db(key="oracle_2", type="oracle", host="http://some_host_whatever", port="1522", sid="not_free")
+    job_input.register_ingestion_db(key="default", type="oracle", host="localhost", port="1521", sid="free")
+    job_input.register_ingestion_db(key="oracle_1", type="oracle", host="http://some_host_whatever", port="1522", sid="not_free")
     job_input.register_ingestion_db(key="impala_1", type="impala", host="http://impala_host", database="mydatabase") # <- pass other db-specific properties here
 ```
 
@@ -60,26 +60,10 @@ def run(job_input):
 def run(job_input):
     obj = {"id": 1, "name": "Bob"}
     job_input.send_object_for_ingestion(
-        payload=obj, destination_table="name_table", destination_db="db0"
+        payload=obj, destination_table="name_table"
     )
     job_input.send_object_for_ingestion(
-        payload=obj, destination_table="another_table", destination_db="db1"
-    )
-    job_input.send_object_for_ingestion(
-        payload=obj, destination_table="storage_table", destination_db="db2"
-    )
-```
-
-or, for Option 2
-
-```python
-def run(job_input):
-    obj = {"id": 1, "name": "Bob"}
-    job_input.send_object_for_ingestion(
-        payload=obj, destination_table="name_table", destination_db="oracle_1"
-    )
-    job_input.send_object_for_ingestion(
-        payload=obj, destination_table="another_table", destination_db="oracle_2"
+        payload=obj, destination_table="another_table", destination_db="oracle_1"
     )
     job_input.send_object_for_ingestion(
         payload=obj, destination_table="storage_table", destination_db="impala_1"
