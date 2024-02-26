@@ -376,4 +376,4 @@ Both the VDK version and job version can be changed if needed with `vdk deploy -
 ---
 
 
-### ➡️ Next Section: [[Operations UI]]
+### ➡️ Next Section: [[Properties and Secrets]]
