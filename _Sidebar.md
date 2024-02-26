@@ -33,6 +33,7 @@ Control Service Key Concepts
 - [[Deployment]]
 - [[Execution]]
 - [[Production|Install VDK Control Service with custom SDK]]
+- [[Properties and Secrets]]
 
 Operations UI
 - [[UI Overview]]
