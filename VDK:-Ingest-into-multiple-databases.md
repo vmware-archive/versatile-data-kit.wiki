@@ -103,6 +103,15 @@ Register the managed connection classes for every database plugin
         """
         self._supported_connection_types[dbtype.lower()] = clazz
 
+    def get_conn_class(
+        self,
+        dbtype: str,
+    ) -> Type[ManagedConnectionBase]:
+        """
+        Add new connection factory method. See parent doc for more.
+        """
+        return self._supported_connection_types.get(dbtype.lower(), None)
+
     def add_open_named_connection_factory_method(
         self,
         connection_name: str,
