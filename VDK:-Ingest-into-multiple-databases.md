@@ -129,3 +129,24 @@ Add an abstract class method that instantiates ManagedConnectionBase from a dict
         """
         pass
 ```
+
+TODO: Add examples for what's described below
+
+If database plugins want to support multiple databases, they should
+
+1. Extend ManagedConnectionBase
+1. Override _connect and _from_dict
+1. Call add_connection_class and pass the ManagedConnectionBase child class
+
+We then add a plugin in core that parses all the named configs and instantiates the named connections
+
+```python
+    @hookimpl(trylast=True)
+    def initialize_job(self, context: JobContext):
+        for conn_type, name in self._config.named_connections:
+            if conn_type in context.connections.get_supported_conn_types():
+                context.connections.add_open_named_connection_factory_method(
+                    name,
+                    lambda: conn_type.from_dict(self._config.get_config_by_name(name)),
+        )
+```
