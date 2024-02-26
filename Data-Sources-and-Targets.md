@@ -3,6 +3,9 @@ Versatile Data Kit supports querying multiple databases using its [Plugin framew
 
 # Data Source Plugin
 
+> **Warning:** This plugin is considered still pre-alpha plugin. A lot of changes or even being discarded are possible.
+
+
 [The data-sources project](https://pypistats.org/packages/vdk-data-sources) is a plugin for the Versatile Data Kit (VDK). It aims to simplify data ingestion from multiple sources by offering a single, unified API. Whether you're dealing with databases, REST APIs, or other forms of data, this project allows you to manage them all consistently. This is crucial for building scalable and maintainable data pipelines.
 
 # Singer.io
