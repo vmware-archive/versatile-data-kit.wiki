@@ -6,7 +6,7 @@
 
 ### Configuration
 
-**Nest ingestion database configurations**
+**Option 1: Nest ingestion database configurations**
 
 ```ini
 [vdk]
@@ -44,7 +44,7 @@ user=impala_user
 [vdk.ingest.db3]
 ```
 
-**Configure ingestion databases in separate step**
+**Option 2: Configure ingestion databases in separate step**
 
 00_configure_ingestion.py
 
@@ -86,3 +86,20 @@ def run(job_input):
     )
 ```
 ### Ingestion implementation
+
+** Option 1:**
+
+Register the managed connection classes for every database plugin
+
+`router.py`
+```python
+    def add_connection_class(
+        self,
+        dbtype: str,
+        clazz: Type[ManagedConnectionBase]
+    ) -> None:
+        """
+        Add new connection factory method. See parent doc for more.
+        """
+        self._supported_connection_types[dbtype.lower()] = clazz
+```
