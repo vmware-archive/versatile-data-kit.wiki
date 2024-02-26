@@ -87,7 +87,7 @@ def run(job_input):
 ```
 ### Ingestion implementation
 
-** Option 1:**
+**Option 1:**
 
 Register the managed connection classes for every database plugin
 
