@@ -83,18 +83,12 @@ Support named connections
         dbtype: str,
         clazz: Type[ManagedConnectionBase]
     ) -> None:
-        """
-        Add new connection factory method. See parent doc for more.
-        """
         self._supported_connection_types[dbtype.lower()] = clazz
 
     def get_conn_class(
         self,
         dbtype: str,
     ) -> Type[ManagedConnectionBase]:
-        """
-        Add new connection factory method. See parent doc for more.
-        """
         return self._supported_connection_types.get(dbtype.lower(), None)
 
     def add_open_named_connection_factory_method(
@@ -104,9 +98,6 @@ Support named connections
             [], Union[ManagedConnectionBase, PEP249Connection]
         ],
     ) -> None:
-        """
-        Add new connection factory method. See parent doc for more.
-        """
         self._named_connection_builders[connection_name] = open_connection_func
 ```
 
@@ -114,15 +105,12 @@ Do the same for ingestion.
 
 `ingester_router.py`
 ```python
-    def add_connection_class(
+    def add_ingester_class(
         self,
         dbtype: str,
-        clazz: Type[ManagedConnectionBase]
+        clazz: Type[IIngesterPlugin]
     ) -> None:
-        """
-        Add new connection factory method. See parent doc for more.
-        """
-        self._supported_connection_types[dbtype.lower()] = clazz
+        self._supported_ingester_types[dbtype.lower()] = clazz
 ```
 
 Add an abstract class method that instantiates ManagedConnectionBase from a dictionary
@@ -154,7 +142,7 @@ We then add a plugin in core that parses all the named configs and instantiates 
         for conn_type, name in self._config.named_connections:
             if conn_type in context.connections.get_supported_conn_types():
                 conn_class = context.connections.get_conn_class(conn_type)
-                ingest_class = context.connections.get_ingest_class(conn_type)
+                ingest_class = context.ingester.get_ingest_class(conn_type)
                 context.connections.add_open_named_connection_factory_method(
                     name,
                     lambda: conn_class.from_dict(self._config.get_config_by_name(name))
