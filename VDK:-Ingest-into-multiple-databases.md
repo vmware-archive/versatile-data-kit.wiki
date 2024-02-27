@@ -172,7 +172,8 @@ class OracleConnection(ManagedConnectionBase):
         oracle_connection_string = kwargs.get("connection_string", None)
         thick_mode = kwargs.get("thick_mode", None)
         thick_mode_lib_dir = kwargs.get("thick_mode_lib_dir", None)
-        return cls(oracle_user, oracle_password, host, port, sid, service_name, oracle_connection_string, thick_mode, thick_mode_lib_dir)
+        return cls(oracle_user, oracle_password, host, port, sid,
+                   service_name, oracle_connection_string, thick_mode, thick_mode_lib_dir)
 
     def _connect(self) -> Connection:
         import oracledb
