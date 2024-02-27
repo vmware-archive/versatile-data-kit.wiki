@@ -7,6 +7,7 @@ Plugins are:
 * Used in enhancing data processing, ingestion, job execution, command-line lifecycle
 
 Full documentation on plugins can be found [here](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins#plugins)
+Each plugin has its own documentation; you can find a README file in each plugin in [plugins directory](https://github.com/vmware/versatile-data-kit/tree/main/projects/vdk-plugins). 
 
 Get started with using some VDK plugins:
 
