@@ -143,6 +143,7 @@ We then add a plugin in core that parses all the named configs and instantiates 
                 context.connections.add_open_named_connection_factory_method(
                     name,
                     lambda: conn_class.from_dict(self._config.get_config_by_name(name))
+                )
                 context.ingester.add_ingester_factory_method(
                     name,
                     lambda: ingest_class(context.connections.get_connection_by_name(name))
