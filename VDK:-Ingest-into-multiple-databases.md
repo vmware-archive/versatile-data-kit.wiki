@@ -126,14 +126,14 @@ Add an abstract class method that instantiates ManagedConnectionBase from a dict
         pass
 ```
 
-TODO: Add examples for what's described below
-
 If database plugins want to support multiple databases, they should
 
 1. Extend ManagedConnectionBase
 1. Override _connect and _from_dict
 1. Call add_connection_class and pass the ManagedConnectionBase child class
 1. Call add_ingester_class and pass the IIngesterPlugin class
+
+The following snippets use the oracle plugin as an example, but every plugin that supports ingestion into multiple data sources should conform to this interface.
 
 `oracle_connection.py`
 ```python
@@ -214,7 +214,7 @@ class IngestToOracle(IIngesterPlugin):
 ```
 
 `oracle_plugin.py`
-```
+```python
     @hookimpl(trylast=True)
     def initialize_job(self, context: JobContext):
         conf = OracleConfiguration(context.core_context.configuration)
@@ -224,6 +224,7 @@ class IngestToOracle(IIngesterPlugin):
 
 We then add a plugin in core that parses all the named configs and instantiates the named connections and ingesters.
 
+`named_ingester_conf.py`
 ```python
     @hookimpl(trylast=True)
     def initialize_job(self, context: JobContext):
