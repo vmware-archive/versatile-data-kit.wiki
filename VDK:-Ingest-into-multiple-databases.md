@@ -113,6 +113,16 @@ Do the same for ingestion.
         clazz: Type[IIngesterPlugin]
     ) -> None:
         self._supported_ingester_types[dbtype.lower()] = clazz
+
+    def add_named_ingester_factory_method(
+        self,
+        name: str,
+        ingester_plugin: IngesterPluginFactory,
+    ) -> None:
+        """
+        Add new ingester.
+        """
+        self._named_ingester_builders[name.lower()] = ingester_plugin
 ```
 
 Add an abstract class method that instantiates ManagedConnectionBase from a dictionary
