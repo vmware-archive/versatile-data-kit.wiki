@@ -139,10 +139,13 @@ We then add a plugin in core that parses all the named configs and instantiates 
         for conn_type, name in self._config.named_connections:
             if conn_type in context.connections.get_supported_conn_types():
                 conn_class = context.connections.get_conn_class(conn_type)
+                ingest_class = context.connections.get_ingest_class(conn_type)
                 context.connections.add_open_named_connection_factory_method(
                     name,
-                    lambda: conn_class.from_dict(self._config.get_config_by_name(name)),
-        )
+                    lambda: conn_class.from_dict(self._config.get_config_by_name(name))
+                context.ingester.add_ingester_factory_method(
+                    name, (lambda: ingest_class(context.connections.get_connection_by_name(name)))
+                )
 ```
 
 ## Gaps
