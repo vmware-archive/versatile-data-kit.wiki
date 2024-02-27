@@ -71,10 +71,12 @@ def run(job_input):
 ```
 ### Ingestion implementation
 
-**Option 1:**
+To pull this off, we should support the following
 
-Register the managed connection classes for every database plugin
-Support named connections
+1. Register managed connection and ingester classes for every plugin
+2. Pass different configs to the same interface, e.g. ManagedConnectionBase. We must be able to instantiate managed connection classes from a dict of configurations.
+3. Name connections and ingesters and access them by name
+4. Attach this functionality either to the config.ini files or to the job_input API.
 
 `router.py`
 ```python
