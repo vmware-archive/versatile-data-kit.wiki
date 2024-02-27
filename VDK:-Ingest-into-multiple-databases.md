@@ -205,7 +205,14 @@ class OracleConnection(ManagedConnectionBase):
         return conn
 ```
 
-We then add a plugin in core that parses all the named configs and instantiates the named connections
+```ingest_to_oracle.py
+class IngestToOracle(IIngesterPlugin):
+    def __init__(self, name: str, connections: ManagedConnectionRouter):
+        self.conn: PEP249Connection = connections.open_named_connection(name).connect()
+        self.cursor: ManagedCursor = self.conn.cursor()
+```
+
+We then add a plugin in core that parses all the named configs and instantiates the named connections and ingesters.
 
 ```python
     @hookimpl(trylast=True)
@@ -220,7 +227,7 @@ We then add a plugin in core that parses all the named configs and instantiates 
                 )
                 context.ingester.add_named_ingester_factory_method(
                     name,
-                    lambda: ingest_class(context.connections.get_connection_by_name(name))
+                    lambda: ingest_class(name, context.connections)
                 )
 ```
 
