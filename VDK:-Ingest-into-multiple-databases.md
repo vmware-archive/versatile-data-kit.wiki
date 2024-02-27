@@ -74,6 +74,7 @@ def run(job_input):
 **Option 1:**
 
 Register the managed connection classes for every database plugin
+Support named connections
 
 `router.py`
 ```python
@@ -109,8 +110,22 @@ Register the managed connection classes for every database plugin
         self._named_connection_builders[connection_name] = open_connection_func
 ```
 
-Add an abstract class method that instantiates ManagedConnectionBase from a dictionary
+Do the same for ingestion.
 
+`ingester_router.py`
+```python
+    def add_connection_class(
+        self,
+        dbtype: str,
+        clazz: Type[ManagedConnectionBase]
+    ) -> None:
+        """
+        Add new connection factory method. See parent doc for more.
+        """
+        self._supported_connection_types[dbtype.lower()] = clazz
+```
+
+Add an abstract class method that instantiates ManagedConnectionBase from a dictionary
 
 `managed_connection_base.py`
 ```python
@@ -144,7 +159,7 @@ We then add a plugin in core that parses all the named configs and instantiates 
                     name,
                     lambda: conn_class.from_dict(self._config.get_config_by_name(name))
                 )
-                context.ingester.add_ingester_factory_method(
+                context.ingester.add_named_ingester_factory_method(
                     name,
                     lambda: ingest_class(context.connections.get_connection_by_name(name))
                 )
