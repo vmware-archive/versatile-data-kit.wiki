@@ -134,6 +134,76 @@ If database plugins want to support multiple databases, they should
 1. Override _connect and _from_dict
 1. Call add_connection_class and pass the ManagedConnectionBase child class
 
+
+`oracle_connection.py`
+```python
+class OracleConnection(ManagedConnectionBase):
+    def __init__(
+        self,
+        user: str,
+        password: str,
+        connection_string: str = None,
+        host=None,
+        port=1521,
+        sid: str = None,
+        service_name: str = None,
+        thick_mode: bool = True,
+        thick_mode_lib_dir: Optional[str] = None,
+    ):
+        super().__init__(log)
+        self._oracle_user = user
+        self._oracle_password = password
+        self._host = host
+        self._port = port
+        self._sid = sid
+        self._service_name = service_name
+        self._oracle_connection_string = connection_string
+        self._thick_mode = thick_mode
+        self._thick_mode_lib_dir = thick_mode_lib_dir
+
+    @classmethod
+    def _from_dict(cls, **kwargs):
+        oracle_user = kwargs.get("user", None)
+        oracle_password = kwargs.get("password", None)
+        host = kwargs.get("host", "localhost")
+        port = kwargs.get("port", 1521)
+        sid = kwargs.get("sid", None)
+        service_name = kwargs.get("service_name", None)
+        oracle_connection_string = kwargs.get("connection_string", None)
+        thick_mode = kwargs.get("thick_mode", None)
+        thick_mode_lib_dir = kwargs.get("thick_mode_lib_dir", None)
+        return cls(oracle_user, oracle_password, host, port, sid, service_name, oracle_connection_string, thick_mode, thick_mode_lib_dir)
+
+    def _connect(self) -> Connection:
+        import oracledb
+
+        if self._thick_mode:
+            if self._thick_mode_lib_dir:
+                oracledb.init_oracle_client(self._thick_mode_lib_dir)
+            else:
+                oracledb.init_oracle_client()
+        if self._oracle_connection_string:
+            log.debug("Connecting to Oracle using connection string")
+            params = oracledb.ConnectParams()
+            params.set(user=self._oracle_user)
+            params.set(password=self._oracle_password)
+            params.parse_connect_string(self._oracle_connection_string)
+
+            conn = oracledb.connect(params=params)
+        else:
+            log.debug("Connecting to Oracle using host,port,sid")
+            params = oracledb.ConnectParams(
+                user=self._oracle_user,
+                password=self._oracle_password,
+                host=self._host,
+                port=self._port,
+                sid=self._sid,
+                service_name=self._service_name,
+            )
+            conn = oracledb.connect(params=params)
+        return conn
+```
+
 We then add a plugin in core that parses all the named configs and instantiates the named connections
 
 ```python
