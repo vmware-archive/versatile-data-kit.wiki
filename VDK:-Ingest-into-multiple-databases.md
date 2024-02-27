@@ -133,7 +133,7 @@ If database plugins want to support multiple databases, they should
 1. Extend ManagedConnectionBase
 1. Override _connect and _from_dict
 1. Call add_connection_class and pass the ManagedConnectionBase child class
-
+1. Call add_ingester_class and pass the IIngesterPlugin class
 
 `oracle_connection.py`
 ```python
@@ -211,6 +211,15 @@ class IngestToOracle(IIngesterPlugin):
     def __init__(self, name: str, connections: ManagedConnectionRouter):
         self.conn: PEP249Connection = connections.open_named_connection(name).connect()
         self.cursor: ManagedCursor = self.conn.cursor()
+```
+
+`oracle_plugin.py`
+```
+    @hookimpl(trylast=True)
+    def initialize_job(self, context: JobContext):
+        conf = OracleConfiguration(context.core_context.configuration)
+        context.connections.add_connection_class("oracle", OracleConnection)
+        context.ingester.add_ingester_class("oracle", IngestToOracle)
 ```
 
 We then add a plugin in core that parses all the named configs and instantiates the named connections and ingesters.
