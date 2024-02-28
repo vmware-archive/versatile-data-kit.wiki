@@ -82,7 +82,7 @@ def run(job_input):
     )
 ```
 
-### Ingestion implementation
+### Detailed implementation
 
 To pull this off, we should support the following
 
