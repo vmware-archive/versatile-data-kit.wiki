@@ -326,4 +326,13 @@ The default connection should be used to run sql files that have no other databa
 
 **Option 1 - specify the named connection in the file name**
 
+```sh
+├── 10_first_step.sql <-- will be executed by default connection
+├── 20_another_step.oracle1.sql <-- will be executed by the connection named "oracle1"
+├── README.md
+├── config.ini
+├── out.txt
+└── requirements.txt
+```
+
 **Option 2 - specify the named connection in config.ini**
