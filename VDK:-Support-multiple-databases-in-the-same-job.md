@@ -20,6 +20,8 @@ from vdk.api.job_input import IJobInput
 
 
 def run(job_input: IJobInput):
+
+    # query SQLITE
     job_input.execute_query("CREATE TABLE stocks (date text, symbol text, price real)")
     job_input.execute_query("INSERT INTO stocks VALUES ('2020-01-01', 'GOOG', 122.0)")
     result = job_input.execute_query("SELECT * FROM stocks")
@@ -28,11 +30,16 @@ def run(job_input: IJobInput):
         "symbol": result[0][1],
         "price": 500,
     }
-
+    
+    # ingest into DUCKDB
     job_input.send_object_for_ingestion(
         payload=payload, destination_table="test_duckdb_table", method="duckdb"
     )
+
+    # how do I query DUCKDB, though? execute_query queries SQLITE
 ```
+
+The above scenario is also confusing from a user standpoint. There is absolutely nothing that suggest `execute_query` will query SQLITE and `send_object_for_ingestion` will insert into DUCKDB.
 
 ## Requirements
 
