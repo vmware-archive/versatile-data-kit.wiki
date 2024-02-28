@@ -336,3 +336,24 @@ The default connection should be used to run sql files that have no other databa
 ```
 
 **Option 2 - specify the named connection in config.ini**
+
+```ini
+[vdk.database.default]
+type=oracle
+use_secrets=True
+user=defaultuser
+host=defaulthost.com
+port=1522
+service_name=default_service
+thick_mode=True
+
+[vdk.database.oracle1]
+type=oracle
+use_secrets=True
+user=myuser
+host=localhost
+port=1521
+sid=free
+thick_mode=True
+sql_steps=20_another_step,40_last_step
+```
