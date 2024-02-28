@@ -43,7 +43,11 @@ Users should be able to:
 3. Registering a database also registers an ingestor for the same database under the same name
 4. Fetch database connections/ingestors by name using the job_input api and then run queries/ingest data
 5. Have a default user-configured database that vdk can fall back to. If the user hasn't configured a default database and calls the managed connection/ingestion API, this should result in an error.
-6. Have a system for configuring which database connection executes which SQL file
+
+Additional requirements
+
+1. We should have a system for configuring which database connection executes which SQL file
+2. Ingestion plugins that are not tied to database should also be supported
 
 ## Implementation
 
