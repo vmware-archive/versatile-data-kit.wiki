@@ -55,8 +55,8 @@ user=impala_user
 [vdk.database.sqlite1]
 ```
 
-PRO: It complies with our standard config flow
-CON: Python's [configparser](https://docs.python.org/3/library/configparser.html) does not support section nesting out of the box. For example, `[vdk]`, `[vdk.database]` and `[vdk.database.oracle1]` are considered different sections. There's no way to fetch all sections that start with `[vdk]`. We can work around this by implementing it ourselves, but it requires more effort.
+PRO: It complies with our standard config flow   
+CON: Python's [configparser](https://docs.python.org/3/library/configparser.html) does not support section nesting out of the box. For example, `[vdk]`, `[vdk.database]` and `[vdk.database.oracle1]` are considered different sections. There's no way to fetch all sections that start with `[vdk]`. We can work around this by implementing it ourselves, but it requires more effort.         
 
 **Option 2: Configure databases in separate step**
 
@@ -69,9 +69,9 @@ def run(job_input):
     job_input.register_db(key="impala_1", type="impala", host="http://impala_host", database="mydatabase") # <- pass other db-specific properties here
 ```
 
-PRO: Doesn't require convoluted config.ini files
-CON: It fundamentally changes the way we've configured vdk jobs up til now, so further discussion is required.
-CON: SQL support gets complicated, e.g. you can't have an sql-only job.
+PRO: Doesn't require convoluted config.ini files.      
+CON: It fundamentally changes the way we've configured vdk jobs up til now, so further discussion is required.       
+CON: SQL support gets complicated, e.g. you can't have an sql-only job.         
 
 ### Ingestion API
 
