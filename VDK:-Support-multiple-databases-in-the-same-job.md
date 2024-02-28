@@ -318,7 +318,12 @@ We then add a plugin in core that parses all the named configs and instantiates 
                 )
 ```
 
-## Gaps
+### Non-database ingestion
 
-1. SQL Files
-1. Config parsing
+### SQL Files
+
+The default connection should be used to run sql files that have no other database connection configured. This leaves us with the problem of matching sql files to the named connections we'd like to execute them.
+
+**Option 1 - specify the named connection in the file name**
+
+**Option 2 - specify the named connection in config.ini**
