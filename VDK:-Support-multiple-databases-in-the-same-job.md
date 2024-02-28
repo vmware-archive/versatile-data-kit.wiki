@@ -1,8 +1,16 @@
 ## Overview
 
-VDK currently supports configuring just one database to use fore executing sql files and sending queries with `job_input`. This is configured using `VDK_DB_DEFAULT_TYPE`. VDK supports a separate config for ingestion - `VDK_INGESTION_METHOD_DEFAULT`. This limits us to a maximum of two data sources in a best case scenario where we query one database and ingest into another. If we want to query the same database we ingest into, that works fine. However if we want to query and ingest into the same database, but also query another db, we're out of options.
+VDK currently supports configuring just one database to use for executing sql files and sending queries with `job_input`. This is configured using `VDK_DB_DEFAULT_TYPE`. VDK supports a separate config for ingestion - `VDK_INGESTION_METHOD_DEFAULT`. This limits us to a maximum of two databases in a best case scenario where we query one database and ingest into another. If we want to query the same database we ingest into, that works fine. However if we want to query and ingest into the same database, but also query another db, we're out of options.
 
 ## Requirements
+
+Users should be able to:
+
+1. Specify multiple database configurations
+2. Each database connection is registered under a user-defined name
+3. Registering a database connection also registers an ingestor for the same database under the same name
+4. Fetch database connections/ingestors by name using the job_input api and then run queries/ingest data
+5. Have a default user-configured database that vdk can fall back to. If the user hasn't configured a default database and calls the managed connection/ingestion API, this should result in an error.
 
 ## Implementation
 
