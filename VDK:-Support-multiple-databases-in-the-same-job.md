@@ -11,21 +11,22 @@ Users should be able to:
 3. Registering a database connection also registers an ingestor for the same database under the same name
 4. Fetch database connections/ingestors by name using the job_input api and then run queries/ingest data
 5. Have a default user-configured database that vdk can fall back to. If the user hasn't configured a default database and calls the managed connection/ingestion API, this should result in an error.
+6. A system for configuring which database connection executes which SQL file
 
 ## Implementation
 
 ### Configuration
 
-**Option 1: Nest ingestion database configurations**
+**Option 1: Nest database configurations**
 
 ```ini
 [vdk]
 ; general vdk config
 
-[vdk.ingest]
-; general ingestion config
+[vdk.database]
+; general database config
 
-[vdk.ingest.default]
+[vdk.database.default]
 type=oracle
 use_secrets=True
 user=defaultuser
@@ -34,7 +35,7 @@ port=1522
 service_name=default_service
 thick_mode=True
 
-[vdk.ingest.oracle1]
+[vdk.database.oracle1]
 type=oracle
 use_secrets=True
 user=myuser
@@ -43,29 +44,30 @@ port=1521
 sid=free
 thick_mode=True
 
-[vdk.ingest.impala1]
+[vdk.database.impala1]
 type=impala
 use_secrets=True
 user=impala_user
 
-[vdk.ingest.duckdb1]
+[vdk.database.duckdb1]
 ; some other database config
 
-[vdk.ingest.sqlite1]
+[vdk.database.sqlite1]
 ```
 
-**Option 2: Configure ingestion databases in separate step**
+**Option 2: Configure databases in separate step**
 
 00_configure_ingestion.py
 
 ```python
 def run(job_input):
-    job_input.register_ingestion_db(key="default", type="oracle", host="localhost", port="1521", sid="free")
-    job_input.register_ingestion_db(key="oracle_1", type="oracle", host="http://some_host_whatever", port="1522", sid="not_free")
-    job_input.register_ingestion_db(key="impala_1", type="impala", host="http://impala_host", database="mydatabase") # <- pass other db-specific properties here
+    job_input.register_db(key="default", type="oracle", host="localhost", port="1521", sid="free")
+    job_input.register_db(key="oracle_1", type="oracle", host="http://some_host_whatever", port="1522", sid="not_free")
+    job_input.register_db(key="impala_1", type="impala", host="http://impala_host", database="mydatabase") # <- pass other db-specific properties here
 ```
 
 ### Ingestion API
+
 ```python
 def run(job_input):
     obj = {"id": 1, "name": "Bob"}
@@ -79,6 +81,7 @@ def run(job_input):
         payload=obj, destination_table="storage_table", destination_db="impala_1"
     )
 ```
+
 ### Ingestion implementation
 
 To pull this off, we should support the following
