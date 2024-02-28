@@ -104,7 +104,7 @@ CON: Python's [configparser](https://docs.python.org/3/library/configparser.html
 
 **Option 2: Configure databases in separate step**
 
-00_configure_ingestion.py
+00_configure_databases.py
 
 ```python
 def run(job_input):
@@ -356,4 +356,14 @@ port=1521
 sid=free
 thick_mode=True
 sql_steps=20_another_step,40_last_step
+```
+
+**Option 3 - specify the named connection using a python call**
+
+```python
+00_configure_databases.py
+
+```python
+def run(job_input):
+    job_input.specify_connection(["20_another_step.py", "40_last_step.py"], "oracle1")
 ```
