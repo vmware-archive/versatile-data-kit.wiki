@@ -360,7 +360,6 @@ sql_steps=20_another_step,40_last_step
 
 **Option 3 - specify the named connection using a python call**
 
-```python
 00_configure_databases.py
 
 ```python
