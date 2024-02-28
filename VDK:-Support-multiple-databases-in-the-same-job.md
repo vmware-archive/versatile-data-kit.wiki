@@ -37,6 +37,7 @@ def run(job_input: IJobInput):
     )
 
     # how do I query DUCKDB, though? execute_query queries SQLITE ;(
+    # I can probably import the python duckdb driver, but what's the point of having VDK in this case?
 ```
 
 The above scenario is also confusing from a user standpoint. There is absolutely nothing that suggest `execute_query` will query SQLITE and `send_object_for_ingestion` will insert into DUCKDB.
