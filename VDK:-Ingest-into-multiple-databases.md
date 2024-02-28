@@ -1,6 +1,8 @@
 ## Overview
 
-## Problem Statement
+VDK currently supports configuring just one database to use fore executing sql files and sending queries with `job_input`. This is configured using `VDK_DB_DEFAULT_TYPE`. VDK supports a separate config for ingestion - `VDK_INGESTION_METHOD_DEFAULT`. This limits us to a maximum of two data sources in a best case scenario where we query one database and ingest into another. If we want to query the same database we ingest into, that works fine. However if we want to query and ingest into the same database, but also query another db, we're out of options.
+
+## Requirements
 
 ## Implementation
 
