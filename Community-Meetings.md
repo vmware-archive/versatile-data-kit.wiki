@@ -1,11 +1,20 @@
-# Next Meeting - 28th of February 16:00 CET
+# 28th of February 16:00 CET - How to build a RAG pipeline 
 
-ADD to <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
+![RAG](https://github.com/vmware/versatile-data-kit/assets/11227374/dea3cc1a-0589-42ce-ae08-4fdc9f0720b6)
+
+
+ADD to <a target="_blank" href="https://calendar.google.com/cal
+endar/event?action=TEMPLATE&amp;tmeid=MWZvY2IzajNiZXNxNGY3aWhpdjU2bTJybTZfMjAyMzA3MjZUMTQwMDAwWiB2aW4yNGtxNnQxNnVyNnZhNWtzb2gybWE1c0Bn&amp;tmsrc=vin24kq6t16ur6va5ksoh2ma5s%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_lv.gif"></a>
 
 _Community meetings are held to keep all people interested in the project up to date.<br>_
 _Meetings are recorded and available to the public.<br>_
-_Please don't hesitate to start a conversation.<br>_
+_Please don't hesitate to start a conversation, ask questions in the chat or raise your hand.<br>_
 _If you don't feel shy, we'll appreciate if you have your camera on.<br>_
+
+### Agenda
+0. quick intro of VDK, the team, and people who have been working/using VDK (Agi)
+1. Latest Release (Dilyan)
+2. RAG pipeline demo (Yoan)
 
 
 ## Data Sources - Guided Workshop w/ Versatile Data Kit - [recording](https://youtu.be/vdc4FC1pj6w?si=MrLF8Crf6ZENgc6h)
