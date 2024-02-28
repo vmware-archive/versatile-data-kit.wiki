@@ -47,7 +47,7 @@ Users should be able to:
 Additional requirements
 
 1. We should have a system for configuring which database connection executes which SQL file
-2. Ingestion plugins that are not tied to database should also be supported
+2. Ingestion plugins that are not tied to a database should also be supported
 
 ## Implementation
 
