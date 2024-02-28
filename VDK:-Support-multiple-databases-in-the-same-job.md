@@ -1,6 +1,38 @@
 ## Overview
 
-VDK currently supports configuring just one database to use for executing sql files and sending queries with `job_input`. This is configured using `VDK_DB_DEFAULT_TYPE`. VDK supports a separate config for ingestion - `VDK_INGESTION_METHOD_DEFAULT`. This limits us to a maximum of two databases in a best case scenario where we query one database and ingest into another. If we want to query the same database we ingest into, that works fine. However if we want to query and ingest into the same database, but also query another db, we're out of options.
+VDK currently supports configuring just one database to use for executing sql files and sending queries with `job_input`. This is configured using `VDK_DB_DEFAULT_TYPE`. VDK supports a separate config for ingestion - `VDK_INGESTION_TARGET_DEFAULT`. This limits us to a maximum of two databases in a best case scenario where we query one database and ingest into another. If we want to query the same database we ingest into, that works fine. However if we want to query and ingest into the same database, but also query another db, we're out of options.
+
+**Example**
+config.ini
+
+```ini
+[vdk]
+db_default_type=SQLITE
+sqlite_file=./vdk-sqlite.db
+ingest_target_default=DUCKDB
+duck_db_database=./duck_temp.db
+duck_db_ingest_auto_create_table_enabled=True
+```
+
+01_run.py
+```python
+from vdk.api.job_input import IJobInput
+
+
+def run(job_input: IJobInput):
+    job_input.execute_query("CREATE TABLE stocks (date text, symbol text, price real)")
+    job_input.execute_query("INSERT INTO stocks VALUES ('2020-01-01', 'GOOG', 122.0)")
+    result = job_input.execute_query("SELECT * FROM stocks")
+    payload = {
+        "date": result[0][0],
+        "symbol": result[0][1],
+        "price": 500,
+    }
+
+    job_input.send_object_for_ingestion(
+        payload=payload, destination_table="test_duckdb_table", method="duckdb"
+    )
+```
 
 ## Requirements
 
