@@ -320,6 +320,14 @@ We then add a plugin in core that parses all the named configs and instantiates 
 
 ### Non-database ingestion
 
+```ini
+[vdk.ingest.myapi]
+type=http
+; other configs
+```
+
+
+
 ### SQL Files
 
 The default connection should be used to run sql files that have no other database connection configured. This leaves us with the problem of matching sql files to the named connections we'd like to execute them.
