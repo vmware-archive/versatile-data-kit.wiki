@@ -287,6 +287,9 @@ class IngestToOracle(IIngesterPlugin):
     def __init__(self, name: str, connections: ManagedConnectionRouter):
         self.conn: PEP249Connection = connections.open_named_connection(name).connect()
         self.cursor: ManagedCursor = self.conn.cursor()
+
+   # Note: we should also have a from_dict class method here
+   # Possibly also constructor overloading for ingesters that are not database-related
 ```
 
 `oracle_plugin.py`
@@ -300,7 +303,7 @@ class IngestToOracle(IIngesterPlugin):
 
 We then add a plugin in core that parses all the named configs and instantiates the named connections and ingesters.
 
-`named_ingester_conf.py`
+`named_database_conf.py`
 ```python
     @hookimpl(trylast=True)
     def initialize_job(self, context: JobContext):
@@ -326,7 +329,25 @@ type=http
 ; other configs
 ```
 
+`http_plugin.py`
+```python
+    @hookimpl(trylast=True)
+    def initialize_job(self, context: JobContext):
+        context.ingester.add_ingester_class("oracle", IngestToHttp)
+```
 
+`named_database_conf.py`
+```python
+    @hookimpl(trylast=True)
+    def initialize_job(self, context: JobContext):
+        for ingester_type, name in self._config.named_ingesters:
+            if ingester_type in context.get_supported_ingester_types():
+                ingest_class = context.ingester.get_ingest_class(conn_type)
+                context.connections.add_named_ingester_factory_method(
+                    name,
+                    lambda: ingest_class.from_dict(self._config.get_config_by_name(name))
+                )
+```
 
 ### SQL Files
 
